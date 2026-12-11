@@ -1,0 +1,6 @@
+dataset,strategy,successful_tasks,failed_tasks,completed_stages,total_shuffle_read_bytes,total_shuffle_write_bytes,max_task_duration_ms,median_task_duration_ms,max_median_imbalance,sum_stage_duration_ms
+tpcds-sf1,bpag_style_split,118,0,27,11084332,11084332,943,33.0,28.576,8916
+zipf-0.5,bpag_style_split,118,0,27,13947158,13947158,499,18.0,27.722,5132
+zipf-1.0,bpag_style_split,118,0,27,12499824,12499824,361,15.0,24.067,3875
+zipf-1.5,bpag_style_split,118,0,27,2318772,2318772,173,10.0,17.3,2137
+zipf-2.0,bpag_style_split,118,0,27,332610,332610,183,9.0,20.333,2086

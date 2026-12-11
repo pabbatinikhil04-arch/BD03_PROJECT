@@ -1,0 +1,67 @@
+BD-03 Cost Model and Mitigation Selector for Skewed Joins and Aggregations
+
+FILES TO KEEP TOGETHER
+
+Send the project folder so these relative paths work on the receiving computer.
+
+  dataset/tpcds-sf1/     Original TPC-DS SF1, all 24 Parquet tables
+  dataset/zipf-0.5/      Sales table skewed at exponent 0.5
+  dataset/zipf-1.0/      Sales table skewed at exponent 1.0
+  dataset/zipf-1.5/      Sales table skewed at exponent 1.5
+  dataset/zipf-2.0/      Sales table skewed at exponent 2.0
+  brief-and-planning/   Capstone PDF (BD-03 on page 7), instructions, and ablation plan
+  literature/           Survey, all 20 papers in a ZIP, and the original BPAG paper [1]
+
+The Parquet tables are already extracted. TPC-DS_SF1_Parquet.zip is the
+portable archive of the original SF1 tables.
+
+LOAD ONE CASE IN PYSPARK
+
+1. Open a Spark 3.5 PySpark shell or notebook with an active Spark session.
+2. Set dataset to the absolute path of the dataset folder on your computer.
+   The example is a local Windows path. On a lab cluster, use a shared
+   storage path accessible to all Spark workers.
+3. Start with tpcds-sf1. For a skewed run, change case to zipf-0.5,
+   zipf-1.0, zipf-1.5 or zipf-2.0 and re-run the cell.
+
+    dataset = "file:///C:/path/to/project/dataset"
+    case = "tpcds-sf1"
+
+    sales = spark.read.parquet(f"{dataset}/{case}/store_sales.parquet")
+    customers = spark.read.parquet(f"{dataset}/tpcds-sf1/customer.parquet")
+
+    print(sales.count())  # 2880404 for every case
+    sales.createOrReplaceTempView("store_sales")
+    customers.createOrReplaceTempView("customer")
+
+    spark.sql("""
+        SELECT c.c_customer_sk AS customer_key, COUNT(*) AS sales_rows
+        FROM store_sales s
+        JOIN customer c ON s.ss_customer_sk = c.c_customer_sk
+        GROUP BY c.c_customer_sk
+        ORDER BY sales_rows DESC, customer_key
+        LIMIT 5
+    """).show()
+
+Only store_sales changes between cases. Load customer, date_dim, store and
+any other tables from tpcds-sf1 every time. Each skewed case changes the
+non-null sales customer key (ss_customer_sk) using valid keys from
+customer. All cases retain the original row count, other sales columns and
+null customer-key positions. The original SF1 tables were generated with
+DuckDB 2.0.1 and its TPC-DS extension. prepare_bd03_zipf.py records how the
+skewed sales tables were generated.
+
+CHECK THE DATA
+
+The test query should show customer 57001 at the top with 139 rows for
+tpcds-sf1, and customer 1 at the top with 1,672,409 rows for zipf-2.0.
+Each customer-key counts CSV lists exact non-null key counts sorted from
+highest to lowest. skew-manifest.csv summarises the five cases.
+
+The folder contains one benchmark at scale factor 1 plus its four skewed
+variants. The course instructions mention a second dataset for the full
+evaluation. Confirm what qualifies with your guide.
+
+Spark Parquet documentation
+https://spark.apache.org/docs/3.5.7/sql-data-sources-parquet.html
+

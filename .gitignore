@@ -1,0 +1,30 @@
+# Large datasets
+dataset/
+data/
+
+# Spark logs and temporary files
+logs/spark-events/
+*.log
+spark-warehouse/
+metastore_db/
+derby.log/
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary outputs
+*.tmp
+*.bak
+
+# Hadoop/Spark generated metadata
+_SUCCESS
+*.crc

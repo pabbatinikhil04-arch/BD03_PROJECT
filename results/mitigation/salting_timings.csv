@@ -1,0 +1,6 @@
+strategy,dataset,salt_buckets,result_groups,elapsed_seconds
+salting,tpcds-sf1,8,90858,2.74
+salting,zipf-0.5,8,100000,0.9283
+salting,zipf-1.0,8,97380,0.6401
+salting,zipf-1.5,8,21008,0.4875
+salting,zipf-2.0,8,2244,0.4201

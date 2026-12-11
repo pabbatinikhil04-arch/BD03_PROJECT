@@ -1,0 +1,6 @@
+mode,dataset,result_groups,elapsed_seconds
+no_change,tpcds-sf1,90858,2.4699
+no_change,zipf-0.5,100000,1.0137
+no_change,zipf-1.0,97380,0.6251
+no_change,zipf-1.5,21008,0.4613
+no_change,zipf-2.0,2244,0.3924

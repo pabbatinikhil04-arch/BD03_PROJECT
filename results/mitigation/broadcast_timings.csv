@@ -1,0 +1,6 @@
+strategy,dataset,result_groups,elapsed_seconds
+broadcast,tpcds-sf1,90858,2.8196
+broadcast,zipf-0.5,100000,1.0746
+broadcast,zipf-1.0,97380,0.6485
+broadcast,zipf-1.5,21008,0.4928
+broadcast,zipf-2.0,2244,0.4427

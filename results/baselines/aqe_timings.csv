@@ -1,0 +1,6 @@
+mode,dataset,result_groups,elapsed_seconds
+aqe,tpcds-sf1,90858,2.4972
+aqe,zipf-0.5,100000,0.8509
+aqe,zipf-1.0,97380,0.5824
+aqe,zipf-1.5,21008,0.5164
+aqe,zipf-2.0,2244,0.4621
