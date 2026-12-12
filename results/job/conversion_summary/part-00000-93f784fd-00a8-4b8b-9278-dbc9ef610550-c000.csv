@@ -1,0 +1,11 @@
+table_name,row_count,column_count,status
+title,2528312,12,SUCCESS
+cast_info,36244344,7,SUCCESS
+name,4167491,9,SUCCESS
+role_type,12,2,SUCCESS
+movie_info,14835720,5,SUCCESS
+info_type,113,2,SUCCESS
+movie_keyword,4523930,3,SUCCESS
+keyword,134170,3,SUCCESS
+movie_companies,2609129,5,SUCCESS
+company_name,234997,7,SUCCESS

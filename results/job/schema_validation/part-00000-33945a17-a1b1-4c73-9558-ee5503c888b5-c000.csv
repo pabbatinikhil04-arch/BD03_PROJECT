@@ -1,0 +1,11 @@
+table_name,column_count,output_path,status
+title,12,/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/dataset/job-imdb/parquet_named/title,SUCCESS
+cast_info,7,/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/dataset/job-imdb/parquet_named/cast_info,SUCCESS
+name,9,/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/dataset/job-imdb/parquet_named/name,SUCCESS
+role_type,2,/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/dataset/job-imdb/parquet_named/role_type,SUCCESS
+movie_info,5,/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/dataset/job-imdb/parquet_named/movie_info,SUCCESS
+info_type,2,/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/dataset/job-imdb/parquet_named/info_type,SUCCESS
+movie_keyword,3,/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/dataset/job-imdb/parquet_named/movie_keyword,SUCCESS
+keyword,3,/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/dataset/job-imdb/parquet_named/keyword,SUCCESS
+movie_companies,5,/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/dataset/job-imdb/parquet_named/movie_companies,SUCCESS
+company_name,7,/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/dataset/job-imdb/parquet_named/company_name,SUCCESS
