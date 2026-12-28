@@ -1,0 +1,32 @@
+{
+  "status": "PASS_SPARK_RDD_LEVEL_PROTOTYPE",
+  "spark_version": "3.5.7",
+  "rows": 100000,
+  "distinct_keys": 2000,
+  "zipf_s": 1.0,
+  "source_partitions": 36,
+  "target_partitions": 36,
+  "sample_ratio": 0.15,
+  "sampled_rows": 15013,
+  "sampled_distinct_keys": 1271,
+  "measured_runs_per_strategy": 5,
+  "correctness_validations": 12,
+  "correctness_failures": 0,
+  "scope": "PySpark RDD.partitionBy prototype; not JVM Partitioner patch; not Catalyst rule.",
+  "summary": [
+    {
+      "strategy": "BPAG_R_PARTITIONBY",
+      "measured_runs": 5,
+      "median_runtime_seconds": 1.583362,
+      "median_max_to_median_ratio": 5.963772918047272,
+      "all_correct": true
+    },
+    {
+      "strategy": "SPARK_DEFAULT_PARTITIONBY",
+      "measured_runs": 5,
+      "median_runtime_seconds": 1.706248,
+      "median_max_to_median_ratio": 7.10824230387289,
+      "all_correct": true
+    }
+  ]
+}

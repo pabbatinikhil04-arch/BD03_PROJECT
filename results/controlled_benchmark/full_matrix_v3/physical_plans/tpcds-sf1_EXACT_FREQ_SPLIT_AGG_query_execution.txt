@@ -1,0 +1,88 @@
+== Parsed Logical Plan ==
+'Aggregate ['customer_key], ['customer_key, sum('_partial_count) AS sales_rows#1000]
++- Aggregate [customer_key#46L, _salt#982L], [customer_key#46L, _salt#982L, count(1) AS _partial_count#992L]
+   +- Project [customer_key#46L, _frequency#946L, _split_count#978, pmod(monotonically_increasing_id(), cast(_split_count#978 as bigint)) AS _salt#982L]
+      +- Project [customer_key#46L, _frequency#946L, greatest(1, least(10, cast(CEIL((cast(_frequency#946L as double) / cast(275066 as double))) as int))) AS _split_count#978]
+         +- Project [customer_key#46L, _frequency#946L]
+            +- Join Inner, (customer_key#46L = customer_key#85L)
+               :- Project [customer_key#46L, _frequency#946L]
+               :  +- Join Inner, (customer_key#46L = customer_key#972L)
+               :     :- Filter isnotnull(customer_key#46L)
+               :     :  +- Project [ss_customer_sk#3L AS customer_key#46L]
+               :     :     +- Relation [ss_sold_date_sk#0L,ss_sold_time_sk#1L,ss_item_sk#2L,ss_customer_sk#3L,ss_cdemo_sk#4L,ss_hdemo_sk#5L,ss_addr_sk#6L,ss_store_sk#7L,ss_promo_sk#8L,ss_ticket_number#9L,ss_quantity#10L,ss_wholesale_cost#11,ss_list_price#12,ss_sales_price#13,ss_ext_discount_amt#14,ss_ext_sales_price#15,ss_ext_wholesale_cost#16,ss_ext_list_price#17,ss_ext_tax#18,ss_coupon_amt#19,ss_net_paid#20,ss_net_paid_inc_tax#21,ss_net_profit#22] parquet
+               :     +- Aggregate [customer_key#972L], [customer_key#972L, count(1) AS _frequency#946L]
+               :        +- Filter isnotnull(customer_key#972L)
+               :           +- Project [ss_customer_sk#952L AS customer_key#972L]
+               :              +- Relation [ss_sold_date_sk#949L,ss_sold_time_sk#950L,ss_item_sk#951L,ss_customer_sk#952L,ss_cdemo_sk#953L,ss_hdemo_sk#954L,ss_addr_sk#955L,ss_store_sk#956L,ss_promo_sk#957L,ss_ticket_number#958L,ss_quantity#959L,ss_wholesale_cost#960,ss_list_price#961,ss_sales_price#962,ss_ext_discount_amt#963,ss_ext_sales_price#964,ss_ext_wholesale_cost#965,ss_ext_list_price#966,ss_ext_tax#967,ss_coupon_amt#968,ss_net_paid#969,ss_net_paid_inc_tax#970,ss_net_profit#971] parquet
+               +- Filter isnotnull(customer_key#85L)
+                  +- Project [c_customer_sk#49L AS customer_key#85L]
+                     +- Relation [c_customer_sk#49L,c_customer_id#50,c_current_cdemo_sk#51L,c_current_hdemo_sk#52L,c_current_addr_sk#53L,c_first_shipto_date_sk#54L,c_first_sales_date_sk#55L,c_salutation#56,c_first_name#57,c_last_name#58,c_preferred_cust_flag#59,c_birth_day#60L,c_birth_month#61L,c_birth_year#62L,c_birth_country#63,c_login#64,c_email_address#65,c_last_review_date_sk#66] parquet
+
+== Analyzed Logical Plan ==
+customer_key: bigint, sales_rows: bigint
+Aggregate [customer_key#46L], [customer_key#46L, sum(_partial_count#992L) AS sales_rows#1000L]
++- Aggregate [customer_key#46L, _salt#982L], [customer_key#46L, _salt#982L, count(1) AS _partial_count#992L]
+   +- Project [customer_key#46L, _frequency#946L, _split_count#978, pmod(monotonically_increasing_id(), cast(_split_count#978 as bigint)) AS _salt#982L]
+      +- Project [customer_key#46L, _frequency#946L, greatest(1, least(10, cast(CEIL((cast(_frequency#946L as double) / cast(275066 as double))) as int))) AS _split_count#978]
+         +- Project [customer_key#46L, _frequency#946L]
+            +- Join Inner, (customer_key#46L = customer_key#85L)
+               :- Project [customer_key#46L, _frequency#946L]
+               :  +- Join Inner, (customer_key#46L = customer_key#972L)
+               :     :- Filter isnotnull(customer_key#46L)
+               :     :  +- Project [ss_customer_sk#3L AS customer_key#46L]
+               :     :     +- Relation [ss_sold_date_sk#0L,ss_sold_time_sk#1L,ss_item_sk#2L,ss_customer_sk#3L,ss_cdemo_sk#4L,ss_hdemo_sk#5L,ss_addr_sk#6L,ss_store_sk#7L,ss_promo_sk#8L,ss_ticket_number#9L,ss_quantity#10L,ss_wholesale_cost#11,ss_list_price#12,ss_sales_price#13,ss_ext_discount_amt#14,ss_ext_sales_price#15,ss_ext_wholesale_cost#16,ss_ext_list_price#17,ss_ext_tax#18,ss_coupon_amt#19,ss_net_paid#20,ss_net_paid_inc_tax#21,ss_net_profit#22] parquet
+               :     +- Aggregate [customer_key#972L], [customer_key#972L, count(1) AS _frequency#946L]
+               :        +- Filter isnotnull(customer_key#972L)
+               :           +- Project [ss_customer_sk#952L AS customer_key#972L]
+               :              +- Relation [ss_sold_date_sk#949L,ss_sold_time_sk#950L,ss_item_sk#951L,ss_customer_sk#952L,ss_cdemo_sk#953L,ss_hdemo_sk#954L,ss_addr_sk#955L,ss_store_sk#956L,ss_promo_sk#957L,ss_ticket_number#958L,ss_quantity#959L,ss_wholesale_cost#960,ss_list_price#961,ss_sales_price#962,ss_ext_discount_amt#963,ss_ext_sales_price#964,ss_ext_wholesale_cost#965,ss_ext_list_price#966,ss_ext_tax#967,ss_coupon_amt#968,ss_net_paid#969,ss_net_paid_inc_tax#970,ss_net_profit#971] parquet
+               +- Filter isnotnull(customer_key#85L)
+                  +- Project [c_customer_sk#49L AS customer_key#85L]
+                     +- Relation [c_customer_sk#49L,c_customer_id#50,c_current_cdemo_sk#51L,c_current_hdemo_sk#52L,c_current_addr_sk#53L,c_first_shipto_date_sk#54L,c_first_sales_date_sk#55L,c_salutation#56,c_first_name#57,c_last_name#58,c_preferred_cust_flag#59,c_birth_day#60L,c_birth_month#61L,c_birth_year#62L,c_birth_country#63,c_login#64,c_email_address#65,c_last_review_date_sk#66] parquet
+
+== Optimized Logical Plan ==
+Aggregate [customer_key#46L], [customer_key#46L, sum(_partial_count#992L) AS sales_rows#1000L]
++- Aggregate [customer_key#46L, _salt#982L], [customer_key#46L, count(1) AS _partial_count#992L]
+   +- Project [customer_key#46L, pmod(monotonically_increasing_id(), cast(greatest(1, least(10, cast(CEIL((cast(_frequency#946L as double) / 275066.0)) as int))) as bigint)) AS _salt#982L]
+      +- Join Inner, (customer_key#46L = customer_key#85L)
+         :- Project [customer_key#46L, _frequency#946L]
+         :  +- Join Inner, (customer_key#46L = customer_key#972L)
+         :     :- Project [ss_customer_sk#3L AS customer_key#46L]
+         :     :  +- Filter isnotnull(ss_customer_sk#3L)
+         :     :     +- Relation [ss_sold_date_sk#0L,ss_sold_time_sk#1L,ss_item_sk#2L,ss_customer_sk#3L,ss_cdemo_sk#4L,ss_hdemo_sk#5L,ss_addr_sk#6L,ss_store_sk#7L,ss_promo_sk#8L,ss_ticket_number#9L,ss_quantity#10L,ss_wholesale_cost#11,ss_list_price#12,ss_sales_price#13,ss_ext_discount_amt#14,ss_ext_sales_price#15,ss_ext_wholesale_cost#16,ss_ext_list_price#17,ss_ext_tax#18,ss_coupon_amt#19,ss_net_paid#20,ss_net_paid_inc_tax#21,ss_net_profit#22] parquet
+         :     +- Aggregate [customer_key#972L], [customer_key#972L, count(1) AS _frequency#946L]
+         :        +- Project [ss_customer_sk#952L AS customer_key#972L]
+         :           +- Filter isnotnull(ss_customer_sk#952L)
+         :              +- Relation [ss_sold_date_sk#949L,ss_sold_time_sk#950L,ss_item_sk#951L,ss_customer_sk#952L,ss_cdemo_sk#953L,ss_hdemo_sk#954L,ss_addr_sk#955L,ss_store_sk#956L,ss_promo_sk#957L,ss_ticket_number#958L,ss_quantity#959L,ss_wholesale_cost#960,ss_list_price#961,ss_sales_price#962,ss_ext_discount_amt#963,ss_ext_sales_price#964,ss_ext_wholesale_cost#965,ss_ext_list_price#966,ss_ext_tax#967,ss_coupon_amt#968,ss_net_paid#969,ss_net_paid_inc_tax#970,ss_net_profit#971] parquet
+         +- Project [c_customer_sk#49L AS customer_key#85L]
+            +- Filter isnotnull(c_customer_sk#49L)
+               +- Relation [c_customer_sk#49L,c_customer_id#50,c_current_cdemo_sk#51L,c_current_hdemo_sk#52L,c_current_addr_sk#53L,c_first_shipto_date_sk#54L,c_first_sales_date_sk#55L,c_salutation#56,c_first_name#57,c_last_name#58,c_preferred_cust_flag#59,c_birth_day#60L,c_birth_month#61L,c_birth_year#62L,c_birth_country#63,c_login#64,c_email_address#65,c_last_review_date_sk#66] parquet
+
+== Physical Plan ==
+*(8) HashAggregate(keys=[customer_key#46L], functions=[sum(_partial_count#992L)], output=[customer_key#46L, sales_rows#1000L])
++- *(8) HashAggregate(keys=[customer_key#46L], functions=[partial_sum(_partial_count#992L)], output=[customer_key#46L, sum#1004L])
+   +- *(8) HashAggregate(keys=[customer_key#46L, _salt#982L], functions=[count(1)], output=[customer_key#46L, _partial_count#992L])
+      +- *(8) HashAggregate(keys=[customer_key#46L, _salt#982L], functions=[partial_count(1)], output=[customer_key#46L, _salt#982L, count#1006L])
+         +- *(8) Project [customer_key#46L, pmod(monotonically_increasing_id(), cast(greatest(1, least(10, cast(CEIL((cast(_frequency#946L as double) / 275066.0)) as int))) as bigint)) AS _salt#982L]
+            +- *(8) SortMergeJoin [customer_key#46L], [customer_key#85L], Inner
+               :- *(5) Project [customer_key#46L, _frequency#946L]
+               :  +- *(5) SortMergeJoin [customer_key#46L], [customer_key#972L], Inner
+               :     :- *(2) Sort [customer_key#46L ASC NULLS FIRST], false, 0
+               :     :  +- Exchange hashpartitioning(customer_key#46L, 10), ENSURE_REQUIREMENTS, [plan_id=5634]
+               :     :     +- *(1) Project [ss_customer_sk#3L AS customer_key#46L]
+               :     :        +- *(1) Filter isnotnull(ss_customer_sk#3L)
+               :     :           +- *(1) ColumnarToRow
+               :     :              +- FileScan parquet [ss_customer_sk#3L] Batched: true, DataFilters: [isnotnull(ss_customer_sk#3L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/tpcds-sf1/sto..., PartitionFilters: [], PushedFilters: [IsNotNull(ss_customer_sk)], ReadSchema: struct<ss_customer_sk:bigint>
+               :     +- *(4) Sort [customer_key#972L ASC NULLS FIRST], false, 0
+               :        +- *(4) HashAggregate(keys=[customer_key#972L], functions=[count(1)], output=[customer_key#972L, _frequency#946L])
+               :           +- Exchange hashpartitioning(customer_key#972L, 10), ENSURE_REQUIREMENTS, [plan_id=5645]
+               :              +- *(3) HashAggregate(keys=[customer_key#972L], functions=[partial_count(1)], output=[customer_key#972L, count#1008L])
+               :                 +- *(3) Project [ss_customer_sk#952L AS customer_key#972L]
+               :                    +- *(3) Filter isnotnull(ss_customer_sk#952L)
+               :                       +- *(3) ColumnarToRow
+               :                          +- FileScan parquet [ss_customer_sk#952L] Batched: true, DataFilters: [isnotnull(ss_customer_sk#952L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/tpcds-sf1/sto..., PartitionFilters: [], PushedFilters: [IsNotNull(ss_customer_sk)], ReadSchema: struct<ss_customer_sk:bigint>
+               +- *(7) Sort [customer_key#85L ASC NULLS FIRST], false, 0
+                  +- Exchange hashpartitioning(customer_key#85L, 10), ENSURE_REQUIREMENTS, [plan_id=5660]
+                     +- *(6) Project [c_customer_sk#49L AS customer_key#85L]
+                        +- *(6) Filter isnotnull(c_customer_sk#49L)
+                           +- *(6) ColumnarToRow
+                              +- FileScan parquet [c_customer_sk#49L] Batched: true, DataFilters: [isnotnull(c_customer_sk#49L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/tpcds-sf1/cus..., PartitionFilters: [], PushedFilters: [IsNotNull(c_customer_sk)], ReadSchema: struct<c_customer_sk:bigint>

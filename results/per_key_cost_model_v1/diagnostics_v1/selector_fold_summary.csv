@@ -1,0 +1,4 @@
+held_out_dataset,key_groups,correct_choices,accuracy_percent,mean_regret_percent,groups_within_10pct_regret_percent
+zipf-1.0,8,4,50.0,3.1526973394114783,100.0
+zipf-1.5,11,6,54.54545454545455,2.7273021015710626,100.0
+zipf-2.0,7,5,71.42857142857143,1.6782598190490075,100.0

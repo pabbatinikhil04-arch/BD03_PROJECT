@@ -1,0 +1,12 @@
+BD-03 PACKAGE 15 — LEAKAGE-SAFE COST MODEL VALIDATION
+======================================================
+Status: PASS_PACKAGE15_LEAKAGE_SAFE_COST_MODEL_VALIDATION
+Input Package14: /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_cost_telemetry_v1/run_20261226_050619
+Workloads: 18; strategy rows: 90; LOCO prediction rows: 90
+Event mapping: 540/540 (100.0%)
+LOCO selector: exact=55.6%; within10=66.7%; mean regret=4.796%; max regret=18.469%
+Predictors: pre-execution workload statistics only; post-execution Spark telemetry excluded.
+Model: per-strategy ridge regression on log runtime, with fold-local standardization.
+Limit: three cohort folds and related query templates; do not claim evaluator per-key targets from this result.
+Telemetry quality flags: median_memory_bytes_spilled, median_disk_bytes_spilled, median_output_bytes, median_shuffle_fetch_wait_time_ms
+BPAG-R timing, Catalyst/JVM and multi-node evidence remain outstanding.

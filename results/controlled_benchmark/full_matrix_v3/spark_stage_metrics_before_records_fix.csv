@@ -1,0 +1,639 @@
+job_group_id,stage_id,stage_name,task_count,median_task_duration_ms,max_task_duration_ms,max_median_duration_ratio,shuffle_read_bytes,shuffle_write_bytes,memory_bytes_spilled,disk_bytes_spilled
+bd03.tpcds-sf1.AQE_SKEW_JOIN.measured.1,37,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,204.0,229,1.1225,0,2792103,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.measured.1,38,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,114.5,135,1.179,0,517110,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.measured.1,41,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,291.5,390,1.3379,3309213,0,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.measured.2,42,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,212.0,230,1.0849,0,2792103,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.measured.2,43,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,87.0,103,1.1839,0,517110,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.measured.2,46,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,271.5,371,1.3665,3309213,0,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.measured.3,47,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,195.0,203,1.041,0,2792103,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.measured.3,48,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,105.0,122,1.1619,0,517110,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.measured.3,51,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,284.0,395,1.3908,3309213,0,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.measured.4,52,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,176.5,190,1.0765,0,2792103,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.measured.4,53,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,87.5,100,1.1429,0,517110,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.measured.4,56,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,290.0,388,1.3379,3309213,0,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.measured.5,57,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,197.5,221,1.119,0,2792103,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.measured.5,58,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,93.0,109,1.172,0,517110,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.measured.5,61,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,275.5,378,1.3721,3309213,0,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.validation,62,count at NativeMethodAccessorImpl.java:0,4,191.0,210,1.0995,0,2792103,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.validation,63,count at NativeMethodAccessorImpl.java:0,2,95.0,113,1.1895,0,517110,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.validation,66,count at NativeMethodAccessorImpl.java:0,5,461,500,1.0846,6618426,280,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.validation,70,count at NativeMethodAccessorImpl.java:0,1,5,5,1.0,280,0,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.warmup.0,32,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,230.0,245,1.0652,0,2792103,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.warmup.0,33,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,102.0,120,1.1765,0,517110,0,0
+bd03.tpcds-sf1.AQE_SKEW_JOIN.warmup.0,36,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,438.5,687,1.5667,3309213,0,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.measured.1,74,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,92.5,99,1.0703,0,0,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.measured.1,75,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,168.0,171,1.0179,0,1579458,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.measured.1,76,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,13.0,18,1.3846,1579458,0,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.measured.2,77,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,123.0,133,1.0813,0,0,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.measured.2,78,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,150.0,158,1.0533,0,1579458,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.measured.2,79,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,11.0,13,1.1818,1579458,0,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.measured.3,80,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,97.5,106,1.0872,0,0,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.measured.3,81,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,160.5,165,1.028,0,1579458,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.measured.3,82,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,10.0,11,1.1,1579458,0,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.measured.4,83,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,103.5,112,1.0821,0,0,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.measured.4,84,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,141.5,148,1.0459,0,1579458,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.measured.4,85,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,10.5,19,1.8095,1579458,0,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.measured.5,86,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,104.5,112,1.0718,0,0,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.measured.5,87,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,150.5,156,1.0365,0,1579458,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.measured.5,88,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,9.0,15,1.6667,1579458,0,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.validation,89,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2,105.5,115,1.09,0,0,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.validation,90,count at NativeMethodAccessorImpl.java:0,4,244.5,255,1.0429,0,2792103,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.validation,91,count at NativeMethodAccessorImpl.java:0,2,84.0,110,1.3095,0,517110,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.validation,92,count at NativeMethodAccessorImpl.java:0,4,120.0,126,1.05,0,1579458,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.validation,93,count at NativeMethodAccessorImpl.java:0,10,118.0,220,1.8644,4888671,560,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.validation,94,count at NativeMethodAccessorImpl.java:0,1,6,6,1.0,560,0,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.warmup.0,71,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,105.5,115,1.09,0,0,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.warmup.0,72,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,243.0,246,1.0123,0,1579458,0,0
+bd03.tpcds-sf1.BROADCAST_JOIN.warmup.0,73,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,18.0,46,2.5556,1579458,0,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.1,121,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,168.5,190,1.1276,0,2792103,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.1,122,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,79.5,95,1.195,0,517110,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.1,123,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,101.5,108,1.064,0,1579458,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.1,124,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,86.5,121,1.3988,4888671,0,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.2,125,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,190.0,212,1.1158,0,2792103,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.2,126,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,107.5,125,1.1628,0,1579458,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.2,127,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,82.5,96,1.1636,0,517110,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.2,128,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,86.5,113,1.3064,4888671,0,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.3,129,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,203.0,213,1.0493,0,2792103,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.3,130,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,99.0,110,1.1111,0,1579458,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.3,131,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,79.5,94,1.1824,0,517110,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.3,132,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,92.5,109,1.1784,4888671,0,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.4,133,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,135.0,140,1.037,0,1579458,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.4,134,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,178.5,188,1.0532,0,2792103,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.4,135,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,91.5,108,1.1803,0,517110,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.4,136,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,95.5,116,1.2147,4888671,0,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.5,137,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,128.5,132,1.0272,0,1579458,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.5,138,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,93.5,106,1.1337,0,517110,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.5,139,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,148.5,169,1.138,0,2792103,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.measured.5,140,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,89.5,96,1.0726,4888671,0,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.validation,141,count at NativeMethodAccessorImpl.java:0,4,187.5,198,1.056,0,2792103,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.validation,142,count at NativeMethodAccessorImpl.java:0,4,102.5,107,1.0439,0,1579458,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.validation,143,count at NativeMethodAccessorImpl.java:0,2,85.0,103,1.2118,0,517110,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.validation,144,count at NativeMethodAccessorImpl.java:0,10,227.5,446,1.9604,8197884,560,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.validation,145,count at NativeMethodAccessorImpl.java:0,1,9,9,1.0,560,0,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.validation,146,parquet at NativeMethodAccessorImpl.java:0,1,61,61,1.0,0,0,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.validation,147,parquet at NativeMethodAccessorImpl.java:0,1,34,34,1.0,0,0,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.validation,148,count at NativeMethodAccessorImpl.java:0,2,93.5,113,1.2086,0,526602,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.validation,149,count at NativeMethodAccessorImpl.java:0,10,16.0,35,2.1875,526602,0,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.validation,150,count at NativeMethodAccessorImpl.java:0,1,6,6,1.0,0,0,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.validation,151,count at NativeMethodAccessorImpl.java:0,4,195.5,210,1.0742,0,236,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.validation,152,count at NativeMethodAccessorImpl.java:0,1,6,6,1.0,236,0,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.warmup.0,117,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,100.5,116,1.1542,0,517110,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.warmup.0,118,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,155.5,181,1.164,0,2792103,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.warmup.0,119,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,123.5,146,1.1822,0,1579458,0,0
+bd03.tpcds-sf1.EXACT_FREQ_SPLIT_AGG.warmup.0,120,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,164.0,337,2.0549,4888671,0,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.measured.1,13,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,120.0,129,1.075,0,517110,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.measured.1,14,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,173.0,203,1.1734,0,2792103,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.measured.1,15,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,96.5,119,1.2332,3309213,0,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.measured.2,16,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,118.5,133,1.1224,0,517110,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.measured.2,17,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,207.0,239,1.1546,0,2792103,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.measured.2,18,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,87.0,103,1.1839,3309213,0,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.measured.3,19,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,115.5,128,1.1082,0,517110,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.measured.3,20,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,176.5,215,1.2181,0,2792103,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.measured.3,21,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,87.0,97,1.1149,3309213,0,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.measured.4,22,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,105.0,116,1.1048,0,517110,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.measured.4,23,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,176.0,204,1.1591,0,2792103,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.measured.4,24,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,72.0,74,1.0278,3309213,0,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.measured.5,25,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,186.5,201,1.0777,0,2792103,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.measured.5,26,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,92.0,105,1.1413,0,517110,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.measured.5,27,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,71.0,87,1.2254,3309213,0,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.validation,28,count at NativeMethodAccessorImpl.java:0,4,177.5,188,1.0592,0,2792103,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.validation,29,count at NativeMethodAccessorImpl.java:0,2,82.0,97,1.1829,0,517110,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.validation,30,count at NativeMethodAccessorImpl.java:0,10,237.0,431,1.8186,6618426,560,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.validation,31,count at NativeMethodAccessorImpl.java:0,1,10,10,1.0,560,0,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.warmup.0,10,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,243.5,269,1.1047,0,2792103,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.warmup.0,11,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,111.0,135,1.2162,0,517110,0,0
+bd03.tpcds-sf1.NO_CHANGE_SHUFFLE.warmup.0,12,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,79.5,96,1.2075,3309213,0,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.measured.1,98,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,203.5,214,1.0516,0,2792103,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.measured.1,99,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,102.5,122,1.1902,0,517110,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.measured.1,100,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,128.5,2128,16.5603,3309213,0,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.measured.2,101,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,194.5,209,1.0746,0,2792103,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.measured.2,102,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,82.0,97,1.1829,0,517110,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.measured.2,103,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,101.0,128,1.2673,3309213,0,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.measured.3,104,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,105.0,116,1.1048,0,517110,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.measured.3,105,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,168.0,196,1.1667,0,2792103,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.measured.3,106,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,92.0,101,1.0978,3309213,0,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.measured.4,107,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,107.5,119,1.107,0,517110,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.measured.4,108,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,158.0,188,1.1899,0,2792103,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.measured.4,109,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,91.0,104,1.1429,3309213,0,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.measured.5,110,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,179.0,190,1.0615,0,2792103,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.measured.5,111,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,85.5,103,1.2047,0,517110,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.measured.5,112,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,90.5,121,1.337,3309213,0,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.validation,113,count at NativeMethodAccessorImpl.java:0,4,189.0,208,1.1005,0,2792103,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.validation,114,count at NativeMethodAccessorImpl.java:0,2,85.5,102,1.193,0,517110,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.validation,115,count at NativeMethodAccessorImpl.java:0,10,202.5,349,1.7235,6618426,560,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.validation,116,count at NativeMethodAccessorImpl.java:0,1,4,4,1.0,560,0,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.warmup.0,95,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,114.5,125,1.0917,0,517110,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.warmup.0,96,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,171.0,205,1.1988,0,2792103,0,0
+bd03.tpcds-sf1.SALTED_AGG_8.warmup.0,97,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,121.0,249,2.0579,3309213,0,0,0
+bd03.tpcds-sf1.reference,7,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,169.5,212,1.2507,0,517110,0,0
+bd03.tpcds-sf1.reference,8,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,285.0,352,1.2351,0,2792103,0,0
+bd03.tpcds-sf1.reference,9,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,132.5,390,2.9434,3309213,0,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.measured.1,183,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,225.5,236,1.0466,0,16039130,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.measured.1,184,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,87.5,104,1.1886,0,517110,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.measured.1,187,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,5,189,195,1.0317,16556240,0,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.measured.2,188,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,221.0,244,1.1041,0,16039130,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.measured.2,189,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,91.5,110,1.2022,0,517110,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.measured.2,192,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,5,178,208,1.1685,16556240,0,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.measured.3,193,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,218.0,236,1.0826,0,16039130,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.measured.3,194,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,93.5,112,1.1979,0,517110,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.measured.3,197,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,5,172,190,1.1047,16556240,0,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.measured.4,198,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,214.0,229,1.0701,0,16039130,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.measured.4,199,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,96.0,114,1.1875,0,517110,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.measured.4,202,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,5,175,202,1.1543,16556240,0,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.measured.5,203,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,215.0,237,1.1023,0,16039130,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.measured.5,204,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,85.0,103,1.2118,0,517110,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.measured.5,207,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,5,173,190,1.0983,16556240,0,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.validation,208,count at NativeMethodAccessorImpl.java:0,4,217.5,230,1.0575,0,16039130,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.validation,209,count at NativeMethodAccessorImpl.java:0,2,86.0,102,1.186,0,517110,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.validation,212,count at NativeMethodAccessorImpl.java:0,5,414,432,1.0435,33112480,280,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.validation,216,count at NativeMethodAccessorImpl.java:0,1,3,3,1.0,280,0,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.warmup.0,178,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,234.0,252,1.0769,0,16039130,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.warmup.0,179,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,94.0,114,1.2128,0,517110,0,0
+bd03.zipf-0.5.AQE_SKEW_JOIN.warmup.0,182,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,5,201,205,1.0199,16556240,0,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.measured.1,220,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,88.5,94,1.0621,0,0,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.measured.1,221,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,195.0,208,1.0667,0,3374022,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.measured.1,222,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,11.5,15,1.3043,3374022,0,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.measured.2,223,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,94.0,100,1.0638,0,0,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.measured.2,224,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,209.5,229,1.0931,0,3374022,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.measured.2,225,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,13.5,19,1.4074,3374022,0,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.measured.3,226,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,83.0,89,1.0723,0,0,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.measured.3,227,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,191.5,214,1.1175,0,3374022,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.measured.3,228,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,13.5,16,1.1852,3374022,0,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.measured.4,229,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,106.0,114,1.0755,0,0,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.measured.4,230,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,226.5,239,1.0552,0,3374022,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.measured.4,231,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,12.5,16,1.28,3374022,0,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.measured.5,232,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,90.5,97,1.0718,0,0,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.measured.5,233,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,198.0,215,1.0859,0,3374022,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.measured.5,234,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,18.0,23,1.2778,3374022,0,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.validation,235,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2,91.0,98,1.0769,0,0,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.validation,236,count at NativeMethodAccessorImpl.java:0,2,108.0,119,1.1019,0,517110,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.validation,237,count at NativeMethodAccessorImpl.java:0,4,189.5,223,1.1768,0,3374022,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.validation,238,count at NativeMethodAccessorImpl.java:0,4,183.0,202,1.1038,0,16039130,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.validation,239,count at NativeMethodAccessorImpl.java:0,10,133.5,237,1.7753,19930262,560,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.validation,240,count at NativeMethodAccessorImpl.java:0,1,2,2,1.0,560,0,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.warmup.0,217,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,87.5,96,1.0971,0,0,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.warmup.0,218,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,233.5,250,1.0707,0,3374022,0,0
+bd03.zipf-0.5.BROADCAST_JOIN.warmup.0,219,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,25.0,43,1.72,3374022,0,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.1,267,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,204.0,218,1.0686,0,3374022,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.1,268,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,84.0,98,1.1667,0,517110,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.1,269,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,184.5,197,1.0678,0,16039130,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.1,270,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,112.0,133,1.1875,19930262,0,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.2,271,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,229.0,248,1.083,0,16039130,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.2,272,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,82.5,102,1.2364,0,517110,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.2,273,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,155.0,169,1.0903,0,3374022,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.2,274,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,111.0,122,1.0991,19930262,0,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.3,275,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,220.5,248,1.1247,0,16039130,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.3,276,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,158.0,167,1.057,0,3374022,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.3,277,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,98.0,112,1.1429,0,517110,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.3,278,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,113.0,117,1.0354,19930262,0,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.4,279,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,100.0,109,1.09,0,517110,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.4,280,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,169.0,193,1.142,0,3374022,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.4,281,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,183.0,209,1.1421,0,16039130,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.4,282,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,106.0,116,1.0943,19930262,0,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.5,283,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,203.5,219,1.0762,0,3374022,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.5,284,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,175.5,186,1.0598,0,16039130,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.5,285,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,80.5,91,1.1304,0,517110,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.measured.5,286,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,104.5,110,1.0526,19930262,0,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.validation,287,count at NativeMethodAccessorImpl.java:0,2,119.0,129,1.084,0,517110,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.validation,288,count at NativeMethodAccessorImpl.java:0,4,199.0,236,1.1859,0,16039130,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.validation,289,count at NativeMethodAccessorImpl.java:0,4,147.0,156,1.0612,0,3374022,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.validation,290,count at NativeMethodAccessorImpl.java:0,10,221.0,374,1.6923,36486502,560,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.validation,291,count at NativeMethodAccessorImpl.java:0,1,4,4,1.0,560,0,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.validation,292,parquet at NativeMethodAccessorImpl.java:0,1,34,34,1.0,0,0,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.validation,293,parquet at NativeMethodAccessorImpl.java:0,1,43,43,1.0,0,0,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.validation,294,count at NativeMethodAccessorImpl.java:0,2,97.5,112,1.1487,0,526602,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.validation,295,count at NativeMethodAccessorImpl.java:0,10,9.0,21,2.3333,526602,0,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.validation,296,count at NativeMethodAccessorImpl.java:0,1,5,5,1.0,0,0,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.validation,297,count at NativeMethodAccessorImpl.java:0,4,150.0,154,1.0267,0,236,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.validation,298,count at NativeMethodAccessorImpl.java:0,1,5,5,1.0,236,0,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.warmup.0,263,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,206.0,227,1.1019,0,16039130,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.warmup.0,264,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,86.5,102,1.1792,0,517110,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.warmup.0,265,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,172.0,195,1.1337,0,3374022,0,0
+bd03.zipf-0.5.EXACT_FREQ_SPLIT_AGG.warmup.0,266,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,140.5,158,1.1246,19930262,0,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.measured.1,159,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,220.0,237,1.0773,0,16039130,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.measured.1,160,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,91.5,110,1.2022,0,517110,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.measured.1,161,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,85.5,95,1.1111,16556240,0,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.measured.2,162,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,94.0,103,1.0957,0,517110,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.measured.2,163,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,185.5,218,1.1752,0,16039130,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.measured.2,164,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,79.0,94,1.1899,16556240,0,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.measured.3,165,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,222.0,238,1.0721,0,16039130,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.measured.3,166,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,86.5,105,1.2139,0,517110,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.measured.3,167,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,88.5,97,1.096,16556240,0,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.measured.4,168,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,224.0,247,1.1027,0,16039130,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.measured.4,169,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,95.5,115,1.2042,0,517110,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.measured.4,170,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,88.5,97,1.096,16556240,0,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.measured.5,171,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,102.5,113,1.1024,0,517110,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.measured.5,172,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,198.5,235,1.1839,0,16039130,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.measured.5,173,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,82.0,94,1.1463,16556240,0,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.validation,174,count at NativeMethodAccessorImpl.java:0,4,227.5,248,1.0901,0,16039130,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.validation,175,count at NativeMethodAccessorImpl.java:0,2,84.0,100,1.1905,0,517110,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.validation,176,count at NativeMethodAccessorImpl.java:0,10,172.5,185,1.0725,33112480,560,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.validation,177,count at NativeMethodAccessorImpl.java:0,1,3,3,1.0,560,0,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.warmup.0,156,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,222.0,244,1.0991,0,16039130,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.warmup.0,157,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,84.0,104,1.2381,0,517110,0,0
+bd03.zipf-0.5.NO_CHANGE_SHUFFLE.warmup.0,158,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,83.0,99,1.1928,16556240,0,0,0
+bd03.zipf-0.5.SALTED_AGG_8.measured.1,244,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,91.0,101,1.1099,0,517110,0,0
+bd03.zipf-0.5.SALTED_AGG_8.measured.1,245,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,191.0,212,1.1099,0,16039130,0,0
+bd03.zipf-0.5.SALTED_AGG_8.measured.1,246,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,124.0,126,1.0161,16556240,0,0,0
+bd03.zipf-0.5.SALTED_AGG_8.measured.2,247,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,100.0,110,1.1,0,517110,0,0
+bd03.zipf-0.5.SALTED_AGG_8.measured.2,248,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,194.0,235,1.2113,0,16039130,0,0
+bd03.zipf-0.5.SALTED_AGG_8.measured.2,249,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,109.5,132,1.2055,16556240,0,0,0
+bd03.zipf-0.5.SALTED_AGG_8.measured.3,250,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,228.0,246,1.0789,0,16039130,0,0
+bd03.zipf-0.5.SALTED_AGG_8.measured.3,251,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,83.0,100,1.2048,0,517110,0,0
+bd03.zipf-0.5.SALTED_AGG_8.measured.3,252,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,117.0,159,1.359,16556240,0,0,0
+bd03.zipf-0.5.SALTED_AGG_8.measured.4,253,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,102.5,110,1.0732,0,517110,0,0
+bd03.zipf-0.5.SALTED_AGG_8.measured.4,254,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,196.0,227,1.1582,0,16039130,0,0
+bd03.zipf-0.5.SALTED_AGG_8.measured.4,255,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,99.5,120,1.206,16556240,0,0,0
+bd03.zipf-0.5.SALTED_AGG_8.measured.5,256,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,263.5,283,1.074,0,16039130,0,0
+bd03.zipf-0.5.SALTED_AGG_8.measured.5,257,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,92.0,112,1.2174,0,517110,0,0
+bd03.zipf-0.5.SALTED_AGG_8.measured.5,258,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,99.0,109,1.101,16556240,0,0,0
+bd03.zipf-0.5.SALTED_AGG_8.validation,259,count at NativeMethodAccessorImpl.java:0,4,216.0,234,1.0833,0,16039130,0,0
+bd03.zipf-0.5.SALTED_AGG_8.validation,260,count at NativeMethodAccessorImpl.java:0,2,80.5,99,1.2298,0,517110,0,0
+bd03.zipf-0.5.SALTED_AGG_8.validation,261,count at NativeMethodAccessorImpl.java:0,10,237.0,348,1.4684,33112480,560,0,0
+bd03.zipf-0.5.SALTED_AGG_8.validation,262,count at NativeMethodAccessorImpl.java:0,1,2,2,1.0,560,0,0,0
+bd03.zipf-0.5.SALTED_AGG_8.warmup.0,241,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,109.5,120,1.0959,0,517110,0,0
+bd03.zipf-0.5.SALTED_AGG_8.warmup.0,242,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,191.0,230,1.2042,0,16039130,0,0
+bd03.zipf-0.5.SALTED_AGG_8.warmup.0,243,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,145.5,297,2.0412,16556240,0,0,0
+bd03.zipf-0.5.reference,153,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,115.5,128,1.1082,0,517110,0,0
+bd03.zipf-0.5.reference,154,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,204.0,244,1.1961,0,16039130,0,0
+bd03.zipf-0.5.reference,155,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,86.0,107,1.2442,16556240,0,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.measured.1,329,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,217.5,231,1.0621,0,13461972,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.measured.1,330,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,78.0,97,1.2436,0,517110,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.measured.1,333,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,5,153,183,1.1961,13979082,0,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.measured.2,334,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,212.5,228,1.0729,0,13461972,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.measured.2,335,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,81.0,99,1.2222,0,517110,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.measured.2,338,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,5,149,171,1.1477,13979082,0,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.measured.3,339,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,233.0,251,1.0773,0,13461972,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.measured.3,340,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,89.5,112,1.2514,0,517110,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.measured.3,343,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,5,161,197,1.2236,13979082,0,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.measured.4,344,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,224.5,244,1.0869,0,13461972,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.measured.4,345,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,97.0,115,1.1856,0,517110,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.measured.4,348,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,5,145,183,1.2621,13979082,0,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.measured.5,349,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,219.5,237,1.0797,0,13461972,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.measured.5,350,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,82.5,100,1.2121,0,517110,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.measured.5,353,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,5,155,180,1.1613,13979082,0,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.validation,354,count at <unknown>:0,4,215.5,230,1.0673,0,13461972,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.validation,355,count at <unknown>:0,2,81.0,99,1.2222,0,517110,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.validation,358,count at <unknown>:0,5,383,472,1.2324,27958164,280,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.validation,362,count at <unknown>:0,1,2,2,1.0,280,0,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.warmup.0,324,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,210.5,219,1.0404,0,13461972,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.warmup.0,325,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,83.5,103,1.2335,0,517110,0,0
+bd03.zipf-1.0.AQE_SKEW_JOIN.warmup.0,328,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,5,143,217,1.5175,13979082,0,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.measured.1,366,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,85.5,93,1.0877,0,0,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.measured.1,367,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,170.0,185,1.0882,0,2392443,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.measured.1,368,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,13.0,14,1.0769,2392443,0,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.measured.2,369,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,94.0,102,1.0851,0,0,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.measured.2,370,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,182.5,192,1.0521,0,2392443,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.measured.2,371,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,13.0,20,1.5385,2392443,0,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.measured.3,372,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,93.5,104,1.1123,0,0,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.measured.3,373,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,166.0,175,1.0542,0,2392443,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.measured.3,374,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,9.0,11,1.2222,2392443,0,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.measured.4,375,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,78.0,85,1.0897,0,0,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.measured.4,376,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,178.0,188,1.0562,0,2392443,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.measured.4,377,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,9.5,12,1.2632,2392443,0,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.measured.5,378,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,107.5,116,1.0791,0,0,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.measured.5,379,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,158.5,173,1.0915,0,2392443,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.measured.5,380,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,8.5,11,1.2941,2392443,0,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.validation,381,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2,92.5,101,1.0919,0,0,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.validation,382,count at <unknown>:0,4,158.0,167,1.057,0,2392443,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.validation,383,count at <unknown>:0,2,101.5,114,1.1232,0,517110,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.validation,384,count at <unknown>:0,4,191.5,221,1.154,0,13461972,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.validation,385,count at <unknown>:0,10,121.0,221,1.8264,16371525,560,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.validation,386,count at <unknown>:0,1,3,3,1.0,560,0,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.warmup.0,363,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,94.0,102,1.0851,0,0,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.warmup.0,364,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,170.5,176,1.0323,0,2392443,0,0
+bd03.zipf-1.0.BROADCAST_JOIN.warmup.0,365,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,24.5,45,1.8367,2392443,0,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.1,413,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,208.5,226,1.0839,0,13461972,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.1,414,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,118.5,129,1.0886,0,2392443,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.1,415,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,82.5,98,1.1879,0,517110,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.1,416,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,96.0,136,1.4167,16371525,0,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.2,417,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,154.5,171,1.1068,0,2392443,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.2,418,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,100.5,114,1.1343,0,517110,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.2,419,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,177.0,201,1.1356,0,13461972,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.2,420,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,104.0,124,1.1923,16371525,0,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.3,421,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,102.0,112,1.098,0,517110,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.3,422,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,187.5,222,1.184,0,13461972,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.3,423,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,119.0,132,1.1092,0,2392443,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.3,424,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,100.5,121,1.204,16371525,0,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.4,425,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,236.5,253,1.0698,0,13461972,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.4,426,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,90.5,108,1.1934,0,517110,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.4,427,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,144.0,158,1.0972,0,2392443,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.4,428,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,102.0,136,1.3333,16371525,0,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.5,429,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,163.5,177,1.0826,0,2392443,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.5,430,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,181.5,207,1.1405,0,13461972,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.5,431,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,85.0,100,1.1765,0,517110,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.measured.5,432,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,96.5,135,1.399,16371525,0,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.validation,433,count at <unknown>:0,2,108.5,120,1.106,0,517110,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.validation,434,count at <unknown>:0,4,210.5,248,1.1781,0,13461972,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.validation,435,count at <unknown>:0,4,122.0,137,1.123,0,2392443,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.validation,436,count at <unknown>:0,10,215.0,393,1.8279,30350607,560,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.validation,437,count at <unknown>:0,1,2,2,1.0,560,0,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.validation,438,parquet at NativeMethodAccessorImpl.java:0,1,33,33,1.0,0,0,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.validation,439,parquet at NativeMethodAccessorImpl.java:0,1,34,34,1.0,0,0,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.validation,440,count at <unknown>:0,2,97.5,109,1.1179,0,526602,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.validation,441,count at <unknown>:0,10,9.5,20,2.1053,526602,0,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.validation,442,count at <unknown>:0,1,5,5,1.0,0,0,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.validation,443,count at <unknown>:0,4,155.0,157,1.0129,0,236,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.validation,444,count at <unknown>:0,1,5,5,1.0,236,0,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.warmup.0,409,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,216.5,225,1.0393,0,13461972,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.warmup.0,410,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,135.5,146,1.0775,0,2392443,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.warmup.0,411,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,82.0,100,1.2195,0,517110,0,0
+bd03.zipf-1.0.EXACT_FREQ_SPLIT_AGG.warmup.0,412,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,92.5,132,1.427,16371525,0,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.measured.1,305,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,202.5,217,1.0716,0,13461972,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.measured.1,306,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,78.0,96,1.2308,0,517110,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.measured.1,307,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,66.5,96,1.4436,13979082,0,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.measured.2,308,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,213.0,230,1.0798,0,13461972,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.measured.2,309,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,82.0,98,1.1951,0,517110,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.measured.2,310,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,68.0,95,1.3971,13979082,0,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.measured.3,311,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,99.5,111,1.1156,0,517110,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.measured.3,312,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,206.5,237,1.1477,0,13461972,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.measured.3,313,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,72.5,105,1.4483,13979082,0,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.measured.4,314,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,209.5,233,1.1122,0,13461972,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.measured.4,315,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,95.5,113,1.1832,0,517110,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.measured.4,316,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,72.0,99,1.375,13979082,0,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.measured.5,317,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,217.0,233,1.0737,0,13461972,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.measured.5,318,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,82.5,101,1.2242,0,517110,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.measured.5,319,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,80.5,102,1.2671,13979082,0,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.validation,320,count at <unknown>:0,2,98.5,108,1.0964,0,517110,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.validation,321,count at <unknown>:0,4,185.0,218,1.1784,0,13461972,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.validation,322,count at <unknown>:0,10,140.5,193,1.3737,27958164,560,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.validation,323,count at <unknown>:0,1,2,2,1.0,560,0,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.warmup.0,302,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,98.5,109,1.1066,0,517110,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.warmup.0,303,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,185.5,219,1.1806,0,13461972,0,0
+bd03.zipf-1.0.NO_CHANGE_SHUFFLE.warmup.0,304,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,68.0,106,1.5588,13979082,0,0,0
+bd03.zipf-1.0.SALTED_AGG_8.measured.1,390,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,220.5,233,1.0567,0,13461972,0,0
+bd03.zipf-1.0.SALTED_AGG_8.measured.1,391,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,82.0,99,1.2073,0,517110,0,0
+bd03.zipf-1.0.SALTED_AGG_8.measured.1,392,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,80.0,123,1.5375,13979082,0,0,0
+bd03.zipf-1.0.SALTED_AGG_8.measured.2,393,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,223.0,238,1.0673,0,13461972,0,0
+bd03.zipf-1.0.SALTED_AGG_8.measured.2,394,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,84.5,102,1.2071,0,517110,0,0
+bd03.zipf-1.0.SALTED_AGG_8.measured.2,395,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,82.0,112,1.3659,13979082,0,0,0
+bd03.zipf-1.0.SALTED_AGG_8.measured.3,396,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,93.0,102,1.0968,0,517110,0,0
+bd03.zipf-1.0.SALTED_AGG_8.measured.3,397,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,182.0,217,1.1923,0,13461972,0,0
+bd03.zipf-1.0.SALTED_AGG_8.measured.3,398,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,91.0,110,1.2088,13979082,0,0,0
+bd03.zipf-1.0.SALTED_AGG_8.measured.4,399,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,107.5,117,1.0884,0,517110,0,0
+bd03.zipf-1.0.SALTED_AGG_8.measured.4,400,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,187.0,225,1.2032,0,13461972,0,0
+bd03.zipf-1.0.SALTED_AGG_8.measured.4,401,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,96.0,125,1.3021,13979082,0,0,0
+bd03.zipf-1.0.SALTED_AGG_8.measured.5,402,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,87.0,97,1.1149,0,517110,0,0
+bd03.zipf-1.0.SALTED_AGG_8.measured.5,403,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,180.0,210,1.1667,0,13461972,0,0
+bd03.zipf-1.0.SALTED_AGG_8.measured.5,404,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,83.5,124,1.485,13979082,0,0,0
+bd03.zipf-1.0.SALTED_AGG_8.validation,405,count at <unknown>:0,2,106.0,116,1.0943,0,517110,0,0
+bd03.zipf-1.0.SALTED_AGG_8.validation,406,count at <unknown>:0,4,187.0,224,1.1979,0,13461972,0,0
+bd03.zipf-1.0.SALTED_AGG_8.validation,407,count at <unknown>:0,10,250.0,364,1.456,27958164,560,0,0
+bd03.zipf-1.0.SALTED_AGG_8.validation,408,count at <unknown>:0,1,2,2,1.0,560,0,0,0
+bd03.zipf-1.0.SALTED_AGG_8.warmup.0,387,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,214.5,232,1.0816,0,13461972,0,0
+bd03.zipf-1.0.SALTED_AGG_8.warmup.0,388,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,81.0,98,1.2099,0,517110,0,0
+bd03.zipf-1.0.SALTED_AGG_8.warmup.0,389,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,120.0,245,2.0417,13979082,0,0,0
+bd03.zipf-1.0.reference,299,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,99.5,110,1.1055,0,517110,0,0
+bd03.zipf-1.0.reference,300,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,182.0,215,1.1813,0,13461972,0,0
+bd03.zipf-1.0.reference,301,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,71.5,103,1.4406,13979082,0,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.measured.1,475,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,179.5,195,1.0864,0,5058745,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.measured.1,476,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,78.0,92,1.1795,0,517110,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.measured.1,479,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,3,81,361,4.4568,5575855,0,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.measured.2,480,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,197.0,211,1.0711,0,5058745,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.measured.2,481,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,76.5,92,1.2026,0,517110,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.measured.2,484,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,3,80,350,4.375,5575855,0,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.measured.3,485,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,181.0,193,1.0663,0,5058745,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.measured.3,486,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,84.0,98,1.1667,0,517110,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.measured.3,489,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,3,88,362,4.1136,5575855,0,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.measured.4,490,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,204.0,221,1.0833,0,5058745,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.measured.4,491,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,87.5,109,1.2457,0,517110,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.measured.4,494,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,3,80,372,4.65,5575855,0,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.measured.5,495,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,174.0,187,1.0747,0,5058745,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.measured.5,496,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,96.5,110,1.1399,0,517110,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.measured.5,499,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,3,91,364,4.0,5575855,0,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.validation,500,count at <unknown>:0,4,191.0,209,1.0942,0,5058745,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.validation,501,count at <unknown>:0,2,90.0,105,1.1667,0,517110,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.validation,504,count at <unknown>:0,5,243,419,1.7243,11151710,280,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.validation,508,count at <unknown>:0,1,2,2,1.0,280,0,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.warmup.0,470,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,197.5,210,1.0633,0,5058745,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.warmup.0,471,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,80.5,97,1.205,0,517110,0,0
+bd03.zipf-1.5.AQE_SKEW_JOIN.warmup.0,474,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,3,85,353,4.1529,5575855,0,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.measured.1,512,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,86.0,93,1.0814,0,0,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.measured.1,513,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,97.0,100,1.0309,0,305301,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.measured.1,514,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,4.0,4,1.0,305301,0,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.measured.2,515,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,67.5,73,1.0815,0,0,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.measured.2,516,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,115.5,121,1.0476,0,305301,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.measured.2,517,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,4.0,5,1.25,305301,0,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.measured.3,518,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,99.5,108,1.0854,0,0,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.measured.3,519,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,143.0,153,1.0699,0,305301,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.measured.3,520,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,5.0,6,1.2,305301,0,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.measured.4,521,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,99.5,107,1.0754,0,0,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.measured.4,522,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,134.0,135,1.0075,0,305301,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.measured.4,523,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,5.0,5,1.0,305301,0,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.measured.5,524,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,85.5,93,1.0877,0,0,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.measured.5,525,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,120.0,126,1.05,0,305301,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.measured.5,526,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,5.0,6,1.2,305301,0,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.validation,527,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2,90.5,98,1.0829,0,0,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.validation,528,count at <unknown>:0,4,119.5,124,1.0377,0,305301,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.validation,529,count at <unknown>:0,2,102.5,114,1.1122,0,517110,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.validation,530,count at <unknown>:0,4,161.0,191,1.1863,0,5058745,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.validation,531,count at <unknown>:0,10,49.0,220,4.4898,5881156,560,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.validation,532,count at <unknown>:0,1,2,2,1.0,560,0,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.warmup.0,509,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,87.5,94,1.0743,0,0,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.warmup.0,510,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,108.5,114,1.0507,0,305301,0,0
+bd03.zipf-1.5.BROADCAST_JOIN.warmup.0,511,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,8.0,10,1.25,305301,0,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.1,559,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,124.5,132,1.0602,0,305301,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.1,560,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,164.0,173,1.0549,0,5058745,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.1,561,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,83.0,96,1.1566,0,517110,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.1,562,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,47.0,253,5.383,5881156,0,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.2,563,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,118.5,125,1.0549,0,305301,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.2,564,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,95.0,107,1.1263,0,517110,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.2,565,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,163.0,191,1.1718,0,5058745,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.2,566,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,42.5,243,5.7176,5881156,0,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.3,567,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,105.5,116,1.0995,0,517110,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.3,568,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,168.5,201,1.1929,0,5058745,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.3,569,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,99.5,106,1.0653,0,305301,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.3,570,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,44.0,249,5.6591,5881156,0,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.4,571,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,204.0,219,1.0735,0,5058745,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.4,572,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,89.0,112,1.2584,0,517110,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.4,573,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,91.0,101,1.1099,0,305301,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.4,574,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,42.5,242,5.6941,5881156,0,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.5,575,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,132.5,136,1.0264,0,305301,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.5,576,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,171.0,179,1.0468,0,5058745,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.5,577,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,86.0,102,1.186,0,517110,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.measured.5,578,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,42.5,240,5.6471,5881156,0,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.validation,579,count at <unknown>:0,2,107.0,117,1.0935,0,517110,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.validation,580,count at <unknown>:0,4,114.5,133,1.1616,0,305301,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.validation,581,count at <unknown>:0,4,138.5,157,1.1336,0,5058745,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.validation,582,count at <unknown>:0,10,101.0,442,4.3762,11457011,560,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.validation,583,count at <unknown>:0,1,3,3,1.0,560,0,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.validation,584,parquet at NativeMethodAccessorImpl.java:0,1,54,54,1.0,0,0,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.validation,585,parquet at NativeMethodAccessorImpl.java:0,1,35,35,1.0,0,0,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.validation,586,count at <unknown>:0,2,93.5,106,1.1337,0,526602,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.validation,587,count at <unknown>:0,10,8.5,21,2.4706,526602,0,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.validation,588,count at <unknown>:0,1,5,5,1.0,0,0,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.validation,589,count at <unknown>:0,4,124.0,129,1.0403,0,236,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.validation,590,count at <unknown>:0,1,2,2,1.0,236,0,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.warmup.0,555,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,199.5,217,1.0877,0,5058745,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.warmup.0,556,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,90.0,109,1.2111,0,517110,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.warmup.0,557,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,101.5,104,1.0246,0,305301,0,0
+bd03.zipf-1.5.EXACT_FREQ_SPLIT_AGG.warmup.0,558,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,46.0,274,5.9565,5881156,0,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.measured.1,451,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,94.0,104,1.1064,0,517110,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.measured.1,452,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,157.0,192,1.2229,0,5058745,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.measured.1,453,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,46.0,200,4.3478,5575855,0,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.measured.2,454,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,184.0,191,1.038,0,5058745,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.measured.2,455,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,75.5,90,1.1921,0,517110,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.measured.2,456,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,33.0,211,6.3939,5575855,0,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.measured.3,457,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,188.0,196,1.0426,0,5058745,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.measured.3,458,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,84.5,100,1.1834,0,517110,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.measured.3,459,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,41.0,203,4.9512,5575855,0,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.measured.4,460,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,192.0,206,1.0729,0,5058745,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.measured.4,461,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,80.5,96,1.1925,0,517110,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.measured.4,462,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,36.5,200,5.4795,5575855,0,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.measured.5,463,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,171.0,184,1.076,0,5058745,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.measured.5,464,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,76.0,92,1.2105,0,517110,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.measured.5,465,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,36.5,214,5.863,5575855,0,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.validation,466,count at <unknown>:0,2,102.5,115,1.122,0,517110,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.validation,467,count at <unknown>:0,4,164.5,197,1.1976,0,5058745,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.validation,468,count at <unknown>:0,10,68.0,411,6.0441,11151710,560,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.validation,469,count at <unknown>:0,1,6,6,1.0,560,0,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.warmup.0,448,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,106.5,119,1.1174,0,517110,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.warmup.0,449,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,167.0,202,1.2096,0,5058745,0,0
+bd03.zipf-1.5.NO_CHANGE_SHUFFLE.warmup.0,450,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,32.5,203,6.2462,5575855,0,0,0
+bd03.zipf-1.5.SALTED_AGG_8.measured.1,536,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,170.5,184,1.0792,0,5058745,0,0
+bd03.zipf-1.5.SALTED_AGG_8.measured.1,537,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,75.0,90,1.2,0,517110,0,0
+bd03.zipf-1.5.SALTED_AGG_8.measured.1,538,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,39.0,217,5.5641,5575855,0,0,0
+bd03.zipf-1.5.SALTED_AGG_8.measured.2,539,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,91.5,101,1.1038,0,517110,0,0
+bd03.zipf-1.5.SALTED_AGG_8.measured.2,540,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,163.5,180,1.1009,0,5058745,0,0
+bd03.zipf-1.5.SALTED_AGG_8.measured.2,541,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,36.5,211,5.7808,5575855,0,0,0
+bd03.zipf-1.5.SALTED_AGG_8.measured.3,542,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,97.0,107,1.1031,0,517110,0,0
+bd03.zipf-1.5.SALTED_AGG_8.measured.3,543,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,163.5,192,1.1743,0,5058745,0,0
+bd03.zipf-1.5.SALTED_AGG_8.measured.3,544,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,35.0,213,6.0857,5575855,0,0,0
+bd03.zipf-1.5.SALTED_AGG_8.measured.4,545,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,186.0,204,1.0968,0,5058745,0,0
+bd03.zipf-1.5.SALTED_AGG_8.measured.4,546,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,82.5,99,1.2,0,517110,0,0
+bd03.zipf-1.5.SALTED_AGG_8.measured.4,547,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,36.0,219,6.0833,5575855,0,0,0
+bd03.zipf-1.5.SALTED_AGG_8.measured.5,548,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,192.0,205,1.0677,0,5058745,0,0
+bd03.zipf-1.5.SALTED_AGG_8.measured.5,549,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,84.5,99,1.1716,0,517110,0,0
+bd03.zipf-1.5.SALTED_AGG_8.measured.5,550,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,40.0,204,5.1,5575855,0,0,0
+bd03.zipf-1.5.SALTED_AGG_8.validation,551,count at <unknown>:0,2,104.0,115,1.1058,0,517110,0,0
+bd03.zipf-1.5.SALTED_AGG_8.validation,552,count at <unknown>:0,4,162.0,197,1.216,0,5058745,0,0
+bd03.zipf-1.5.SALTED_AGG_8.validation,553,count at <unknown>:0,10,82.5,429,5.2,11151710,560,0,0
+bd03.zipf-1.5.SALTED_AGG_8.validation,554,count at <unknown>:0,1,2,2,1.0,560,0,0,0
+bd03.zipf-1.5.SALTED_AGG_8.warmup.0,533,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,213.5,229,1.0726,0,5058745,0,0
+bd03.zipf-1.5.SALTED_AGG_8.warmup.0,534,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,89.0,106,1.191,0,517110,0,0
+bd03.zipf-1.5.SALTED_AGG_8.warmup.0,535,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,35.0,203,5.8,5575855,0,0,0
+bd03.zipf-1.5.reference,445,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,193.5,211,1.0904,0,5058745,0,0
+bd03.zipf-1.5.reference,446,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,75.0,89,1.1867,0,517110,0,0
+bd03.zipf-1.5.reference,447,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,35.0,223,6.3714,5575855,0,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.measured.1,621,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,198.5,214,1.0781,0,1799823,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.measured.1,622,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,103.0,119,1.1553,0,517110,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.measured.1,625,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,247.0,372,1.5061,2316933,0,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.measured.2,626,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,185.5,198,1.0674,0,1799823,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.measured.2,627,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,99.0,114,1.1515,0,517110,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.measured.2,630,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,246.5,376,1.5254,2316933,0,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.measured.3,631,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,195.5,208,1.0639,0,1799823,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.measured.3,632,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,95.0,113,1.1895,0,517110,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.measured.3,635,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,252.0,383,1.5198,2316933,0,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.measured.4,636,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,177.0,189,1.0678,0,1799823,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.measured.4,637,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,78.5,94,1.1975,0,517110,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.measured.4,640,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,240.5,364,1.5135,2316933,0,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.measured.5,641,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,164.5,180,1.0942,0,1799823,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.measured.5,642,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,86.0,100,1.1628,0,517110,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.measured.5,645,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,246.0,378,1.5366,2316933,0,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.validation,646,count at <unknown>:0,4,181.0,191,1.0552,0,1799823,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.validation,647,count at <unknown>:0,2,83.5,98,1.1737,0,517110,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.validation,650,count at <unknown>:0,3,210,773,3.681,4633866,168,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.validation,654,count at <unknown>:0,1,2,2,1.0,168,0,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.warmup.0,616,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,178.0,196,1.1011,0,1799823,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.warmup.0,617,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,87.5,103,1.1771,0,517110,0,0
+bd03.zipf-2.0.AQE_SKEW_JOIN.warmup.0,620,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,241.5,374,1.5487,2316933,0,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.measured.1,658,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,85.0,91,1.0706,0,0,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.measured.1,659,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,114.0,118,1.0351,0,47811,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.measured.1,660,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,4.0,5,1.25,47811,0,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.measured.2,661,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,90.0,97,1.0778,0,0,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.measured.2,662,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,111.0,111,1.0,0,47811,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.measured.2,663,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,4.0,5,1.25,47811,0,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.measured.3,664,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,79.5,85,1.0692,0,0,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.measured.3,665,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,100.5,105,1.0448,0,47811,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.measured.3,666,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,4.0,4,1.0,47811,0,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.measured.4,667,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,76.0,84,1.1053,0,0,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.measured.4,668,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,130.0,131,1.0077,0,47811,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.measured.4,669,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,4.0,4,1.0,47811,0,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.measured.5,670,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,92.5,99,1.0703,0,0,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.measured.5,671,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,114.0,116,1.0175,0,47811,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.measured.5,672,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,3.0,4,1.3333,47811,0,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.validation,673,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2,93.5,101,1.0802,0,0,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.validation,674,count at <unknown>:0,4,122.0,131,1.0738,0,47811,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.validation,675,count at <unknown>:0,4,167.5,179,1.0687,0,1799823,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.validation,676,count at <unknown>:0,2,80.0,93,1.1625,0,517110,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.validation,677,count at <unknown>:0,10,47.0,283,6.0213,2364744,560,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.validation,678,count at <unknown>:0,1,2,2,1.0,560,0,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.warmup.0,655,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,88.5,95,1.0734,0,0,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.warmup.0,656,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,123.0,127,1.0325,0,47811,0,0
+bd03.zipf-2.0.BROADCAST_JOIN.warmup.0,657,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,5.0,13,2.6,47811,0,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.1,705,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,121.5,124,1.0206,0,47811,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.1,706,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,168.0,178,1.0595,0,1799823,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.1,707,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,79.0,95,1.2025,0,517110,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.1,708,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,25.0,350,14.0,2364744,0,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.2,709,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,183.5,194,1.0572,0,1799823,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.2,710,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,86.5,94,1.0867,0,47811,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.2,711,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,83.5,96,1.1497,0,517110,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.2,712,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,29.0,342,11.7931,2364744,0,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.3,713,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,93.0,103,1.1075,0,517110,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.3,714,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,103.5,115,1.1111,0,47811,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.3,715,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,134.5,149,1.1078,0,1799823,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.3,716,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,25.5,339,13.2941,2364744,0,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.4,717,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,123.5,127,1.0283,0,47811,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.4,718,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,161.0,171,1.0621,0,1799823,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.4,719,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,80.5,94,1.1677,0,517110,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.4,720,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,28.5,353,12.386,2364744,0,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.5,721,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,174.0,186,1.069,0,1799823,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.5,722,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,90.5,104,1.1492,0,517110,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.5,723,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,107.0,114,1.0654,0,47811,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.measured.5,724,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,24.0,334,13.9167,2364744,0,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.validation,725,count at <unknown>:0,4,182.0,187,1.0275,0,1799823,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.validation,726,count at <unknown>:0,2,83.5,101,1.2096,0,517110,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.validation,727,count at <unknown>:0,4,101.5,110,1.0837,0,47811,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.validation,728,count at <unknown>:0,10,76.0,621,8.1711,4681677,560,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.validation,729,count at <unknown>:0,1,2,2,1.0,560,0,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.warmup.0,701,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,89.5,100,1.1173,0,517110,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.warmup.0,702,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,99.0,116,1.1717,0,47811,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.warmup.0,703,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,134.5,145,1.0781,0,1799823,0,0
+bd03.zipf-2.0.EXACT_FREQ_SPLIT_AGG.warmup.0,704,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,27.5,372,13.5273,2364744,0,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.measured.1,597,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,96.0,106,1.1042,0,517110,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.measured.1,598,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,145.0,177,1.2207,0,1799823,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.measured.1,599,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,17.0,290,17.0588,2316933,0,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.measured.2,600,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,108.0,119,1.1019,0,517110,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.measured.2,601,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,159.0,193,1.2138,0,1799823,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.measured.2,602,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,18.0,303,16.8333,2316933,0,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.measured.3,603,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,100.5,111,1.1045,0,517110,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.measured.3,604,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,148.0,184,1.2432,0,1799823,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.measured.3,605,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,17.0,290,17.0588,2316933,0,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.measured.4,606,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,86.0,96,1.1163,0,517110,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.measured.4,607,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,162.0,183,1.1296,0,1799823,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.measured.4,608,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,18.5,303,16.3784,2316933,0,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.measured.5,609,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,105.5,115,1.09,0,517110,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.measured.5,610,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,156.5,186,1.1885,0,1799823,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.measured.5,611,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,18.5,308,16.6486,2316933,0,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.validation,612,count at <unknown>:0,4,182.0,192,1.0549,0,1799823,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.validation,613,count at <unknown>:0,2,83.5,99,1.1856,0,517110,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.validation,614,count at <unknown>:0,10,39.0,583,14.9487,4633866,560,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.validation,615,count at <unknown>:0,1,2,2,1.0,560,0,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.warmup.0,594,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,169.0,183,1.0828,0,1799823,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.warmup.0,595,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,78.5,91,1.1592,0,517110,0,0
+bd03.zipf-2.0.NO_CHANGE_SHUFFLE.warmup.0,596,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,16.5,287,17.3939,2316933,0,0,0
+bd03.zipf-2.0.SALTED_AGG_8.measured.1,682,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,102.0,112,1.098,0,517110,0,0
+bd03.zipf-2.0.SALTED_AGG_8.measured.1,683,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,157.5,187,1.1873,0,1799823,0,0
+bd03.zipf-2.0.SALTED_AGG_8.measured.1,684,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,22.0,312,14.1818,2316933,0,0,0
+bd03.zipf-2.0.SALTED_AGG_8.measured.2,685,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,106.0,116,1.0943,0,517110,0,0
+bd03.zipf-2.0.SALTED_AGG_8.measured.2,686,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,158.0,201,1.2722,0,1799823,0,0
+bd03.zipf-2.0.SALTED_AGG_8.measured.2,687,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,19.5,301,15.4359,2316933,0,0,0
+bd03.zipf-2.0.SALTED_AGG_8.measured.3,688,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,177.0,187,1.0565,0,1799823,0,0
+bd03.zipf-2.0.SALTED_AGG_8.measured.3,689,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,84.0,101,1.2024,0,517110,0,0
+bd03.zipf-2.0.SALTED_AGG_8.measured.3,690,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,23.5,323,13.7447,2316933,0,0,0
+bd03.zipf-2.0.SALTED_AGG_8.measured.4,691,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,199.0,214,1.0754,0,1799823,0,0
+bd03.zipf-2.0.SALTED_AGG_8.measured.4,692,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,95.5,118,1.2356,0,517110,0,0
+bd03.zipf-2.0.SALTED_AGG_8.measured.4,693,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,19.5,299,15.3333,2316933,0,0,0
+bd03.zipf-2.0.SALTED_AGG_8.measured.5,694,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,167.0,186,1.1138,0,1799823,0,0
+bd03.zipf-2.0.SALTED_AGG_8.measured.5,695,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,79.0,91,1.1519,0,517110,0,0
+bd03.zipf-2.0.SALTED_AGG_8.measured.5,696,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,18.5,303,16.3784,2316933,0,0,0
+bd03.zipf-2.0.SALTED_AGG_8.validation,697,count at <unknown>:0,2,104.5,115,1.1005,0,517110,0,0
+bd03.zipf-2.0.SALTED_AGG_8.validation,698,count at <unknown>:0,4,159.0,187,1.1761,0,1799823,0,0
+bd03.zipf-2.0.SALTED_AGG_8.validation,699,count at <unknown>:0,10,67.5,593,8.7852,4633866,560,0,0
+bd03.zipf-2.0.SALTED_AGG_8.validation,700,count at <unknown>:0,1,3,3,1.0,560,0,0,0
+bd03.zipf-2.0.SALTED_AGG_8.warmup.0,679,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,195.5,201,1.0281,0,1799823,0,0
+bd03.zipf-2.0.SALTED_AGG_8.warmup.0,680,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,92.0,109,1.1848,0,517110,0,0
+bd03.zipf-2.0.SALTED_AGG_8.warmup.0,681,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,48.5,320,6.5979,2316933,0,0,0
+bd03.zipf-2.0.reference,591,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,4,175.5,193,1.0997,0,1799823,0,0
+bd03.zipf-2.0.reference,592,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,2,80.0,96,1.2,0,517110,0,0
+bd03.zipf-2.0.reference,593,collect at /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/scripts/experiments/benchmark_local_tpcds_strategies.py:155,10,21.0,2253,107.2857,2316933,0,0,0

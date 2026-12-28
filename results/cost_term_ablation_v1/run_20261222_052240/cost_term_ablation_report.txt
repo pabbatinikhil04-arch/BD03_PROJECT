@@ -1,0 +1,44 @@
+BD-03 COST-TERM ABLATION AND EVIDENCE REPORT
+Generated UTC: 2026-12-22T05:22:40.392614+00:00
+Project root: /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT
+
+INPUT VALIDATION
+Oracle measured run rows: 520 (expected 520)
+Oracle event rows: 624 (expected 624)
+Oracle strategy profiles: 104 (expected 104)
+Sampled strategy summaries: 104 (expected 104)
+Missing measured event IDs: 0
+Oracle/sample validations passed: 208/208
+
+OBSERVED COMPONENT ABLATION (EXPLANATORY ONLY)
+These LODO regressions use post-execution Spark metrics. They are NOT valid pre-execution selector models.
+FULL_OBSERVED_COMPONENTS: MAPE=413.404518%; Spearman=; observations=104; folds=3
+NO_SHUFFLE: MAPE=413.404518%; Spearman=; observations=104; folds=3
+NO_CPU: MAPE=413.404518%; Spearman=; observations=104; folds=3
+NO_IMBALANCE: MAPE=413.404518%; Spearman=; observations=104; folds=3
+NO_SPILL: MAPE=413.404518%; Spearman=; observations=104; folds=3
+NO_GC: MAPE=413.404518%; Spearman=; observations=104; folds=3
+NO_PEAK_MEMORY: MAPE=413.404518%; Spearman=; observations=104; folds=3
+
+REPLICATION COMPONENT
+NOT MEASURED: current event schema has no broadcast replication bytes. Do not treat a broadcast plan flag as replication volume.
+A proper replication ablation requires capturing BroadcastExchange data size/bytes or calculating a documented pre-execution broadcast-size estimate.
+
+COST COMPONENT ASSOCIATIONS
+median_total_shuffle_bytes: Pearson=0.350261; Spearman=0.657027
+median_executor_cpu_time_ns: Pearson=0.889402; Spearman=0.864142
+median_max_stage_max_median_ratio: Pearson=0.751371; Spearman=0.515364
+median_total_spill_bytes: Pearson=; Spearman=
+median_jvm_gc_time_ms: Pearson=0.234498; Spearman=0.273915
+median_max_peak_execution_memory_bytes: Pearson=0.590842; Spearman=0.730118
+broadcast_plan_flag: Pearson=-0.337792; Spearman=-0.397208
+
+CAMPAIGN COMPARISON LIMITATION
+Oracle and sampled campaigns were run separately. Timing deltas are descriptive, not causal speedups.
+Exact-frequency split and sampled-estimate split remain different algorithms and are not pooled.
+
+EVALUATOR STATUS
+PASS: input integrity, event-to-run matching, and observed-component ablation outputs generated.
+PARTIAL: replication-byte ablation remains unavailable; JOB multiway workloads, paper-faithful BPAG-R validation, pre-execution cost-term ablation, Catalyst selector integration, larger scales and multi-node evidence remain separate requirements.
+
+FINAL STATUS: PASS_WITH_REMAINING_REQUIREMENTS

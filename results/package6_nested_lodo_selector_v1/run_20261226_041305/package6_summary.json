@@ -1,0 +1,49 @@
+{
+  "status": "PASS_ANALYSIS_COMPLETED",
+  "package": "Package 6 nested LODO selector validation",
+  "package1_input_run": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/package1_cost_model_completion_v1/run_20261222_053052",
+  "package5_input_run": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/skew_aware_aggregation_v1/run_20261224_144616",
+  "campaigns": 2,
+  "alpha_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "outer_holdout": "leave-one-dataset-out",
+  "inner_tuning": "leave-one-training-dataset-out; uses outer-training datasets only",
+  "spark_launched": false,
+  "post_execution_predictor_leakage": "NONE_BY_FEATURE_WHITELIST_AUDIT",
+  "metrics": [
+    {
+      "campaign": "ORACLE",
+      "method": "NESTED_LODO_RIDGE_ALPHA_TUNING",
+      "outer_datasets": 3,
+      "prediction_rows": 104,
+      "key_groups": 26,
+      "mape_percent": 10.665459824033457,
+      "spearman": 0.7757921689960525,
+      "selector_accuracy_percent": 57.69230769230769,
+      "mean_regret_percent": 2.720570284527927,
+      "groups_within_10pct_regret_percent": 100.0,
+      "per_query_accuracy_percent": 100.0,
+      "per_query_mean_regret_percent": 0.0
+    },
+    {
+      "campaign": "SAMPLED_15PCT_SEED42",
+      "method": "NESTED_LODO_RIDGE_ALPHA_TUNING",
+      "outer_datasets": 3,
+      "prediction_rows": 104,
+      "key_groups": 26,
+      "mape_percent": 18.377170889050618,
+      "spearman": 0.2482556278672784,
+      "selector_accuracy_percent": 46.15384615384615,
+      "mean_regret_percent": 11.250525522860325,
+      "groups_within_10pct_regret_percent": 65.38461538461539,
+      "per_query_accuracy_percent": 66.66666666666667,
+      "per_query_mean_regret_percent": 1.2640828516483256
+    }
+  ],
+  "note": "No model or strategy is claimed to meet evaluator targets unless evaluator_target_status.csv says PASS. Package 5 aggregation timings remain a separate workload diagnostic."
+}

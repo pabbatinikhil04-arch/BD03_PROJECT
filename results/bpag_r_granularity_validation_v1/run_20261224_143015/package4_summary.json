@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "spark_version": "3.5.7",
+  "datasets": [
+    "zipf-0.5",
+    "zipf-1.0",
+    "zipf-1.5",
+    "zipf-2.0"
+  ],
+  "rows_per_dataset": 100000,
+  "keys": 2000,
+  "sample_ratio": 0.15,
+  "source_partitions_executor_cores": 36,
+  "measured_runs_per_strategy_per_dataset": 5,
+  "warmups_per_strategy_per_dataset": 1,
+  "strategies": [
+    "SPARK_DEFAULT_PARTITIONBY",
+    "BPAG_R_ADJUSTED_PARTITIONBY"
+  ],
+  "correctness_validations": 8,
+  "correctness_failures": 0,
+  "package3_reference": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/bpag_r_fidelity_audit_v1/run_20261224_141846",
+  "important_scope": "RDD-level prototype. Not a JVM Partitioner patch, Spark SQL physical planner extension, or Catalyst rule.",
+  "granularity_scope": "Equation 11 raw calculation plus explicit deterministic GCD reconstruction policy; not claimed to be a verbatim implementation of an underspecified paper adjustment search."
+}

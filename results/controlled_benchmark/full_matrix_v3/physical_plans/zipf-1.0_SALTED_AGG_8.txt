@@ -1,0 +1,18 @@
+*(5) HashAggregate(keys=[customer_key#2182L], functions=[sum(_partial_count#2681L)], output=[customer_key#2182L, sales_rows#2689L])
++- *(5) HashAggregate(keys=[customer_key#2182L], functions=[partial_sum(_partial_count#2681L)], output=[customer_key#2182L, sum#2693L])
+   +- *(5) HashAggregate(keys=[customer_key#2182L, _salt#2675L], functions=[count(1)], output=[customer_key#2182L, _partial_count#2681L])
+      +- *(5) HashAggregate(keys=[customer_key#2182L, _salt#2675L], functions=[partial_count(1)], output=[customer_key#2182L, _salt#2675L, count#2695L])
+         +- *(5) Project [customer_key#2182L, pmod(monotonically_increasing_id(), 8) AS _salt#2675L]
+            +- *(5) SortMergeJoin [customer_key#2182L], [customer_key#2221L], Inner
+               :- *(2) Sort [customer_key#2182L ASC NULLS FIRST], false, 0
+               :  +- Exchange hashpartitioning(customer_key#2182L, 10), ENSURE_REQUIREMENTS, [plan_id=16364]
+               :     +- *(1) Project [ss_customer_sk#2139L AS customer_key#2182L]
+               :        +- *(1) Filter isnotnull(ss_customer_sk#2139L)
+               :           +- *(1) ColumnarToRow
+               :              +- FileScan parquet [ss_customer_sk#2139L] Batched: true, DataFilters: [isnotnull(ss_customer_sk#2139L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/zipf-1.0/stor..., PartitionFilters: [], PushedFilters: [IsNotNull(ss_customer_sk)], ReadSchema: struct<ss_customer_sk:bigint>
+               +- *(4) Sort [customer_key#2221L ASC NULLS FIRST], false, 0
+                  +- Exchange hashpartitioning(customer_key#2221L, 10), ENSURE_REQUIREMENTS, [plan_id=16374]
+                     +- *(3) Project [c_customer_sk#2185L AS customer_key#2221L]
+                        +- *(3) Filter isnotnull(c_customer_sk#2185L)
+                           +- *(3) ColumnarToRow
+                              +- FileScan parquet [c_customer_sk#2185L] Batched: true, DataFilters: [isnotnull(c_customer_sk#2185L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/tpcds-sf1/cus..., PartitionFilters: [], PushedFilters: [IsNotNull(c_customer_sk)], ReadSchema: struct<c_customer_sk:bigint>

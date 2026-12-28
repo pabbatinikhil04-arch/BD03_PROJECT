@@ -1,0 +1,16 @@
+table,group_key,run,execution_time_sec
+movie_info,info_type_id,1,0.7324
+movie_info,info_type_id,2,0.3309
+movie_info,info_type_id,3,0.3124
+movie_info,info_type_id,4,0.2862
+movie_info,info_type_id,5,0.2561
+movie_companies,company_id,1,0.3979
+movie_companies,company_id,2,0.3838
+movie_companies,company_id,3,0.3961
+movie_companies,company_id,4,0.4205
+movie_companies,company_id,5,0.3554
+movie_keyword,keyword_id,1,0.3667
+movie_keyword,keyword_id,2,0.3346
+movie_keyword,keyword_id,3,0.3143
+movie_keyword,keyword_id,4,0.3837
+movie_keyword,keyword_id,5,0.3733

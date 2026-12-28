@@ -1,0 +1,24 @@
+{
+  "status": "PASS_PACKAGE11_SELECTOR_CALIBRATION_AUDIT",
+  "input_package10_run": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_multiway_groupby_v1/run_20261226_043851",
+  "spark_version": "3.5.7",
+  "workload_count": 3,
+  "strategy_observation_count": 15,
+  "correctness_pass_count": 15,
+  "correctness_fail_count": 0,
+  "empirical_winners": {
+    "3WAY_INFO_TYPE": "AQE",
+    "4WAY_COMPANY": "DEFAULT",
+    "4WAY_KEYWORD": "DEFAULT"
+  },
+  "default_policy_exact_winner_accuracy_pct": 66.66666666666667,
+  "default_policy_within_10pct_pct": 100.0,
+  "aqe_policy_exact_winner_accuracy_pct": 33.333333333333336,
+  "aqe_policy_within_10pct_pct": 100.0,
+  "trained_selector_created": false,
+  "reason_no_trained_selector": "Only three bounded workload classes; current observations are insufficient for credible held-out selector calibration.",
+  "bpagr_covered_in_package10": false,
+  "catalyst_or_jvm_integration": false,
+  "multi_node_validation": false,
+  "output_directory": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/package11_selector_calibration_v1/run_20261226_044639"
+}

@@ -1,0 +1,14 @@
+telemetry_field,row_count,nonzero_rows,unique_values,minimum,median,maximum,variation_status,allowed_as_preexecution_predictor
+median_executor_run_time_ms,90,90,64,116.0,171.5,289.0,VARIES,False
+median_executor_cpu_time_ms,90,90,90,135.489549,190.878566,338.101995,VARIES,False
+median_jvm_gc_time_ms,90,84,23,0.0,24.0,43.0,VARIES,False
+median_shuffle_read_bytes,90,90,34,1233.0,5183.0,14368.0,VARIES,False
+median_shuffle_write_bytes,90,90,34,1233.0,5183.0,14368.0,VARIES,False
+median_memory_bytes_spilled,90,0,1,0.0,0.0,0.0,CONSTANT_OR_ZERO_REVIEW,False
+median_disk_bytes_spilled,90,0,1,0.0,0.0,0.0,CONSTANT_OR_ZERO_REVIEW,False
+median_input_bytes,90,90,6,14951.0,16645.0,18073.0,VARIES,False
+median_output_bytes,90,0,1,0.0,0.0,0.0,CONSTANT_OR_ZERO_REVIEW,False
+median_peak_execution_memory_max_bytes,90,90,12,33819616.0,42256344.0,50708432.0,VARIES,False
+median_task_max_to_median_run_time_ratio,90,90,18,3.0,7.0,27.0,VARIES,False
+median_shuffle_fetch_wait_time_ms,90,0,1,0.0,0.0,0.0,CONSTANT_OR_ZERO_REVIEW,False
+median_shuffle_write_time_ms,90,90,90,2.569296,4.824387,17.673496,VARIES,False

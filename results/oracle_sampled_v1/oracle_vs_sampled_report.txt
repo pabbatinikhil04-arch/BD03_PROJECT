@@ -1,0 +1,19 @@
+BD-03 ORACLE VS SAMPLED HEAVY-KEY COMPARISON
+Datasets: zipf-1.0, zipf-1.5, zipf-2.0
+Oracle threshold: estimated/exact frequency share > 1.00%
+Sampling estimate files processed: 30
+Oracle key groups: 26
+Selection uses estimated_frequency only.
+Exact per-key counts are joined only after selection for benchmark correctness checks and overlap evaluation.
+Do not use exact_frequency_validation_only as a sampled selector feature.
+
+PER DATASET / RATE POOLED SUMMARY
+zipf-1.0 rate=15%: precision=1.0000, recall=1.0000, F1=1.0000, files=5
+zipf-1.0 rate=3%: precision=1.0000, recall=0.9250, F1=0.9610, files=5
+zipf-1.5 rate=15%: precision=1.0000, recall=1.0000, F1=1.0000, files=5
+zipf-1.5 rate=3%: precision=1.0000, recall=1.0000, F1=1.0000, files=5
+zipf-2.0 rate=15%: precision=1.0000, recall=1.0000, F1=1.0000, files=5
+zipf-2.0 rate=3%: precision=1.0000, recall=1.0000, F1=1.0000, files=5
+
+Next: choose a sample rate/seed protocol before running sampled-key strategy benchmarks.
+The generated benchmark-compatible lists include exact_frequency solely for the benchmark's input-count validation.

@@ -159,7 +159,8 @@ for case in datasets:
         case,
         groups,
         round(elapsed, 4),
-        PARTITIONS
+        PARTITIONS,
+        mismatches
     ])
 
 with open(output_file, "w", newline="") as f:
@@ -169,7 +170,8 @@ with open(output_file, "w", newline="") as f:
         "dataset",
         "result_groups",
         "elapsed_seconds",
-        "partitions"
+        "partitions",
+        "correctness_mismatches"
     ])
     writer.writerows(results)
 

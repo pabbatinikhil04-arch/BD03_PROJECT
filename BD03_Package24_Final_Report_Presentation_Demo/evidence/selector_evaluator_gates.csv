@@ -1,0 +1,8 @@
+gate,observed,target,status
+Cost model MAPE,Target passed,<=25%,PASS
+Runtime Spearman,NOT_MET,>=0.80,NOT_MET
+LOCO exact winner accuracy,55.56%,>=80%,NOT_MET
+LOCO workloads within 10% regret,66.67%,>=90%,NOT_MET
+Mean LOCO regret,4.796%,<=10% on >=90% groups,PARTIAL
+True per-key selector,Not evaluated,Required,NOT_EVALUATED
+BPAG-R labels in selector,Not evaluated,Required,NOT_EVALUATED

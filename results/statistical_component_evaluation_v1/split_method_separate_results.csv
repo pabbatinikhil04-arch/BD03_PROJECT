@@ -1,0 +1,27 @@
+dataset,key,oracle_exact_frequency_split_median_seconds,sampled_estimate_split_median_seconds,method_note
+zipf-1.0,1,0.3890001459949417,0.42307535401778296,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.0,2,0.2954572769958759,0.33881700300844386,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.0,3,0.24082897799962666,0.2527551890234463,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.0,4,0.22418970499711577,0.3088732080068439,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.0,5,0.22614031498960685,0.31831009397865273,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.0,6,0.24983043799875304,0.3156098859908525,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.0,7,0.22109184099826962,0.27392398699885234,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.0,8,0.21123353400616907,0.25292462299694307,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.5,1,0.3982438910024939,0.46935512201162055,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.5,10,0.20302840899967123,0.31937656400259584,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.5,11,0.19659664599748794,0.2687651730084326,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.5,2,0.28794097299396526,0.2984296939976048,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.5,3,0.251925641001435,0.24010871598147787,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.5,4,0.22497436100093182,0.25505514099495485,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.5,5,0.23168795800302178,0.26208689500344917,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.5,6,0.21462910099944565,0.2743772440007888,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.5,7,0.19685089000267908,0.26301645900821313,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.5,8,0.20741112799441908,0.38312445001793094,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-1.5,9,0.21585252400836907,0.3894556869927328,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-2.0,1,0.5157607090077363,0.633914119011024,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-2.0,2,0.28035110600467306,0.29980529501335695,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-2.0,3,0.2339307440124685,0.2710084579885006,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-2.0,4,0.20768486500310246,0.30898778900154866,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-2.0,5,0.203272653001477,0.2780678670096677,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-2.0,6,0.1924380559939891,0.22822865602211095,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect
+zipf-2.0,7,0.18818236800143495,0.25582959500025027,different frequency inputs/algorithms; do not interpret as a controlled paired strategy effect

@@ -1,0 +1,21 @@
+dataset,strategy,predicted_seconds_full_fit,fit_scope
+tpcds-sf1,BROADCAST,0.5565881759436474,all available V3 datasets; use LODO metrics for evaluation
+tpcds-sf1,NO_CHANGE,0.7811643198045655,all available V3 datasets; use LODO metrics for evaluation
+tpcds-sf1,SALTING,0.7949958485740698,all available V3 datasets; use LODO metrics for evaluation
+tpcds-sf1,SPLIT,0.9291364436699124,all available V3 datasets; use LODO metrics for evaluation
+zipf-0.5,BROADCAST,0.5236947879259186,all available V3 datasets; use LODO metrics for evaluation
+zipf-0.5,NO_CHANGE,0.7482709317868367,all available V3 datasets; use LODO metrics for evaluation
+zipf-0.5,SALTING,0.7735762406889258,all available V3 datasets; use LODO metrics for evaluation
+zipf-0.5,SPLIT,0.93908823482693,all available V3 datasets; use LODO metrics for evaluation
+zipf-1.0,BROADCAST,0.4809850738225086,all available V3 datasets; use LODO metrics for evaluation
+zipf-1.0,NO_CHANGE,0.7055612176834266,all available V3 datasets; use LODO metrics for evaluation
+zipf-1.0,SALTING,0.7442017951542182,all available V3 datasets; use LODO metrics for evaluation
+zipf-1.0,SPLIT,0.946174835849589,all available V3 datasets; use LODO metrics for evaluation
+zipf-1.5,BROADCAST,0.414987081818782,all available V3 datasets; use LODO metrics for evaluation
+zipf-1.5,NO_CHANGE,0.6395632256797,all available V3 datasets; use LODO metrics for evaluation
+zipf-1.5,SALTING,0.678196621125744,all available V3 datasets; use LODO metrics for evaluation
+zipf-1.5,SPLIT,0.8801500248608723,all available V3 datasets; use LODO metrics for evaluation
+zipf-2.0,BROADCAST,0.3435469074630651,all available V3 datasets; use LODO metrics for evaluation
+zipf-2.0,NO_CHANGE,0.5681230513239831,all available V3 datasets; use LODO metrics for evaluation
+zipf-2.0,SALTING,0.6007004655202198,all available V3 datasets; use LODO metrics for evaluation
+zipf-2.0,SPLIT,0.7860957164770841,all available V3 datasets; use LODO metrics for evaluation

@@ -1,0 +1,4 @@
+table,group_key,distinct_groups,execution_time_sec
+movie_info,info_type_id,71,1.9429
+movie_companies,company_id,234997,0.7484
+movie_keyword,keyword_id,134170,0.4827

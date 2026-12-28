@@ -1,0 +1,6 @@
+metric,value,target,status
+LODO MAPE (%),9.689373823844297,<=25,PASS
+LODO Spearman,0.8655713218820017,>=0.80,PASS
+Per-key-group selector accuracy (%),57.69230769230769,>=80,NOT_MET
+Mean regret (%),2.575758483304483,minimize; evaluator target <=10% for >=90% of groups,REVIEW
+Key groups within 10% regret (%),100.0,>=90,PASS

@@ -1,0 +1,8 @@
+input_name,path,exists,bytes
+oracle_summary,/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/per_key_group_benchmark_v1/per_key_group_strategy_summary.csv,True,16866
+oracle_validation,/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/per_key_group_benchmark_v1/per_key_group_validation.csv,True,4239
+oracle_events,/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/per_key_group_benchmark_v1/event_extraction_v1/per_key_group_event_metrics.csv,True,147182
+sampled_summary,/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/sampled_key_benchmark_v1/15pct_seed42/sampled_key_benchmark_summary.csv,True,17800
+sampled_validation,/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/sampled_key_benchmark_v1/15pct_seed42/sampled_key_benchmark_validation.csv,True,5805
+sampled_coverage,/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/sampled_key_benchmark_v1/15pct_seed42/sampled_key_oracle_coverage.csv,True,460
+skew_statistics,/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/skew_statistics.csv,True,469

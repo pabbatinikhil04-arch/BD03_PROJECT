@@ -1,0 +1,57 @@
+BD-03 EVENT EXTRACTION AND VALIDATION REPORT
+Generated UTC: 2026-12-22T04:31:21.390975+00:00
+Project root: /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT
+
+Benchmark runs: 624 (measured=520, warmup=104)
+Strategy validation rows: 104
+Strategy summary rows: 104
+Oracle groups: 26
+Event metric rows: 624
+Spark event files: 1
+Successful task events: 12982
+Mapped job groups: 624/624
+Unmapped tasks: 20
+Ambiguous tasks: 0
+
+CHECK RESULTS
+[PASS] Run row count: found 624; expected 624
+[PASS] Measured run count: found 520; expected 520
+[PASS] Warm-up run count: found 104; expected 104
+[PASS] Correctness validation count: found 104; expected 104
+[PASS] Strategy summary count: found 104; expected 104
+[PASS] Exhaustive winner count: found 26; expected 26
+[PASS] Physical plan count: found 104; expected 104
+[PASS] Four strategy set: found strategies: ['BROADCAST_JOIN', 'EXACT_FREQ_SPLIT_AGG', 'NO_CHANGE_SHUFFLE', 'SALTED_AGG_8']
+[PASS] Unique job group IDs: unique IDs 624 / 624
+[PASS] Strategy result correctness: failed validation rows: 0
+[PASS] Run-level correctness: failed run rows: 0
+[PASS] Four strategies per key: key groups=26; combinations=104
+[PASS] Five measured runs per strategy: bad summary rows: 0
+[PASS] Physical-plan audit: failed plan rows: 0
+[PASS] Broadcast plan evidence: BroadcastHashJoin rows: 26 / 26
+[PASS] Event metric rows: found 624; expected 624
+[PASS] Unique event job group IDs: unique IDs 624 / 624
+[PASS] Run/event job group alignment: missing event IDs=0; extra IDs=0
+[PASS] Mapped task metrics for every group: groups without mapped task metrics: 0
+[PASS] Extractor group mapping audit: groups without metrics=0; ambiguous tasks=0
+[PASS] Invalid event JSON lines: invalid lines=0
+[PASS] Completed event log: in-progress files=0
+[PASS] Event metric schema: missing columns: []
+[PASS] Non-negative executor_run_time_ms: negative/invalid rows=0
+[PASS] Non-negative executor_cpu_time_ns: negative/invalid rows=0
+[PASS] Non-negative shuffle_read_bytes: negative/invalid rows=0
+[PASS] Non-negative shuffle_write_bytes: negative/invalid rows=0
+[PASS] Non-negative shuffle_records_read: negative/invalid rows=0
+[PASS] Non-negative shuffle_records_written: negative/invalid rows=0
+[PASS] Non-negative memory_bytes_spilled: negative/invalid rows=0
+[PASS] Non-negative disk_bytes_spilled: negative/invalid rows=0
+[PASS] Non-negative max_peak_execution_memory_bytes: negative/invalid rows=0
+[PASS] Non-negative input_bytes: negative/invalid rows=0
+[PASS] Non-negative output_bytes: negative/invalid rows=0
+[PASS] Non-negative max_stage_max_median_ratio: negative/invalid rows=0
+[PASS] Metric populated: shuffle_read_bytes: total=253243378.000
+[PASS] Metric populated: shuffle_write_bytes: total=253243378.000
+[PASS] Metric populated: executor_run_time_ms: total=164295.000
+[PASS] Metric populated: executor_cpu_time_ns: total=65731859291.000
+
+FINAL STATUS: PASS

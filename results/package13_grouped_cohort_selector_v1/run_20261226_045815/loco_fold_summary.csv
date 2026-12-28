@@ -1,0 +1,4 @@
+held_out_cohort,train_workload_count,test_workload_count,selected_policy,training_mean_regret_pct,test_exact_wins,test_exact_winner_accuracy_pct,test_within_10pct_count,test_within_10pct_pct,test_mean_regret_pct,test_max_regret_pct
+HIGH_EXPANSION,12,6,AQE,0.04406003,5,83.3333,6,100.0000,0.04218808,0.25312848
+LOW_EXPANSION,12,6,AQE,0.06515407,6,100.0000,6,100.0000,0.00000000,0.00000000
+MID_EXPANSION,12,6,AQE,0.02109404,5,83.3333,6,100.0000,0.08812006,0.52872038

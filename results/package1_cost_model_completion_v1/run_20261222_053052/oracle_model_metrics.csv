@@ -1,0 +1,9 @@
+metric,value
+lodo_mape_percent,8.640523894688473
+lodo_spearman,0.8661154379600983
+selector_accuracy_percent,57.69230769230769
+mean_regret_percent,2.7205702845279265
+groups_within_10pct_regret_percent,100.0
+prediction_rows,104
+key_group_decisions,26
+folds,3

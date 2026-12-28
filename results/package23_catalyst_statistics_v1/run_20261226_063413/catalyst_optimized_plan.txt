@@ -1,0 +1,10 @@
+Aggregate [k#380L], [k#380L, count(1) AS pair_count#397L]
++- Project [k#380L]
+   +- Join Inner, (k#380L = k#386L)
+      :- Project [CASE WHEN ((id#378L % 20) = 0) THEN 0 ELSE (id#378L % 997) END AS k#380L]
+      :  +- Filter CASE WHEN ((id#378L % 20) = 0) THEN true ELSE isnotnull((id#378L % 997)) END
+      :     +- Range (0, 20000, step=1, splits=Some(36))
+      +- Project [CASE WHEN ((id#384L % 20) = 0) THEN 0 ELSE (id#384L % 991) END AS k#386L]
+         +- Filter CASE WHEN ((id#384L % 20) = 0) THEN true ELSE isnotnull((id#384L % 991)) END
+            +- Range (0, 20000, step=1, splits=Some(36))
+

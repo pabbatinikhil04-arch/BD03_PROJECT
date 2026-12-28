@@ -1,0 +1,5 @@
+dataset,sampled_rows_pc,sampled_max_key_frequency_vmax,executor_cores,original_ap,original_gcd,raw_recommended_partitions,phi_min_gcd,adjusted_vmax,adjusted_ap,adjusted_gcd,adjusted_recommended_partitions,target_min_partitions,target_max_partitions,adjustment_policy,map_high_weight_key_count,map_low_weight_key_count,map_estimated_total_weight,map_estimated_capacity_per_partition,map_max_estimated_partition_load,map_min_estimated_partition_load,map_collision_or_overflow_fallbacks
+zipf-0.5,15000,180,36,416,4,3750,105,125,375,125,120,108,144,BOUNDED_GCD_RECONSTRUCTION_3X_TO_4X_CORES,199,1784,15000,118.75,180.0,124.0,846
+zipf-1.0,15000,1809,36,416,1,15000,105,1750,375,125,120,108,144,BOUNDED_GCD_RECONSTRUCTION_3X_TO_4X_CORES,168,1508,15000,118.75,1809.0,40.0,519
+zipf-1.5,15000,5762,36,416,2,7500,105,5750,375,125,120,108,144,BOUNDED_GCD_RECONSTRUCTION_3X_TO_4X_CORES,62,556,15000,118.75,5762.0,0.0,74
+zipf-2.0,15000,9224,36,416,8,1875,105,9250,375,125,120,108,144,BOUNDED_GCD_RECONSTRUCTION_3X_TO_4X_CORES,17,153,15000,118.75,9224.0,0.0,6

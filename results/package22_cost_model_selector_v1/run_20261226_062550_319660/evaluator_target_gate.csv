@@ -1,0 +1,7 @@
+target,observed,status
+Per-strategy cost-model MAPE <= 25%,DEFAULT=22.78%; AQE=17.51%; BROADCAST=20.40%; REPARTITION=21.18%; SALTED=19.16%,PASS
+Per-strategy runtime Spearman >= 0.80,DEFAULT=-0.104; AQE=0.280; BROADCAST=-0.228; REPARTITION=0.098; SALTED=0.179,NOT_MET
+Workload selector exact winner >= 80%,55.56%,NOT_MET
+Workloads within 10% regret >= 90%,66.67%,NOT_MET
+True per-key/key-group selector evaluation,No per-key runtime labels in Package14 campaign,NOT_EVALUATED
+BPAG-R model label coverage,No measured BPAG-R SQL runtime in Package14,NOT_EVALUATED

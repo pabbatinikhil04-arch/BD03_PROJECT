@@ -1,0 +1,46 @@
+BD-03 SELECTOR ERROR DIAGNOSTICS
+Generated UTC: 2026-12-22T04:47:58.641025+00:00
+Project root: /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT
+Datasets: zipf-1.0, zipf-1.5, zipf-2.0
+Decision rows: 26
+Prediction rows: 104
+Unique key groups: 26
+Correct choices: 15
+Incorrect choices: 11
+Accuracy (%): 57.69
+
+EXHAUSTIVE-BEST STRATEGY COUNTS
+BROADCAST_JOIN: 15
+NO_CHANGE_SHUFFLE: 11
+
+PREDICTED STRATEGY COUNTS
+BROADCAST_JOIN: 24
+NO_CHANGE_SHUFFLE: 2
+
+PER-HELD-OUT-DATASET SUMMARY
+zipf-1.0: 4/8 correct; accuracy=50.00%; mean regret=3.153%
+zipf-1.5: 6/11 correct; accuracy=54.55%; mean regret=2.727%
+zipf-2.0: 5/7 correct; accuracy=71.43%; mean regret=1.678%
+
+FEATURE ABLATION TABLE
+Columns: model, lodo_mape_percent, lodo_spearman, selector_accuracy_percent, mean_regret_percent, key_groups_within_10pct_regret_percent, prediction_rows, key_group_decisions, folds
+{'model': 'FULL_PREEXECUTION', 'lodo_mape_percent': '9.689373823844297', 'lodo_spearman': '0.8655713218820017', 'selector_accuracy_percent': '57.69230769230769', 'mean_regret_percent': '2.575758483304483', 'key_groups_within_10pct_regret_percent': '100.0', 'prediction_rows': '104', 'key_group_decisions': '26', 'folds': '3'}
+{'model': 'FREQUENCY_ONLY', 'lodo_mape_percent': '11.550222603876582', 'lodo_spearman': '0.7562359970126962', 'selector_accuracy_percent': '57.69230769230769', 'mean_regret_percent': '2.7205702845279265', 'key_groups_within_10pct_regret_percent': '100.0', 'prediction_rows': '104', 'key_group_decisions': '26', 'folds': '3'}
+{'model': 'SKEW_ONLY', 'lodo_mape_percent': '15.7546117509103', 'lodo_spearman': '0.44328807592224695', 'selector_accuracy_percent': '57.69230769230769', 'mean_regret_percent': '2.7205702845279265', 'key_groups_within_10pct_regret_percent': '100.0', 'prediction_rows': '104', 'key_group_decisions': '26', 'folds': '3'}
+{'model': 'STRATEGY_ONLY', 'lodo_mape_percent': '15.715484083908265', 'lodo_spearman': '0.5160528879594966', 'selector_accuracy_percent': '57.69230769230769', 'mean_regret_percent': '2.7205702845279265', 'key_groups_within_10pct_regret_percent': '100.0', 'prediction_rows': '104', 'key_group_decisions': '26', 'folds': '3'}
+{'model': 'NO_KEY_FREQUENCY', 'lodo_mape_percent': '15.579484005076882', 'lodo_spearman': '0.44898587986746574', 'selector_accuracy_percent': '57.69230769230769', 'mean_regret_percent': '2.7205702845279265', 'key_groups_within_10pct_regret_percent': '100.0', 'prediction_rows': '104', 'key_group_decisions': '26', 'folds': '3'}
+
+METRIC TABLE
+Columns: metric, value, target, status
+{'metric': 'LODO MAPE (%)', 'value': '9.689373823844297', 'target': '<=25', 'status': 'PASS'}
+{'metric': 'LODO Spearman', 'value': '0.8655713218820017', 'target': '>=0.80', 'status': 'PASS'}
+{'metric': 'Per-key-group selector accuracy (%)', 'value': '57.69230769230769', 'target': '>=80', 'status': 'NOT_MET'}
+{'metric': 'Mean regret (%)', 'value': '2.575758483304483', 'target': 'minimize; evaluator target <=10% for >=90% of groups', 'status': 'REVIEW'}
+{'metric': 'Key groups within 10% regret (%)', 'value': '100.0', 'target': '>=90', 'status': 'PASS'}
+
+INTERPRETATION NOTES
+1. This is a diagnostic of the existing held-out predictions; no model was refitted.
+2. Low selector accuracy with low regret means the chosen strategy is often near-optimal but not the exact fastest measured choice.
+3. Compare the incorrect choices and fold summaries before changing model features or regularization.
+4. Do not select features or hyperparameters using the held-out dataset outcomes and then report the same folds as unbiased evaluation.
+5. The evidence covers isolated Oracle heavy-key microbenchmarks from the datasets listed above, not full multiway joins.

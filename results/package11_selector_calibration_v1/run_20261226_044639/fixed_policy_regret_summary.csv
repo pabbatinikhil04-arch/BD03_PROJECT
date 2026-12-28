@@ -1,0 +1,6 @@
+fixed_policy,workload_count,exact_wins,exact_winner_accuracy_pct,within_10pct_count,within_10pct_pct,mean_regret_pct,median_regret_pct,max_regret_pct,evaluation_note
+AQE,3,1,33.333333333333336,3,100.0,4.939699778485332,6.495443201494133,8.323656133961865,Retrospective fixed-policy comparison; not a trained selector.
+BROADCAST,3,0,0.0,0,0.0,17.78636708132918,11.722227596329148,31.12247275774811,Retrospective fixed-policy comparison; not a trained selector.
+DEFAULT,3,2,66.66666666666667,3,100.0,2.2414228654416446,0.0,6.724268596324934,Retrospective fixed-policy comparison; not a trained selector.
+REPARTITION,3,0,0.0,0,0.0,83.35880091920882,86.1713073386164,86.57876603949657,Retrospective fixed-policy comparison; not a trained selector.
+SALTED,3,0,0.0,2,66.66666666666667,15.974752621028653,9.095468752878011,37.15212878268754,Retrospective fixed-policy comparison; not a trained selector.

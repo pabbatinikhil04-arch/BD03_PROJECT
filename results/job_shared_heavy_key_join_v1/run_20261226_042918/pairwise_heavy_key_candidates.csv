@@ -1,0 +1,7 @@
+left_table,right_table,rank_fraction,left_top_n,right_top_n,shared_rank_heavy_keys,safe_candidate_count,movie_id,left_frequency,right_frequency,estimated_join_rows,within_cap,row_cap
+cast_info,movie_info,0.01,23317,24689,7529,7529,2388426,444,1281,568764,True,1000000
+cast_info,movie_keyword,0.01,23317,4768,2286,2286,2360588,911,416,378976,True,1000000
+cast_info,movie_companies,0.01,23317,10873,4499,4499,1695549,1531,21,32151,True,1000000
+movie_info,movie_keyword,0.01,24689,4768,3851,3851,2360583,893,396,353628,True,1000000
+movie_info,movie_companies,0.01,24689,10873,8640,8640,2339030,1081,69,74589,True,1000000
+movie_keyword,movie_companies,0.01,4768,10873,2753,2753,2141209,455,64,29120,True,1000000

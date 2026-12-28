@@ -1,0 +1,18 @@
+observed_component,paired_key_strategy_rows,spearman_with_oracle_median_runtime,interpretation
+stage_count,104,0.5236928487867017,descriptive post-execution association; not a pre-execution predictor
+successful_task_count,104,0.5236928487867017,descriptive post-execution association; not a pre-execution predictor
+median_task_duration_ms,104,0.8325509162205411,descriptive post-execution association; not a pre-execution predictor
+max_task_duration_ms,104,0.8657834282240321,descriptive post-execution association; not a pre-execution predictor
+max_stage_max_median_ratio,104,0.5153637159829185,descriptive post-execution association; not a pre-execution predictor
+executor_run_time_ms,104,0.9016957144677111,descriptive post-execution association; not a pre-execution predictor
+executor_cpu_time_ns,104,0.8641416835591593,descriptive post-execution association; not a pre-execution predictor
+jvm_gc_time_ms,104,0.2739145886419692,descriptive post-execution association; not a pre-execution predictor
+shuffle_read_bytes,104,0.6570270403134654,descriptive post-execution association; not a pre-execution predictor
+shuffle_write_bytes,104,0.6570270403134654,descriptive post-execution association; not a pre-execution predictor
+shuffle_records_read,104,0.6455418508336297,descriptive post-execution association; not a pre-execution predictor
+shuffle_records_written,104,0.6455418508336297,descriptive post-execution association; not a pre-execution predictor
+memory_bytes_spilled,104,nan,descriptive post-execution association; not a pre-execution predictor
+disk_bytes_spilled,104,nan,descriptive post-execution association; not a pre-execution predictor
+max_peak_execution_memory_bytes,104,0.7301177869232272,descriptive post-execution association; not a pre-execution predictor
+input_bytes,104,0.7167784513546701,descriptive post-execution association; not a pre-execution predictor
+output_bytes,104,nan,descriptive post-execution association; not a pre-execution predictor

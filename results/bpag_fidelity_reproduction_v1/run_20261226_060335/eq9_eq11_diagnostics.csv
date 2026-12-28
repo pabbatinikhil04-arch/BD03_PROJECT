@@ -1,0 +1,5 @@
+workload,sampled_pairs,cluster_cores,Ap,Vmax,gcd,partition_count,phi,partition_count_applied,fixed_comparison_partitions
+zipf_0.5,15000.0,4,3750,1101,3,5000,2,False,36
+zipf_1.0,15000.0,4,3750,12201,3,5000,2,False,36
+zipf_1.5,15000.0,4,3750,38975,25,600,2,False,36
+zipf_2.0,15000.0,4,3750,61126,2,7500,2,False,36

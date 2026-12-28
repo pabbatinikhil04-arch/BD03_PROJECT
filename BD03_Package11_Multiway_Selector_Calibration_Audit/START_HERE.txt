@@ -1,0 +1,15 @@
+BD-03 PACKAGE 11
+
+1. Extract this folder into:
+   D:\SEM6\BIG DATA ANALYTICS\PROJECT
+
+2. Open WSL Ubuntu-22.04.
+
+3. Run:
+   cd "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT"
+   bash BD03_Package11_Multiway_Selector_Calibration_Audit/run_package11.sh
+
+4. Inspect the newest folder under:
+   results/package11_selector_calibration_v1/
+
+Package 11 analyzes existing Package 10 output; it does not launch Spark.

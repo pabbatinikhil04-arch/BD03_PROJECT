@@ -1,0 +1,38 @@
+{
+  "generated_utc": "2026-12-22T05:30:53.447862+00:00",
+  "project_root": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT",
+  "output_dir": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/package1_cost_model_completion_v1/run_20261222_053052",
+  "oracle_summary_rows": 104,
+  "sampled_summary_rows": 104,
+  "oracle_event_profiles": 104,
+  "oracle_validation_rows": 104,
+  "sampled_validation_rows": 104,
+  "sampled_coverage_rows": 3,
+  "key_groups": 26,
+  "partitions": 10,
+  "salt_buckets": 8,
+  "replication_copies_assumption": 1,
+  "ridge_alpha": 1.0,
+  "oracle_metrics": {
+    "lodo_mape_percent": 8.640523894688473,
+    "lodo_spearman": 0.8661154379600983,
+    "selector_accuracy_percent": 57.69230769230769,
+    "mean_regret_percent": 2.7205702845279265,
+    "groups_within_10pct_regret_percent": 100.0,
+    "prediction_rows": 104,
+    "key_group_decisions": 26,
+    "folds": 3
+  },
+  "sampled_metrics": {
+    "lodo_mape_percent": 19.13235089051952,
+    "lodo_spearman": 0.19081404032860347,
+    "selector_accuracy_percent": 46.15384615384615,
+    "mean_regret_percent": 11.250525522860327,
+    "groups_within_10pct_regret_percent": 65.38461538461539,
+    "prediction_rows": 104,
+    "key_group_decisions": 26,
+    "folds": 3
+  },
+  "post_execution_predictors_used": false,
+  "broadcast_replication_is_estimated_not_observed": true
+}

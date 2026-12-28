@@ -1,0 +1,12 @@
+metric,value,interpretation
+oracle_key_groups,26,same 26 keys are present in both benchmark campaigns
+shared_strategy_winner_agreement_count,18,"winner agreement restricted to No Change, Broadcast and Salting"
+shared_strategy_winner_agreement_percent,69.23076923076923,descriptive common-three agreement; not a held-out model accuracy score
+mean_sampled_common3_choice_regret_on_oracle_percent,4.662367439264967,applies sampled common-three choice to Oracle benchmark medians
+split_family_winner_agreement_count,16,family-level comparison; split implementations are not equivalent
+mean_sampled_frequency_absolute_percentage_error,0.8507881997864101,evaluation-only comparison for selected keys
+sampled_raw_run_rows,624,expected 624 including warm-up and measured
+sampled_measured_runs,520,expected 520
+sampled_correctness_failures,0,expected zero
+oracle_full_winner_counts,"{""BROADCAST_JOIN"": 15, ""NO_CHANGE_SHUFFLE"": 11}",winner counts from Oracle benchmark
+sampled_full_winner_counts,"{""BROADCAST_JOIN"": 12, ""NO_CHANGE_SHUFFLE"": 7, ""SALTED_AGG_8"": 4, ""SAMPLED_ESTIMATE_SPLIT_AGG"": 3}",winner counts from sampled benchmark

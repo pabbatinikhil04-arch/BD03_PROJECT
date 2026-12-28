@@ -1,0 +1,6 @@
+metric,value,evaluator_target,status
+LODO cost-model MAPE percent,18.909136534227486,<= 25%,PASS
+LODO Spearman correlation,0.7503759398496239,>= 0.80,NOT_MET
+Selector accuracy percent,100.0,>= 80% (evaluator target is per key group),PASS_AT_DATASET_LEVEL
+Mean selector regret percent,0.0,<= 10% preferred,REVIEW
+Dataset groups within 10% regret percent,100.0,>= 90% of key groups (not established here),DATASET_LEVEL_ONLY

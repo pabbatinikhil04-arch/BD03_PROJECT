@@ -1,0 +1,4 @@
+dataset,sample_rate,sample_seed,candidate_count,oracle_count,precision,recall,f1
+zipf-1.0,0.15,42,8,8,1.0,1.0,1.0
+zipf-1.5,0.15,42,11,11,1.0,1.0,1.0
+zipf-2.0,0.15,42,7,7,1.0,1.0,1.0

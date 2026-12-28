@@ -1,0 +1,4 @@
+table,key_column,sample_ratio,top_fraction,sampled_distinct_keys,sampled_heavy_count,oracle_heavy_count,true_positive,sampled_count,oracle_count,precision,recall,f1
+movie_info,info_type_id,0.15,0.01,71,1,1,1,1,1,1.0,1.0,1.0
+movie_companies,company_id,0.15,0.01,77787,778,2350,778,778,2350,1.0,0.33106382978723403,0.49744245524296676
+movie_keyword,keyword_id,0.15,0.01,62069,621,1342,621,621,1342,1.0,0.46274217585692995,0.6327050433010698

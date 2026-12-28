@@ -1,0 +1,2 @@
+event_log_files,completed_event_log_files,inprogress_event_log_files,event_lines,invalid_json_lines,application_start_events,application_end_events,job_start_events,job_end_events,task_end_events,successful_task_events,unique_successful_tasks,benchmark_job_groups,job_groups_with_metrics,job_groups_without_metrics,unmapped_successful_tasks,ambiguous_successful_tasks,duplicate_successful_task_attempts_removed,stage_count,job_count
+1,1,0,37046,0,1,1,974,974,12982,12982,12982,624,624,0,20,0,0,2517,970

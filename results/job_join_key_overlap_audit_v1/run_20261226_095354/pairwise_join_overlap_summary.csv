@@ -1,0 +1,7 @@
+left_table,right_table,join_key,shared_movie_ids,estimated_pair_join_rows_total,left_heavy_cutoff_p99,right_heavy_cutoff_p99,shared_keys_heavy_left,shared_keys_heavy_right,shared_keys_heavy_both,heavy_both_within_row_cap,max_single_key_pair_rows,raw_join_executed
+cast_info,movie_info,movie_id,2296574,460456073.0,1741,2937,1,1,0,0,568764.0,False
+cast_info,movie_keyword,movie_id,464130,215765477.0,1741,540,0,1,0,0,378976.0,False
+cast_info,movie_companies,movie_id,1040119,80274241.0,1741,94,0,1,0,0,32151.0,False
+movie_info,movie_keyword,movie_id,475978,235420417.0,2937,540,1,1,0,0,353628.0,False
+movie_info,movie_companies,movie_id,1082336,67371414.0,2937,94,1,1,0,0,74589.0,False
+movie_keyword,movie_companies,movie_id,378700,34863638.0,540,94,1,1,0,0,29120.0,False

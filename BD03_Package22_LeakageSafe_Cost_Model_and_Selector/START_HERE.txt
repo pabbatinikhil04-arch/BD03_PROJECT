@@ -1,0 +1,31 @@
+BD-03 PACKAGE 22 — START HERE
+
+Purpose
+Evaluate a workload-level cost model and selector using the measured Package14 Spark SQL runtime labels. Package22 adds per-strategy held-out error metrics, a train-only global-policy comparator, explicit evaluator target gates, fold coefficient diagnostics, and a small model-bundle prediction utility.
+
+Run from WSL Ubuntu 22.04
+  cd "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT"
+  bash BD03_Package22_LeakageSafe_Cost_Model_and_Selector/run_package22.sh
+
+Optional explicit Package14 input
+  BD03_PACKAGE22_INPUT="/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_cost_telemetry_v1/run_20261226_050619" bash BD03_Package22_LeakageSafe_Cost_Model_and_Selector/run_package22.sh
+
+Latest output
+  LATEST="$(find results/package22_cost_model_selector_v1 -maxdepth 1 -type d -name 'run_*' | sort | tail -1)"
+  cat "$LATEST/package22_summary.json"
+  cat "$LATEST/package22_report.txt"
+  cat "$LATEST/evaluator_target_gate.csv"
+  cat "$LATEST/cost_model_metrics_by_strategy.csv"
+  cat "$LATEST/loco_selector_predictions.csv"
+  cat "$LATEST/loco_fold_summary.csv"
+
+Try the workload-level prediction bundle
+  python BD03_Package22_LeakageSafe_Cost_Model_and_Selector/scripts/predict_strategy.py --model "$LATEST/strategy_model_bundle.json" --input "$LATEST/example_workload_features.json"
+
+Scope
+- Reads Package14 CSV/JSON artifacts; does not rerun Spark.
+- Uses Package14's 18 workload instances, five measured SQL strategies, one warmup/five measured runs already present in that source dataset.
+- Evaluates leave-one-expansion-cohort-out; all scaling and coefficients are refitted inside each training fold.
+- Predictors are pre-execution workload statistics. Post-execution event metrics are excluded.
+- Package21 synthetic join-pair data is not used as runtime labels.
+- Workload-level model only; not a per-key model, not a Catalyst/JVM selector, and not evidence for BPAG-R SQL runtime.

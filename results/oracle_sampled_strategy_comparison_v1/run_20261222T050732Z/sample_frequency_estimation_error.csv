@@ -1,0 +1,27 @@
+dataset,key,sample_rate,sample_seed,sampled_estimated_frequency,exact_frequency_validation_only,absolute_error,absolute_percentage_error,selection_leakage_check
+zipf-1.0,1,0.15,42,227300.0,228269.0,969.0,0.424499165458297,exact frequency used for evaluation only; not sampled selection input
+zipf-1.0,2,0.15,42,114806.66666666667,113786.0,1020.6666666666715,0.8970054898376527,exact frequency used for evaluation only; not sampled selection input
+zipf-1.0,3,0.15,42,76946.66666666667,75980.0,966.6666666666715,1.2722646310432633,exact frequency used for evaluation only; not sampled selection input
+zipf-1.0,4,0.15,42,56846.66666666667,56802.0,44.66666666667152,0.07863572878890095,exact frequency used for evaluation only; not sampled selection input
+zipf-1.0,5,0.15,42,45173.333333333336,45156.0,17.33333333333576,0.038385448962121885,exact frequency used for evaluation only; not sampled selection input
+zipf-1.0,6,0.15,42,38600.0,38210.0,390.0,1.020675215912065,exact frequency used for evaluation only; not sampled selection input
+zipf-1.0,7,0.15,42,33386.66666666667,32695.0,691.6666666666715,2.1155120558699236,exact frequency used for evaluation only; not sampled selection input
+zipf-1.0,8,0.15,42,28506.666666666668,28589.0,82.33333333333212,0.28798955309151114,exact frequency used for evaluation only; not sampled selection input
+zipf-1.5,1,0.15,42,1056306.6666666667,1055885.0,421.6666666667443,0.03993490452717335,exact frequency used for evaluation only; not sampled selection input
+zipf-1.5,10,0.15,42,33846.66666666667,33268.0,578.6666666666715,1.739409242114559,exact frequency used for evaluation only; not sampled selection input
+zipf-1.5,11,0.15,42,29646.666666666668,28987.0,659.6666666666679,2.2757327997608163,exact frequency used for evaluation only; not sampled selection input
+zipf-1.5,2,0.15,42,372860.0,373257.0,397.0,0.10636103274687414,exact frequency used for evaluation only; not sampled selection input
+zipf-1.5,3,0.15,42,202220.0,203080.0,860.0,0.4234784321449675,exact frequency used for evaluation only; not sampled selection input
+zipf-1.5,4,0.15,42,131246.6666666667,131690.0,443.33333333331393,0.3366492014073308,exact frequency used for evaluation only; not sampled selection input
+zipf-1.5,5,0.15,42,93053.33333333334,94726.0,1672.666666666657,1.7657946779835072,exact frequency used for evaluation only; not sampled selection input
+zipf-1.5,6,0.15,42,73080.0,71639.0,1441.0,2.011474197015592,exact frequency used for evaluation only; not sampled selection input
+zipf-1.5,7,0.15,42,58226.66666666667,57144.0,1082.6666666666715,1.8946287740911931,exact frequency used for evaluation only; not sampled selection input
+zipf-1.5,8,0.15,42,46820.0,46729.0,91.0,0.1947398831560701,exact frequency used for evaluation only; not sampled selection input
+zipf-1.5,9,0.15,42,39353.333333333336,39103.0,250.33333333333576,0.6401895847718481,exact frequency used for evaluation only; not sampled selection input
+zipf-2.0,1,0.15,42,1672726.6666666667,1672409.0,317.6666666667443,0.018994556156224,exact frequency used for evaluation only; not sampled selection input
+zipf-2.0,2,0.15,42,416880.0,418487.0,1607.0,0.38400237044400426,exact frequency used for evaluation only; not sampled selection input
+zipf-2.0,3,0.15,42,186366.6666666667,185762.0,604.6666666666861,0.3255061135575016,exact frequency used for evaluation only; not sampled selection input
+zipf-2.0,4,0.15,42,106020.0,104422.0,1598.0,1.530328857903507,exact frequency used for evaluation only; not sampled selection input
+zipf-2.0,5,0.15,42,66420.0,66296.0,124.0,0.18703994207795344,exact frequency used for evaluation only; not sampled selection input
+zipf-2.0,6,0.15,42,46146.66666666667,46629.0,482.3333333333285,1.0344063422619583,exact frequency used for evaluation only; not sampled selection input
+zipf-2.0,7,0.15,42,34260.0,33895.0,365.0,1.0768549933618528,exact frequency used for evaluation only; not sampled selection input

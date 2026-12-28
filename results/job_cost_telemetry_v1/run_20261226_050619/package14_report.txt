@@ -1,0 +1,12 @@
+BD-03 PACKAGE 14 — EXPANDED JOB OPERATOR COST TELEMETRY
+========================================================
+Status: PASS_PACKAGE14_JOB_OPERATOR_COST_TELEMETRY
+Spark: 3.5.7
+Workloads: 18; actions: 540; measured runs: 450
+Correctness: 90 rows; failures: 0
+Event metrics mapped: 540/540 (100.0%)
+Validation checks: 5/5
+Captured task-level CPU, executor time, GC, shuffle read/write, spill, peak execution memory and task imbalance.
+These are post-execution diagnostics, not pre-execution selector inputs.
+This is bounded single-node JOB evidence; SALTED is not BPAG-R; Catalyst/JVM and multi-node remain outstanding.
+See event_metrics_validation.csv and event_metrics_mapping_audit.csv before interpreting cost profiles.

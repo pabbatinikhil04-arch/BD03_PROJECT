@@ -1,0 +1,34 @@
+BD-03 STATISTICAL AND COST-COMPONENT EVALUATION
+Campaigns are analyzed separately; no Spark jobs were run.
+Oracle key-strategy summaries: 104
+Sampled key-strategy summaries: 104
+Oracle event component profiles: 104
+
+COMMON THREE STRATEGY TRANSFER (DESCRIPTIVE)
+Winner agreement: 18/26 (69.23%)
+Mean regret on Oracle medians: 4.662%
+Separate campaigns: not causal speedup evidence.
+
+FRIEDMAN TESTS
+ORACLE / ALL_DATASETS: chi2=65.40000, df=3, p~=4.11902e-14, Kendall W=0.8385
+ORACLE / zipf-1.0: chi2=18.60000, df=3, p~=0.000330721, Kendall W=0.7750
+ORACLE / zipf-1.5: chi2=27.98182, df=3, p~=3.66409e-06, Kendall W=0.8479
+ORACLE / zipf-2.0: chi2=19.28571, df=3, p~=0.000238617, Kendall W=0.9184
+SAMPLED_15PCT_SEED42 / ALL_DATASETS: chi2=6.13846, df=3, p~=0.105065, Kendall W=0.0787
+SAMPLED_15PCT_SEED42 / zipf-1.0: chi2=8.25000, df=3, p~=0.0411179, Kendall W=0.3438
+SAMPLED_15PCT_SEED42 / zipf-1.5: chi2=1.90909, df=3, p~=0.591488, Kendall W=0.0579
+SAMPLED_15PCT_SEED42 / zipf-2.0: chi2=5.91429, df=3, p~=0.115856, Kendall W=0.2816
+
+WILCOXON
+See wilcoxon_paired_comparisons_holm.csv for exact two-sided p-values and Holm-adjusted values.
+
+LIMITATIONS
+1. Blocks are isolated Oracle heavy-key microbenchmarks from only three Zipf datasets.
+2. Per-key records within a dataset are not equivalent to independent real-world workloads.
+3. Oracle and sampled campaigns were executed separately; cross-campaign deltas are descriptive.
+4. Exact-frequency split and sampled-estimate split are different methods and are reported separately.
+5. Event CPU/shuffle/imbalance metrics are observed after execution; correlations are diagnostics, not pre-execution features.
+6. This package does not claim to complete the cost-term ablation or implement a Catalyst rule.
+7. Obtain guide approval for reduced SF1/single-machine scope if SF5-SF10 or multi-node access is unavailable.
+
+FINAL STATUS: PASS - INPUTS VALIDATED AND STATISTICAL OUTPUTS GENERATED

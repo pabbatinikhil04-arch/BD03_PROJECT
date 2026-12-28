@@ -1,0 +1,6 @@
+check,passed,observed
+package14_status_pass,True,PASS_PACKAGE14_JOB_OPERATOR_COST_TELEMETRY
+measured_rows_450,True,450
+median_rows_90,True,90
+correctness_rows_90,True,90
+all_correctness_pass,True,all Package14 strategy/workload labels

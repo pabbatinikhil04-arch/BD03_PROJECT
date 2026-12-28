@@ -1,0 +1,46 @@
+{
+  "status": "PASS_PACKAGE18_AQE_PLAN_DIAGNOSTIC",
+  "spark_version": "3.5.7",
+  "cohort_profile": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_cost_telemetry_v1/run_20261226_050619/cohort_profile.csv",
+  "job_parquet_root": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/dataset/job-imdb/parquet_named",
+  "cohort_sizes": {
+    "LOW_EXPANSION": 8,
+    "MID_EXPANSION": 8,
+    "HIGH_EXPANSION": 8
+  },
+  "workload_count": 9,
+  "strategies": [
+    "AQE_DEFAULT",
+    "AQE_SKEW_OFF",
+    "AQE_COALESCE_OFF",
+    "AQE_BROADCAST_OFF",
+    "AQE_SORTMERGE_SKEW_SENSITIVE",
+    "STATIC_SORTMERGE"
+  ],
+  "shuffle_partitions": 36,
+  "warmups_per_strategy": 1,
+  "measured_repetitions_per_strategy": 5,
+  "timing_rows": 270,
+  "correctness_rows": 324,
+  "correctness_fail_rows": 0,
+  "fastest_strategy_counts": {
+    "AQE_SORTMERGE_SKEW_SENSITIVE": 3,
+    "AQE_DEFAULT": 3,
+    "AQE_SKEW_OFF": 2,
+    "AQE_BROADCAST_OFF": 1
+  },
+  "final_plan_feature_counts_across_workloads": {
+    "has_broadcast_hash_join": 21,
+    "has_sort_merge_join": 45,
+    "has_coalesced_shuffle_reader": 36,
+    "has_skew_partition_reader": 0
+  },
+  "interpretation_limitations": [
+    "This is a physical-plan and configuration diagnostic, not a new mitigation selector.",
+    "Selected-key JOB pairwise inner joins only; multiway workload results remain separate.",
+    "A single-node local WSL Spark run does not establish multi-node behavior.",
+    "The skew-sensitive configuration lowers thresholds for diagnosis; it is not a production recommendation.",
+    "Plan feature flags are string-based summaries of Spark final executed-plan text."
+  ],
+  "output_directory": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/aqe_execution_plan_diagnostic_v1/run_20261226_053953"
+}

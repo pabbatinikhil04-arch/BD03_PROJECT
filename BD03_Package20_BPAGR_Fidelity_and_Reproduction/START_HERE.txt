@@ -1,0 +1,9 @@
+BD-03 PACKAGE 20 - BPAG-R FIDELITY & REPRODUCTION AUDIT
+
+1) Extract the ZIP into D:\SEM6\BIG DATA ANALYTICS\PROJECT.
+2) Open WSL Ubuntu 22.04.
+3) cd "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT"
+4) bash BD03_Package20_BPAGR_Fidelity_and_Reproduction/run_package20.sh
+5) Inspect results/bpag_fidelity_reproduction_v1/run_*/package20_summary.json and package20_report.txt.
+
+This package is a partition-assignment/load audit, NOT an SQL runtime benchmark or complete paper reproduction. Read algorithm_fidelity_audit.csv carefully.

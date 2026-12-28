@@ -1,0 +1,3 @@
+method,partitions,total_rows,min_partition_rows,max_partition_rows,median_partition_rows,max_to_median_ratio,coefficient_of_variation
+MURMURHASH_BASELINE,36,100000,1059,14901,1990.0,7.487939698492462,0.9296041949130824
+BPAG_R_PAPER_INSPIRED,36,100000,1483,13499,2169.5,6.222171007144503,0.7492491927256245

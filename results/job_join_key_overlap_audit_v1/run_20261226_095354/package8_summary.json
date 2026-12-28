@@ -1,0 +1,19 @@
+{
+  "status": "PASS_PROFILE_AND_CARDINALITY_AUDIT",
+  "spark_version": "3.5.7",
+  "tables_profiled": [
+    "cast_info",
+    "movie_info",
+    "movie_keyword",
+    "movie_companies"
+  ],
+  "pairwise_comparisons": 6,
+  "row_cap_per_heavy_key": 1000000,
+  "top_candidates_per_pair": 1000,
+  "tables_with_exact_frequency_profiles": 4,
+  "candidate_pairs_with_shared_heavy_keys_within_cap": 0,
+  "shared_heavy_key_candidate_rows": 0,
+  "raw_join_executed": false,
+  "event_log_directory": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/logs/spark-events-local/job_join_key_overlap_audit_v1/run_20261226_095354",
+  "interpretation": "Profiling and exact frequency-product cardinality estimates only. No raw join was materialized; a heavy-key join benchmark requires a safe candidate and separate query correctness validation."
+}

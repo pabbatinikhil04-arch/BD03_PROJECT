@@ -1,0 +1,13 @@
+*(3) HashAggregate(keys=[k#380L], functions=[count(1)], output=[k#380L, pair_count#397L])
++- Exchange hashpartitioning(k#380L, 36), ENSURE_REQUIREMENTS, [plan_id=1240]
+   +- *(2) HashAggregate(keys=[k#380L], functions=[partial_count(1)], output=[k#380L, count#401L])
+      +- *(2) Project [k#380L]
+         +- *(2) BroadcastHashJoin [k#380L], [k#386L], Inner, BuildRight, false
+            :- *(2) Project [CASE WHEN ((id#378L % 20) = 0) THEN 0 ELSE (id#378L % 997) END AS k#380L]
+            :  +- *(2) Filter CASE WHEN ((id#378L % 20) = 0) THEN true ELSE isnotnull((id#378L % 997)) END
+            :     +- *(2) Range (0, 20000, step=1, splits=36)
+            +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, bigint, true]),false), [plan_id=1234]
+               +- *(1) Project [CASE WHEN ((id#384L % 20) = 0) THEN 0 ELSE (id#384L % 991) END AS k#386L]
+                  +- *(1) Filter CASE WHEN ((id#384L % 20) = 0) THEN true ELSE isnotnull((id#384L % 991)) END
+                     +- *(1) Range (0, 20000, step=1, splits=36)
+

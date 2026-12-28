@@ -1,0 +1,31 @@
+{
+  "status": "PASS_PACKAGE21_INTEGRATED_STRATEGY_FEASIBILITY_AUDIT",
+  "spark_version": "3.5.7",
+  "workloads": 4,
+  "rows_per_side_per_workload": 30000,
+  "key_domain": 1000,
+  "partition_count": 36,
+  "salt_factor": 8,
+  "broadcast_max_frequency_entries": 50000,
+  "broadcast_entry_bytes_estimate": 64,
+  "strategies_compared": [
+    "NO_CHANGE_HASH",
+    "SALTING_TOP_1PCT",
+    "BPAGR_ORACLE_ONE_PARTITION_PER_KEY",
+    "BROADCAST_HASH_IDEALIZED_PROBE"
+  ],
+  "correctness_checks": 16,
+  "correctness_failures": 0,
+  "partition_load_conservation_failures": 0,
+  "scope": "SYNTHETIC_TWO_SIDED_ZIPF_JOIN_PAIR_WORKLOAD_REPLAY; NOT_SQL_RUNTIME_BENCHMARK",
+  "limitations": [
+    "Cartesian join rows are not materialized; join-pair work is computed exactly from per-key frequencies.",
+    "Broadcast uses a real PySpark broadcast lookup over the smaller frequency map with idealized balanced probe-side chunks; entry-count and byte limits are estimates, not a measured Spark SQL BroadcastHashJoin.",
+    "Salting divides logical hot-key output work across salt lanes and estimates replicated input rows; it does not benchmark a SQL salting rewrite.",
+    "BPAG-R is an adapted driver-side oracle estimate with one destination per key; it cannot split one hot key.",
+    "AQE is not run in this RDD harness; consult prior DataFrame/SQL AQE packages for AQE evidence.",
+    "No SQL runtime speedup, Catalyst integration, or multi-node claim is made."
+  ],
+  "output_directory": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/integrated_strategy_feasibility_v1/run_20261226_061750",
+  "generated_utc": "2026-12-26T06:18:08.596351+00:00"
+}

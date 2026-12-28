@@ -1,0 +1,18 @@
+InMemoryTableScan [customer_key#3177L, sales_rows#3704L]
+   +- InMemoryRelation [customer_key#3177L, sales_rows#3704L], StorageLevel(disk, memory, 1 replicas)
+         +- *(5) HashAggregate(keys=[customer_key#3177L], functions=[count(1)], output=[customer_key#3177L, sales_rows#3242L])
+            +- *(5) HashAggregate(keys=[customer_key#3177L], functions=[partial_count(1)], output=[customer_key#3177L, count#3246L])
+               +- *(5) Project [customer_key#3177L]
+                  +- *(5) SortMergeJoin [customer_key#3177L], [customer_key#3216L], Inner
+                     :- *(2) Sort [customer_key#3177L ASC NULLS FIRST], false, 0
+                     :  +- Exchange hashpartitioning(customer_key#3177L, 10), ENSURE_REQUIREMENTS, [plan_id=4508]
+                     :     +- *(1) Project [ss_customer_sk#3134L AS customer_key#3177L]
+                     :        +- *(1) Filter isnotnull(ss_customer_sk#3134L)
+                     :           +- *(1) ColumnarToRow
+                     :              +- FileScan parquet [ss_customer_sk#3134L] Batched: true, DataFilters: [isnotnull(ss_customer_sk#3134L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/zipf-0.5/stor..., PartitionFilters: [], PushedFilters: [IsNotNull(ss_customer_sk)], ReadSchema: struct<ss_customer_sk:bigint>
+                     +- *(4) Sort [customer_key#3216L ASC NULLS FIRST], false, 0
+                        +- Exchange hashpartitioning(customer_key#3216L, 10), ENSURE_REQUIREMENTS, [plan_id=4518]
+                           +- *(3) Project [c_customer_sk#3180L AS customer_key#3216L]
+                              +- *(3) Filter isnotnull(c_customer_sk#3180L)
+                                 +- *(3) ColumnarToRow
+                                    +- FileScan parquet [c_customer_sk#3180L] Batched: true, DataFilters: [isnotnull(c_customer_sk#3180L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/tpcds-sf1/cus..., PartitionFilters: [], PushedFilters: [IsNotNull(c_customer_sk)], ReadSchema: struct<c_customer_sk:bigint>

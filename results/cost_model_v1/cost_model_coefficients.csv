@@ -1,0 +1,9 @@
+term,coefficient_standardized
+intercept,0.6917400499999999
+log1p_skew_ratio,-0.026860166482774065
+hhi,-0.06227453680578454
+salting_flag,0.0034480026343284126
+broadcast_flag,-0.09724432283375185
+split_flag,0.05458441337246232
+salting_skew_interaction,0.010552111811670657
+split_skew_interaction,0.039403502247618565

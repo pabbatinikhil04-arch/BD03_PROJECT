@@ -1,0 +1,370 @@
+{
+  "model_name": "BD03_PACKAGE22_PER_STRATEGY_RIDGE",
+  "model_type": "ridge regression on log median runtime",
+  "ridge_lambda": 1.0,
+  "features": [
+    "log_input_rows",
+    "log_estimated_join_rows",
+    "join_arity",
+    "log_output_groups",
+    "log_max_to_mean_join_rows",
+    "is_info_type_group",
+    "is_keyword_group"
+  ],
+  "strategies": {
+    "DEFAULT": {
+      "features": [
+        "log_input_rows",
+        "log_estimated_join_rows",
+        "join_arity",
+        "log_output_groups",
+        "log_max_to_mean_join_rows",
+        "is_info_type_group",
+        "is_keyword_group"
+      ],
+      "means": [
+        5.6442069105809605,
+        9.41920780002342,
+        3.5,
+        3.1558921288687833,
+        1.396828414771413,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "stds": [
+        0.6116615225586466,
+        2.576071017685798,
+        0.5,
+        0.9146252110311116,
+        0.3099794846952384,
+        0.4714045207910317,
+        0.4714045207910317
+      ],
+      "beta": [
+        -1.732191663664459,
+        -0.13374356943522298,
+        0.03210442007351101,
+        0.02104177345980356,
+        0.01659847142301154,
+        0.020739470496685248,
+        0.00860637463359315,
+        -0.00812966208881897
+      ],
+      "ridge_lambda": 1.0,
+      "training_feature_ranges": {
+        "log_input_rows": [
+          4.820281565605037,
+          6.432940092739179
+        ],
+        "log_estimated_join_rows": [
+          6.476972362889683,
+          14.014563035727221
+        ],
+        "join_arity": [
+          3.0,
+          4.0
+        ],
+        "log_output_groups": [
+          2.0794415416798357,
+          5.003946305945459
+        ],
+        "log_max_to_mean_join_rows": [
+          1.0839492693580353,
+          2.0121850665838807
+        ],
+        "is_info_type_group": [
+          0.0,
+          1.0
+        ],
+        "is_keyword_group": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "AQE": {
+      "features": [
+        "log_input_rows",
+        "log_estimated_join_rows",
+        "join_arity",
+        "log_output_groups",
+        "log_max_to_mean_join_rows",
+        "is_info_type_group",
+        "is_keyword_group"
+      ],
+      "means": [
+        5.6442069105809605,
+        9.41920780002342,
+        3.5,
+        3.1558921288687833,
+        1.396828414771413,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "stds": [
+        0.6116615225586466,
+        2.576071017685798,
+        0.5,
+        0.9146252110311116,
+        0.3099794846952384,
+        0.4714045207910317,
+        0.4714045207910317
+      ],
+      "beta": [
+        -1.8249529734585934,
+        -0.09928988551947432,
+        0.03597823472153992,
+        0.009351927802217717,
+        -0.02618768322129488,
+        0.029444205494321352,
+        0.01615648099009303,
+        0.0463130405846545
+      ],
+      "ridge_lambda": 1.0,
+      "training_feature_ranges": {
+        "log_input_rows": [
+          4.820281565605037,
+          6.432940092739179
+        ],
+        "log_estimated_join_rows": [
+          6.476972362889683,
+          14.014563035727221
+        ],
+        "join_arity": [
+          3.0,
+          4.0
+        ],
+        "log_output_groups": [
+          2.0794415416798357,
+          5.003946305945459
+        ],
+        "log_max_to_mean_join_rows": [
+          1.0839492693580353,
+          2.0121850665838807
+        ],
+        "is_info_type_group": [
+          0.0,
+          1.0
+        ],
+        "is_keyword_group": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "BROADCAST": {
+      "features": [
+        "log_input_rows",
+        "log_estimated_join_rows",
+        "join_arity",
+        "log_output_groups",
+        "log_max_to_mean_join_rows",
+        "is_info_type_group",
+        "is_keyword_group"
+      ],
+      "means": [
+        5.6442069105809605,
+        9.41920780002342,
+        3.5,
+        3.1558921288687833,
+        1.396828414771413,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "stds": [
+        0.6116615225586466,
+        2.576071017685798,
+        0.5,
+        0.9146252110311116,
+        0.3099794846952384,
+        0.4714045207910317,
+        0.4714045207910317
+      ],
+      "beta": [
+        -1.7049853399937094,
+        -0.11901995422469616,
+        -0.0010617378059411757,
+        0.004049638759869114,
+        0.03895266405364564,
+        0.03414197199467849,
+        -0.004466101412828034,
+        0.004421240868409308
+      ],
+      "ridge_lambda": 1.0,
+      "training_feature_ranges": {
+        "log_input_rows": [
+          4.820281565605037,
+          6.432940092739179
+        ],
+        "log_estimated_join_rows": [
+          6.476972362889683,
+          14.014563035727221
+        ],
+        "join_arity": [
+          3.0,
+          4.0
+        ],
+        "log_output_groups": [
+          2.0794415416798357,
+          5.003946305945459
+        ],
+        "log_max_to_mean_join_rows": [
+          1.0839492693580353,
+          2.0121850665838807
+        ],
+        "is_info_type_group": [
+          0.0,
+          1.0
+        ],
+        "is_keyword_group": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "REPARTITION": {
+      "features": [
+        "log_input_rows",
+        "log_estimated_join_rows",
+        "join_arity",
+        "log_output_groups",
+        "log_max_to_mean_join_rows",
+        "is_info_type_group",
+        "is_keyword_group"
+      ],
+      "means": [
+        5.6442069105809605,
+        9.41920780002342,
+        3.5,
+        3.1558921288687833,
+        1.396828414771413,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "stds": [
+        0.6116615225586466,
+        2.576071017685798,
+        0.5,
+        0.9146252110311116,
+        0.3099794846952384,
+        0.4714045207910317,
+        0.4714045207910317
+      ],
+      "beta": [
+        -1.2959452732069503,
+        -0.12070691033172773,
+        0.03774052969224432,
+        0.035295886785967706,
+        -0.0168503370204702,
+        0.044302816042845174,
+        0.019286956702564285,
+        0.01684116593737634
+      ],
+      "ridge_lambda": 1.0,
+      "training_feature_ranges": {
+        "log_input_rows": [
+          4.820281565605037,
+          6.432940092739179
+        ],
+        "log_estimated_join_rows": [
+          6.476972362889683,
+          14.014563035727221
+        ],
+        "join_arity": [
+          3.0,
+          4.0
+        ],
+        "log_output_groups": [
+          2.0794415416798357,
+          5.003946305945459
+        ],
+        "log_max_to_mean_join_rows": [
+          1.0839492693580353,
+          2.0121850665838807
+        ],
+        "is_info_type_group": [
+          0.0,
+          1.0
+        ],
+        "is_keyword_group": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "SALTED": {
+      "features": [
+        "log_input_rows",
+        "log_estimated_join_rows",
+        "join_arity",
+        "log_output_groups",
+        "log_max_to_mean_join_rows",
+        "is_info_type_group",
+        "is_keyword_group"
+      ],
+      "means": [
+        5.6442069105809605,
+        9.41920780002342,
+        3.5,
+        3.1558921288687833,
+        1.396828414771413,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "stds": [
+        0.6116615225586466,
+        2.576071017685798,
+        0.5,
+        0.9146252110311116,
+        0.3099794846952384,
+        0.4714045207910317,
+        0.4714045207910317
+      ],
+      "beta": [
+        -1.673656078583171,
+        -0.10293783706577479,
+        0.027110627961693154,
+        0.010958212436746127,
+        -0.016584563614741248,
+        0.03285127900277282,
+        0.030465451871562223,
+        0.024137450874750686
+      ],
+      "ridge_lambda": 1.0,
+      "training_feature_ranges": {
+        "log_input_rows": [
+          4.820281565605037,
+          6.432940092739179
+        ],
+        "log_estimated_join_rows": [
+          6.476972362889683,
+          14.014563035727221
+        ],
+        "join_arity": [
+          3.0,
+          4.0
+        ],
+        "log_output_groups": [
+          2.0794415416798357,
+          5.003946305945459
+        ],
+        "log_max_to_mean_join_rows": [
+          1.0839492693580353,
+          2.0121850665838807
+        ],
+        "is_info_type_group": [
+          0.0,
+          1.0
+        ],
+        "is_keyword_group": [
+          0.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "training_design": "fit on all 18 Package14 JOB workload instances after grouped holdout evaluation",
+  "validation_design": "leave-one-expansion-cohort-out; held-out fold metrics reported separately",
+  "predictor_policy": "pre-execution features only; post-execution telemetry excluded",
+  "scope_warning": "workload-level prototype; not per-key or Catalyst selector; SALTED is not BPAG-R"
+}

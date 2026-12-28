@@ -1,0 +1,13 @@
+BD-03 PACKAGE 14 — START HERE
+
+1. Extract the ZIP directly into D:\SEM6\BIG DATA ANALYTICS\PROJECT.
+2. Open WSL Ubuntu-22.04.
+3. Run:
+   cd "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT"
+   bash BD03_Package14_Expanded_JOB_Operator_Cost_Telemetry/run_package14.sh
+4. Inspect the latest results/job_cost_telemetry_v1/run_*/package14_summary.json,
+   event_metrics_validation.csv, event_metrics_mapping_audit.csv,
+   strategy_cost_component_profiles.csv and package14_report.txt.
+
+The package repeats the bounded JOB matrix and adds per-action Spark event telemetry. It clears job-group local properties with `setLocalProperty(key, None)`, which is supported by Spark 3.5 PySpark.
+It does not use post-execution metrics as pre-execution selector features.

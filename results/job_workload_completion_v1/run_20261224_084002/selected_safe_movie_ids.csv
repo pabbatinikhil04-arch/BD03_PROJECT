@@ -1,0 +1,11 @@
+movie_id,cast_info_rows,movie_info_rows,movie_keyword_rows,movie_companies_rows,estimated_3way_join_rows,estimated_4way_join_rows,shared_join_key_present_in_all_four_tables
+1002429,2,1,1,1,2,2,True
+1002442,2,1,1,1,2,2,True
+1002469,2,1,1,1,2,2,True
+1002586,2,1,1,1,2,2,True
+1054597,1,1,1,1,1,1,True
+1054598,1,1,2,1,2,2,True
+110217,1,1,1,1,1,1,True
+110249,1,1,2,1,2,2,True
+110274,1,1,1,1,1,1,True
+1197501,81,97,4,2,31428,62856,True

@@ -1,0 +1,9 @@
+paper_component,status,evidence
+Algorithm 1: step-size sampling,IMPLEMENTED_WITH_EXPLICIT_BOUNDED_FALLBACK,Per-source-partition sample; randomized step; sigma acceptance; μ constraints; accepted-step pointer advance.
+Algorithm 2: frequency estimation,IMPLEMENTED,Aggregated sampled counts scaled by 1/sample_ratio.
+Equation 11: advised partition count,RAW_FORMULA_IMPLEMENTED,"Np=pc/gcd(Vmax,Ap), Ap=floor(pc/executor_cores); near-composite GCD correction is not claimed."
+Algorithm 3: HWKP weighted allocation,PAPER_INSPIRED_INTERPRETATION,Top 10% estimated keys assigned by greedy remaining split weight; paper's tag semantics are ambiguous in extracted pseudocode.
+Algorithm 4: LWKP MurmurHash and collision probing,IMPLEMENTED_WITH_DETERMINISTIC_PROBE_SEQUENCE,MurmurHash3 x86_32; tolerance check; p=(t+Di)%Np; conflict map Tc; safe least-loaded fallback.
+Algorithm 5: partition lookup,IMPLEMENTED,Lookup order R then Tc then hash fallback.
+Figure 8: partition distribution,SYNTHETIC_ANALOGUE_ONLY,Zipf-synthetic comparison with 36 target partitions; not the authors' exact original dataset or full Spark 2.4.8 environment.
+Spark integration,RDD_LEVEL_PORT_NOT_CATALYST,"This package is a portable core/audit, not a JVM Partitioner patch or Catalyst optimizer rule."

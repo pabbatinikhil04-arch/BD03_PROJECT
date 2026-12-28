@@ -1,0 +1,10 @@
+BD-03 PACKAGE 17 — SELECTIVE HEAVY-KEY JOIN SPLITTING
+Status: PASS_PACKAGE17_SELECTIVE_HEAVY_KEY_JOIN_BENCHMARK
+Spark: 3.5.7
+Workloads: 9; timing rows: 225; correctness: 225/225 PASS
+Strategies: DEFAULT, AQE, HOT_SALT_2, HOT_SALT_4, HOT_SALT_8
+Hot-key rule: exact top 25% of nonzero left-side movie_id frequencies; diagnostic/oracle detector, not a pre-execution learned detector
+This package executes bounded pairwise JOB joins with selective heavy-key salting.
+Correctness is checked by exact per-movie aggregate join counts and stable output signatures.
+Review comparison.csv and strategy_summary.csv; do not infer statistical significance from medians.
+Limitations: oracle hot-key detection, pairwise-only scope, single-node, no Catalyst/JVM integration.

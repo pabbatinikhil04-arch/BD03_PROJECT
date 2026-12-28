@@ -1,0 +1,33 @@
+{
+  "generated_utc": "2026-12-24T08:40:52.146735+00:00",
+  "project_root": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT",
+  "spark_version": "3.5.7",
+  "output_dir": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_workload_completion_v1/run_20261224_084002",
+  "selected_movie_ids": [
+    "1002429",
+    "1002442",
+    "1002469",
+    "1002586",
+    "1054597",
+    "1054598",
+    "110217",
+    "110249",
+    "110274",
+    "1197501"
+  ],
+  "candidate_ids_inspected": 2000,
+  "workloads": [
+    "3WAY_INFO_TYPE",
+    "4WAY_KEYWORD",
+    "4WAY_COMPANY",
+    "SHARED_HEAVY_KEY_KEYWORD_SELF_JOIN"
+  ],
+  "measured_runs": 20,
+  "correctness_failures": 0,
+  "estimated_3way_join_rows": 31443,
+  "estimated_4way_join_rows": 62871,
+  "limits": {
+    "max_single_4way_rows": 1000000,
+    "max_total_4way_rows": 3000000
+  }
+}

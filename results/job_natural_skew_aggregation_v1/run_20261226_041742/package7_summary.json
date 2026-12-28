@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "spark_version": "3.5.7",
+  "tables": [
+    "movie_info.info_type_id",
+    "movie_companies.company_id",
+    "movie_keyword.keyword_id"
+  ],
+  "strategies": [
+    "SPARK_DEFAULT_GROUPBY",
+    "SAMPLED_HEAVY_KEY_SALT_8",
+    "ORACLE_HEAVY_KEY_SALT_8_DIAGNOSTIC"
+  ],
+  "partitions": 36,
+  "sample_ratio": 0.15,
+  "top_fraction": 0.01,
+  "salt_buckets": 8,
+  "warmups_per_strategy_per_table": 1,
+  "measured_runs_per_strategy_per_table": 5,
+  "correctness_validation_rows": 6,
+  "correctness_failures": 0,
+  "statistical_test_rows": 6,
+  "statistical_method": "Exact two-sided paired Wilcoxon signed-rank; Holm correction across six comparisons",
+  "execution_order_policy": "One warm-up per strategy; measured strategy order rotates cyclically by run number",
+  "timing_scope": "Aggregation query execution on cached narrow JOB key inputs; source scan and profiling are excluded",
+  "scope_note": "JOB natural-key GROUP BY workloads; salting is an aggregation-specific extension, not the original BPAG partitioner or a Catalyst rule.",
+  "output_directory": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_natural_skew_aggregation_v1/run_20261226_041742",
+  "generated_utc": "2026-12-26T04:19:15.042742+00:00"
+}

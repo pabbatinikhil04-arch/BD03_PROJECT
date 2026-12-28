@@ -1,0 +1,3 @@
+PASS: BPAG-R core unit tests and synthetic partition-balance smoke test completed.
+This is not a complete reproduction of the paper and does not implement a Spark JVM Partitioner patch or Catalyst rule.
+Review paper_fidelity_audit.csv and docs/PAPER_FIDELITY.md before describing fidelity in the report.

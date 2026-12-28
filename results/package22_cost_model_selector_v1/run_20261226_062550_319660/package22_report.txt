@@ -1,0 +1,19 @@
+BD-03 PACKAGE 22 — LEAKAGE-SAFE COST MODEL AND SELECTOR EVALUATION
+======================================================================
+Status: PASS_PACKAGE22_LEAKAGE_SAFE_MODEL_EVALUATION
+Package14 input: /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_cost_telemetry_v1/run_20261226_050619
+Data: 18 workloads; 90 strategy/runtime rows; 90 correctness rows
+LOCO folds: 3; predictions: 90; selector decisions: 18
+Per-strategy held-out model metrics:
+  DEFAULT: MAPE=22.78%; Spearman=-0.104; median baseline MAPE=13.39%
+  AQE: MAPE=17.51%; Spearman=0.280; median baseline MAPE=10.26%
+  BROADCAST: MAPE=20.40%; Spearman=-0.228; median baseline MAPE=8.86%
+  REPARTITION: MAPE=21.18%; Spearman=0.098; median baseline MAPE=13.84%
+  SALTED: MAPE=19.16%; Spearman=0.179; median baseline MAPE=9.95%
+Model selector: exact=55.6%; within10=66.7%; mean regret=4.796%; max regret=18.469%
+Train-only global policy: within10=100.0%; mean regret=0.788%
+Leakage control: fold-local scaling; predictors are pre-execution workload statistics only.
+Post-execution Spark event metrics are excluded from predictors.
+Interpretation: three expansion cohorts and 18 related workload instances; do not generalize to per-key evaluator accuracy.
+Package21 logical pair allocation is not used as a SQL runtime label.
+BPAG-R timed SQL integration, Catalyst/JVM implementation, true per-key selector and multi-node validation remain outstanding.

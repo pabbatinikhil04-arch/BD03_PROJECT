@@ -1,0 +1,5 @@
+workload,zipf_exponent,left_rows,right_rows,left_distinct_keys,right_distinct_keys,common_keys,max_left_key_rows,max_right_key_rows,max_key_join_pairs,total_join_pairs,max_key_pair_fraction,selected_hot_key_count,hot_key_rule,broadcast_smaller_side,broadcast_smaller_side_raw_rows,broadcast_smaller_side_frequency_entries,broadcast_estimated_bytes,broadcast_feasible,broadcast_feasibility_reason
+zipf_0.5,0.5,30000,30000,1000,1000,1000,489,518,253302,1764054,0.1435908424572037,10,TOP_1PCT_BY_EXPECTED_JOIN_PAIRS,LEFT,30000,1000,64000,True,WITHIN_CONFIGURED_LIMITS
+zipf_1.0,1.0,30000,30000,996,998,994,4010,4010,16080100,26483199,0.6071811792827596,10,TOP_1PCT_BY_EXPECTED_JOIN_PAIRS,LEFT,30000,996,63744,True,WITHIN_CONFIGURED_LIMITS
+zipf_1.5,1.5,30000,30000,692,691,528,11701,11812,138212212,166147457,0.8318647453027223,6,TOP_1PCT_BY_EXPECTED_JOIN_PAIRS,LEFT,30000,692,44288,True,WITHIN_CONFIGURED_LIMITS
+zipf_2.0,2.0,30000,30000,213,230,150,18264,18386,335801904,363140635,0.9247158583615959,2,TOP_1PCT_BY_EXPECTED_JOIN_PAIRS,LEFT,30000,213,13632,True,WITHIN_CONFIGURED_LIMITS

@@ -1,0 +1,2 @@
+No additional pip packages required.
+Uses Python standard library and the existing PySpark/Spark 3.5 installation in WSL.

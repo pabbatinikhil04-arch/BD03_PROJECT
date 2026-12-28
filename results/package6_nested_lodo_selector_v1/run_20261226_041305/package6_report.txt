@@ -1,0 +1,18 @@
+BD-03 PACKAGE 6 — NESTED LODO SELECTOR VALIDATION
+Generated UTC: 2026-12-26T04:13:05.648211+00:00
+Package 1 input: /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/package1_cost_model_completion_v1/run_20261222_053052
+Package 5 input: /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/skew_aware_aggregation_v1/run_20261224_144616
+
+NESTED LODO RESULTS
+ORACLE: MAPE=10.665%; Spearman=0.7758; per-key accuracy=57.69%; mean regret=2.721%; within-10%=100.00%; per-query accuracy=100.00%
+SAMPLED_15PCT_SEED42: MAPE=18.377%; Spearman=0.2483; per-key accuracy=46.15%; mean regret=11.251%; within-10%=65.38%; per-query accuracy=66.67%
+
+PACKAGE 5 AGGREGATION TRANSFER CHECK
+zipf-0.5: sampled salt runtime delta=38.49%; first-shuffle max/median delta=4.97%
+zipf-1.0: sampled salt runtime delta=45.17%; first-shuffle max/median delta=16.50%
+zipf-1.5: sampled salt runtime delta=42.68%; first-shuffle max/median delta=-5.80%
+zipf-2.0: sampled salt runtime delta=39.10%; first-shuffle max/median delta=-59.39%
+
+INTERPRETATION
+Nested LODO tunes Ridge alpha using only the outer-training datasets. It does not guarantee evaluator targets. Package 5 data is treated only as an aggregation-specific calibration audit, not mixed into the isolated-key join model.
+Selector metrics remain limited by the small dataset count (three synthetic Zipf datasets) and the existing isolated-key benchmark design.

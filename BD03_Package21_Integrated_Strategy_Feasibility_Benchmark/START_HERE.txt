@@ -1,0 +1,36 @@
+BD-03 PACKAGE 21 - INTEGRATED FOUR-STRATEGY FEASIBILITY AUDIT
+
+Run from the PROJECT folder in WSL:
+  bash BD03_Package21_Integrated_Strategy_Feasibility_Benchmark/run_package21.sh
+
+Outputs are written to a new timestamped folder under:
+  results/integrated_strategy_feasibility_v1/
+
+Inspect:
+  package21_summary.json
+  package21_report.txt
+  workload_profile.csv
+  strategy_feasibility.csv
+  partition_loads.csv
+  correctness.csv
+  descriptive_tradeoffs.csv
+  scope_boundaries.csv
+
+This is a two-sided synthetic Zipf join-pair workload replay. It aggregates key
+frequencies with Spark RDDs, computes exact per-key join-pair cardinalities, and
+compares partition-work allocation and estimated replication cost. It does not
+materialize Cartesian join output or measure SQL runtime speedup.
+
+Strategy scope:
+- NO_CHANGE_HASH: key-hash routing, one destination per key.
+- SALTING_TOP_1PCT: split logical pair work for the top 1% keys over salt lanes;
+  estimate per-key smaller-side hot-key replication.
+- BPAGR_ORACLE_ONE_PARTITION_PER_KEY: adapted driver-side oracle planner;
+  one key still maps to one partition and this is not full paper reproduction.
+- BROADCAST_HASH_IDEALIZED_PROBE: actual PySpark broadcast of the smaller-side
+  frequency map, with idealized balanced probe-side chunks; feasibility is based
+  on frequency-map entries and estimated bytes, not a measured SQL BroadcastHashJoin.
+- AQE is explicitly out of scope for this RDD harness; do not treat it as a
+  missing strategy result or compare these numbers with SQL AQE timings.
+
+Existing results are not overwritten. A fresh run_* directory is created.

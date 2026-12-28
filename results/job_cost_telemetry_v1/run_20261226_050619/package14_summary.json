@@ -1,0 +1,48 @@
+{
+  "status": "PASS_PACKAGE14_JOB_OPERATOR_COST_TELEMETRY",
+  "spark_version": "3.5.7",
+  "cohort_names": [
+    "LOW_EXPANSION",
+    "MID_EXPANSION",
+    "HIGH_EXPANSION"
+  ],
+  "cohort_selected_sizes": {
+    "LOW_EXPANSION": 8,
+    "MID_EXPANSION": 8,
+    "HIGH_EXPANSION": 8
+  },
+  "workload_instance_count": 18,
+  "strategy_count": 5,
+  "strategies": [
+    "DEFAULT",
+    "AQE",
+    "BROADCAST",
+    "REPARTITION",
+    "SALTED"
+  ],
+  "benchmark_action_count": 540,
+  "warmups_per_strategy_per_workload": 1,
+  "measured_runs_per_strategy_per_workload": 5,
+  "benchmark_summary_rows": 90,
+  "correctness_rows": 90,
+  "correctness_failures": 0,
+  "event_metrics_rows": 540,
+  "mapped_action_rows": 540,
+  "event_mapping_pass_pct": 100.0,
+  "event_files": [
+    "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/logs/spark-events-local/job_cost_telemetry_v1/run_20261226_050619/local-1798261582451"
+  ],
+  "event_count": 170123,
+  "malformed_event_lines": 0,
+  "job_group_count_mapped_to_jobs": 540,
+  "job_group_count_mapped_to_tasks": 540,
+  "ambiguous_stage_count": 0,
+  "validation_checks_passed": 5,
+  "validation_checks_total": 5,
+  "timer": "time.perf_counter",
+  "event_metric_note": "Spark event-log task metrics are post-execution diagnostics. Do not feed them into a pre-execution selector.",
+  "scope_note": "Bounded single-node JOB multiway join/group-by; five strategies (DEFAULT, AQE, BROADCAST, REPARTITION, SALTED). SALTED remains a PySpark implementation, not BPAG-R. No Catalyst/JVM or multi-node evidence.",
+  "output_directory": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_cost_telemetry_v1/run_20261226_050619",
+  "event_log_directory": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/logs/spark-events-local/job_cost_telemetry_v1/run_20261226_050619",
+  "generated_utc": "2026-12-26T05:09:25.850612+00:00"
+}

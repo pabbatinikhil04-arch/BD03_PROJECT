@@ -1,0 +1,6 @@
+strategy,dataset,result_groups,elapsed_seconds,partitions,correctness_mismatches
+bpag_style_split,tpcds-sf1,90858,2.1658,10,0
+bpag_style_split,zipf-0.5,100000,1.0422,10,0
+bpag_style_split,zipf-1.0,97380,0.7011,10,0
+bpag_style_split,zipf-1.5,21008,0.5293,10,0
+bpag_style_split,zipf-2.0,2244,0.5295,10,0

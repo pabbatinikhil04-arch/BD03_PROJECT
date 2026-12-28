@@ -1,0 +1,28 @@
+*(8) HashAggregate(keys=[customer_key#46L], functions=[sum(_partial_count#2983L)], output=[customer_key#46L, sales_rows#2991L])
++- *(8) HashAggregate(keys=[customer_key#46L], functions=[partial_sum(_partial_count#2983L)], output=[customer_key#46L, sum#3012L])
+   +- *(8) HashAggregate(keys=[customer_key#46L, _salt#2973L], functions=[count(1)], output=[customer_key#46L, _partial_count#2983L])
+      +- *(8) HashAggregate(keys=[customer_key#46L, _salt#2973L], functions=[partial_count(1)], output=[customer_key#46L, _salt#2973L, count#3014L])
+         +- *(8) Project [customer_key#46L, pmod(monotonically_increasing_id(), cast(greatest(1, least(10, cast(CEIL((cast(_frequency#2937L as double) / 275066.0)) as int))) as bigint)) AS _salt#2973L]
+            +- *(8) SortMergeJoin [customer_key#46L], [customer_key#85L], Inner
+               :- *(5) Project [customer_key#46L, _frequency#2937L]
+               :  +- *(5) SortMergeJoin [customer_key#46L], [customer_key#2963L], Inner
+               :     :- *(2) Sort [customer_key#46L ASC NULLS FIRST], false, 0
+               :     :  +- Exchange hashpartitioning(customer_key#46L, 10), ENSURE_REQUIREMENTS, [plan_id=4238]
+               :     :     +- *(1) Project [ss_customer_sk#3L AS customer_key#46L]
+               :     :        +- *(1) Filter isnotnull(ss_customer_sk#3L)
+               :     :           +- *(1) ColumnarToRow
+               :     :              +- FileScan parquet [ss_customer_sk#3L] Batched: true, DataFilters: [isnotnull(ss_customer_sk#3L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/tpcds-sf1/sto..., PartitionFilters: [], PushedFilters: [IsNotNull(ss_customer_sk)], ReadSchema: struct<ss_customer_sk:bigint>
+               :     +- *(4) Sort [customer_key#2963L ASC NULLS FIRST], false, 0
+               :        +- *(4) HashAggregate(keys=[customer_key#2963L], functions=[count(1)], output=[customer_key#2963L, _frequency#2937L])
+               :           +- Exchange hashpartitioning(customer_key#2963L, 10), ENSURE_REQUIREMENTS, [plan_id=4249]
+               :              +- *(3) HashAggregate(keys=[customer_key#2963L], functions=[partial_count(1)], output=[customer_key#2963L, count#3016L])
+               :                 +- *(3) Project [ss_customer_sk#2943L AS customer_key#2963L]
+               :                    +- *(3) Filter isnotnull(ss_customer_sk#2943L)
+               :                       +- *(3) ColumnarToRow
+               :                          +- FileScan parquet [ss_customer_sk#2943L] Batched: true, DataFilters: [isnotnull(ss_customer_sk#2943L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/tpcds-sf1/sto..., PartitionFilters: [], PushedFilters: [IsNotNull(ss_customer_sk)], ReadSchema: struct<ss_customer_sk:bigint>
+               +- *(7) Sort [customer_key#85L ASC NULLS FIRST], false, 0
+                  +- Exchange hashpartitioning(customer_key#85L, 10), ENSURE_REQUIREMENTS, [plan_id=4264]
+                     +- *(6) Project [c_customer_sk#49L AS customer_key#85L]
+                        +- *(6) Filter isnotnull(c_customer_sk#49L)
+                           +- *(6) ColumnarToRow
+                              +- FileScan parquet [c_customer_sk#49L] Batched: true, DataFilters: [isnotnull(c_customer_sk#49L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/tpcds-sf1/cus..., PartitionFilters: [], PushedFilters: [IsNotNull(c_customer_sk)], ReadSchema: struct<c_customer_sk:bigint>

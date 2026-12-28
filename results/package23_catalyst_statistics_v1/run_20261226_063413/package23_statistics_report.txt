@@ -1,0 +1,21 @@
+BD-03 PACKAGE 23 — CATALYST HOOK AND INFERENTIAL STATISTICS
+====================================================================
+Status: PASS_PACKAGE23_STATISTICAL_AND_CATALYST_DIAGNOSTIC_INPUTS
+Package14 workloads: 18; strategies: 5; measured runs: 450
+Friedman: chi-square=55.7778, df=4, p≈2.23224e-11
+Average ranks (1=fastest): DEFAULT=2.333, AQE=1.278, BROADCAST=2.833, REPARTITION=5.000, SALTED=3.556
+Paired Wilcoxon: 10 two-sided exact comparisons; Holm adjusted p-values and rank-biserial effects are in paired_wilcoxon_holm.csv.
+Nemenyi approximate critical difference: 1.4378; see nemenyi_critical_difference.csv.
+Package22 LOCO selector: exact=55.55555555555556%, within10=66.66666666666667%, mean regret=4.7961137445254876%.
+Training-only policy: exact=77.77777777777777%, within10=100.0%, mean regret=0.7884328616419793%.
+No post-execution telemetry is used as a predictor.
+These tests compare the five Package14 Spark SQL strategies; Package21 logical pair-allocation numbers are not runtime labels.
+Catalyst/JVM diagnostic and scale results are pending the Spark probe.
+
+Catalyst/JVM extension probe:
+  Spark version: 3.5.7
+  Rule name observed: BD03PlanAuditRule
+  Optimizer maximum Join nodes: 1; Aggregate nodes: 1
+  Catalyst status: PASS_READ_ONLY_HOOK_OBSERVED
+  Extension is read-only; it does not rewrite joins, exchanges, partitioners or AQE.
+  Scale validation: 3 row-count levels x 5 measured runs; exact join-pair mass conserved.

@@ -1,0 +1,9 @@
+BD-03 PACKAGE 7 — JOB NATURAL-SKEW AGGREGATION VALIDATION
+Status: PASS
+Spark: 3.5.7
+Workloads: movie_info.info_type_id, movie_companies.company_id, movie_keyword.keyword_id
+Correctness validations: 6; failures: 0
+Measured design: one warm-up + five measured runs per strategy and table; measured execution order rotates by run to reduce fixed-order bias.
+Statistical tests: exact paired Wilcoxon; Holm adjustment across six tests.
+Interpretation caution: timing is local WSL single-node evidence. Do not generalize to multi-node scaling.
+Salting is not guaranteed to be faster; interpret runtime, exact equality, and heavy-key detection together.

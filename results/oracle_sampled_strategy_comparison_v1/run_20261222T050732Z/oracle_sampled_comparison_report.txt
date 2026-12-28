@@ -1,0 +1,36 @@
+BD-03 ORACLE VS SAMPLED STRATEGY COMPARISON
+Generated UTC: 2026-12-22T05:07:32.704192+00:00
+Oracle groups: 26
+Sampled groups: 26
+Oracle strategy summaries: 104
+Sampled strategy summaries: 104
+Sampled raw run rows: 624 (measured=520, warmup=104)
+Sampled validation rows: 104; failures=0
+
+COMMON STRATEGY WINNER COMPARISON (NO CHANGE / BROADCAST / SALTING)
+Agreement: 18/26 (69.23%)
+Mean regret when applying sampled common-three winner to Oracle medians: 4.662%
+
+SPLIT METHOD CAUTION
+Oracle EXACT_FREQ_SPLIT_AGG uses exact frequencies.
+Sampled SAMPLED_ESTIMATE_SPLIT_AGG uses sampled estimated frequencies.
+These are different algorithms/configurations and are not treated as the same strategy for exact timing claims.
+
+SAMPLED ORACLE COVERAGE
+zipf-1.0: precision=1.0000, recall=1.0000, F1=1.0000
+zipf-1.5: precision=1.0000, recall=1.0000, F1=1.0000
+zipf-2.0: precision=1.0000, recall=1.0000, F1=1.0000
+
+WINNER COUNTS
+Oracle: {"BROADCAST_JOIN": 15, "NO_CHANGE_SHUFFLE": 11}
+Sampled: {"BROADCAST_JOIN": 12, "NO_CHANGE_SHUFFLE": 7, "SALTED_AGG_8": 4, "SAMPLED_ESTIMATE_SPLIT_AGG": 3}
+
+INTERPRETATION LIMITS
+1. This is an offline comparison of two separate benchmark campaigns; it does not rerun Spark.
+2. The three common named strategies can be compared descriptively by key and their median times.
+3. The two split methods are different: exact-frequency versus sampled-estimate split. Their raw times must be reported separately.
+4. The tests use isolated heavy-key microbenchmarks; they do not establish full-query or multiway-join performance.
+5. The common-three winner agreement is not the held-out selector accuracy required by the evaluator.
+6. Timings are from separate campaigns; timing deltas are descriptive, not causal speedup claims.
+
+FINAL STATUS: PASS

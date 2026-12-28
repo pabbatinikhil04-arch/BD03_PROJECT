@@ -1,0 +1,8 @@
+{
+  "input_rows": 302.5,
+  "estimated_join_rows": 8002.5,
+  "join_arity": 3.5,
+  "output_groups": 14.0,
+  "max_to_mean_join_rows": 2.4546301469750302,
+  "group_by_key": "info_type_id"
+}

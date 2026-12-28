@@ -1,0 +1,25 @@
+BD-03 PACKAGE 13 — GROUPED COHORT SELECTOR VALIDATION
+======================================================
+Input Package 12 run: /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_expanded_multiway_v1/run_20261226_045106
+Workloads: 18; strategy rows: 90; correctness rows: 90 PASS
+
+FIXED POLICY (ALL 18 WORKLOADS; RETROSPECTIVE)
+  AQE: exact=88.9%; within10=100.0%; mean regret=0.04%; max regret=0.53%
+  BROADCAST: exact=5.6%; within10=38.9%; mean regret=11.70%; max regret=27.44%
+  DEFAULT: exact=5.6%; within10=33.3%; mean regret=13.57%; max regret=29.97%
+  SALTED: exact=0.0%; within10=5.6%; mean regret=17.03%; max regret=34.94%
+  REPARTITION: exact=0.0%; within10=0.0%; mean regret=71.82%; max regret=88.35%
+
+LEAVE-ONE-COHORT-OUT (TRAIN ON TWO COHORTS, TEST ON THE THIRD)
+  Hold out HIGH_EXPANSION: choose AQE from training; test exact=83.3333%; within10=100.0000%; mean regret=0.042%
+  Hold out LOW_EXPANSION: choose AQE from training; test exact=100.0000%; within10=100.0000%; mean regret=0.000%
+  Hold out MID_EXPANSION: choose AQE from training; test exact=83.3333%; within10=100.0000%; mean regret=0.088%
+
+POOLED GROUPED-CV: exact=88.9%; within10=100.0%; mean regret=0.043%; max regret=0.529%
+
+LIMITATIONS
+- Only three cohort-level held-out folds are available.
+- The 18 workload variants are related templates, not 18 independent datasets.
+- Results are workload-level strategy policy evidence, not per-key selector accuracy.
+- No BPAG-R timing, Catalyst/JVM integration, full JOB-scale, or multi-node validation is added here.
+- AQE is compared as an existing Spark baseline; it is not the project-specific learned selector.

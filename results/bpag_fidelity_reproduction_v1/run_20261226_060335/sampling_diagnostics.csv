@@ -1,0 +1,9 @@
+workload,configured_sample_rate,actual_sample_count,sampled_distinct_keys,exact_distinct_keys,distinct_key_recall_pct,estimated_row_mass,estimated_mass_error_pct,unsampled_key_fallback_count
+zipf_0.5,0.03,3027,1380,2000,69.0,100900.0,0.9,620
+zipf_0.5,0.15,15008,1991,2000,99.55,100053.3333,0.0533,9
+zipf_1.0,0.03,3027,828,2000,41.4,100900.0,0.9,1172
+zipf_1.0,0.15,15012,1656,2000,82.8,100080.0,0.08,344
+zipf_1.5,0.03,3027,232,1413,16.419,100900.0,0.9,1181
+zipf_1.5,0.15,15012,578,1413,40.9059,100080.0,0.08,835
+zipf_2.0,0.03,3027,71,395,17.9747,100900.0,0.9,324
+zipf_2.0,0.15,15011,160,395,40.5063,100073.3333,0.0733,235

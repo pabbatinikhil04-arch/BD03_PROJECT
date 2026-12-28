@@ -1,0 +1,22 @@
+BD-03 PACKAGE 12 — START HERE
+
+1. Extract this folder directly into:
+   D:\SEM6\BIG DATA ANALYTICS\PROJECT
+
+2. In WSL:
+   cd "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT"
+   bash BD03_Package12_Expanded_JOB_Workload_Matrix/run_package12.sh
+
+3. Results are written to:
+   results/job_expanded_multiway_v1/run_<UTC timestamp>/
+
+4. After completion inspect:
+   LATEST="$(find results/job_expanded_multiway_v1 -maxdepth 1 -type d -name 'run_*' | sort | tail -1)"
+   cat "$LATEST/package12_summary.json"
+   cat "$LATEST/cohort_summary.csv"
+   cat "$LATEST/workload_features.csv"
+   cat "$LATEST/multiway_benchmark_summary.csv"
+   cat "$LATEST/multiway_correctness_validation.csv"
+   cat "$LATEST/package12_report.txt"
+
+The package performs a Spark benchmark. Do not interrupt it after the unit tests pass. It is designed for a local single-node Spark 3.5.7 run and preserves all previous results.

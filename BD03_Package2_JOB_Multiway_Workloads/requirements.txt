@@ -1,0 +1,2 @@
+# No additional pip packages are required.
+# Runtime requires the project's existing PySpark/Spark 3.5 environment.

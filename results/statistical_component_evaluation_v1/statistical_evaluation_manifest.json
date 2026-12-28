@@ -1,0 +1,15 @@
+{
+  "oracle_summaries": 104,
+  "sampled_summaries": 104,
+  "key_groups": 26,
+  "oracle_event_component_profiles": 104,
+  "common_three_winner_agreement": 0.6923076923076923,
+  "mean_descriptive_oracle_regret_percent": 4.662367439264967,
+  "output_directory": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/statistical_component_evaluation_v1",
+  "final_status": "PASS",
+  "notes": [
+    "Separate campaign analysis",
+    "No Spark rerun",
+    "Observed components are diagnostic only"
+  ]
+}

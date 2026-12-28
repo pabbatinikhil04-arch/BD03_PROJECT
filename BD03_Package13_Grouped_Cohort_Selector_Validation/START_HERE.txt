@@ -1,0 +1,15 @@
+BD-03 PACKAGE 13
+
+1. Extract this folder into:
+   D:\SEM6\BIG DATA ANALYTICS\PROJECT
+
+2. Open WSL Ubuntu-22.04.
+
+3. Run:
+   cd "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT"
+   bash BD03_Package13_Grouped_Cohort_Selector_Validation/run_package13.sh
+
+4. Inspect the output under:
+   results/package13_grouped_cohort_selector_v1/run_TIMESTAMP/
+
+This is a Python audit package. It does not launch Spark or modify prior results.

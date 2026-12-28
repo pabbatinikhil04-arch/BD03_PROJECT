@@ -1,0 +1,2 @@
+test,statistic,degrees_freedom,p_value,alpha,significant,blocks,strategies,tie_correction,p_value_method
+Friedman rank test,55.77777777777777,4,2.232236924209201e-11,0.05,True,18,5,1.0,chi-square approximation

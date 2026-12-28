@@ -1,0 +1,73 @@
+{
+  "status": "PASS_PACKAGE22_LEAKAGE_SAFE_MODEL_EVALUATION",
+  "input_package14_run": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_cost_telemetry_v1/run_20261226_050619",
+  "workloads": 18,
+  "strategy_runtime_rows": 90,
+  "correctness_rows": 90,
+  "correctness_failures": 0,
+  "cohort_folds": 3,
+  "loco_prediction_rows": 90,
+  "loco_selector_workloads": 18,
+  "strategies_with_measured_SQL_runtime": [
+    "DEFAULT",
+    "AQE",
+    "BROADCAST",
+    "REPARTITION",
+    "SALTED"
+  ],
+  "model_metrics_by_strategy": {
+    "DEFAULT": {
+      "mape_pct": 22.775813375272673,
+      "spearman": -0.1042311661506708
+    },
+    "AQE": {
+      "mape_pct": 17.506251263436102,
+      "spearman": 0.27966976264189886
+    },
+    "BROADCAST": {
+      "mape_pct": 20.401685167961677,
+      "spearman": -0.22807017543859648
+    },
+    "REPARTITION": {
+      "mape_pct": 21.182657067046073,
+      "spearman": 0.09803921568627451
+    },
+    "SALTED": {
+      "mape_pct": 19.15809001295306,
+      "spearman": 0.1785345717234262
+    }
+  },
+  "loco_model_selector_metrics": {
+    "workload_count": 18,
+    "exact_winner_count": 10,
+    "exact_winner_accuracy_pct": 55.55555555555556,
+    "within_10pct_count": 12,
+    "within_10pct_pct": 66.66666666666667,
+    "mean_regret_pct": 4.7961137445254876,
+    "max_regret_pct": 18.469228039508966
+  },
+  "training_only_global_policy_metrics": {
+    "workload_count": 18,
+    "exact_winner_count": 14,
+    "exact_winner_accuracy_pct": 77.77777777777777,
+    "within_10pct_count": 18,
+    "within_10pct_pct": 100.0,
+    "mean_regret_pct": 0.7884328616419793,
+    "max_regret_pct": 6.273606108009622
+  },
+  "evaluator_targets": {
+    "Per-strategy cost-model MAPE <= 25%": "PASS",
+    "Per-strategy runtime Spearman >= 0.80": "NOT_MET",
+    "Workload selector exact winner >= 80%": "NOT_MET",
+    "Workloads within 10% regret >= 90%": "NOT_MET",
+    "True per-key/key-group selector evaluation": "NOT_EVALUATED",
+    "BPAG-R model label coverage": "NOT_EVALUATED"
+  },
+  "postexecution_telemetry_used_as_predictor": false,
+  "model": "per-strategy ridge regression on log runtime; lambda=1 fixed; standardization learned within each training fold",
+  "validation": "leave-one-expansion-cohort-out; all workload instances in held-out cohort excluded from fitting",
+  "scope": "18 bounded JOB workload instances; workload-level selector only; SALTED is PySpark not BPAG-R; no Catalyst/JVM or multinode claim",
+  "package21_integration": "Package21 synthetic logical join-pair allocation evidence is not used as runtime training labels because it does not measure SQL runtime",
+  "output_directory": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/package22_cost_model_selector_v1/run_20261226_062550_319660",
+  "generated_utc": "2026-12-26T06:25:50.495313+00:00"
+}

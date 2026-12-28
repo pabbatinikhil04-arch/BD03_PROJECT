@@ -1,0 +1,11 @@
+join_type,run,selected_movie_ids,execution_time_sec
+3way,1,10,1.728
+3way,2,10,1.3001
+3way,3,10,1.2671
+3way,4,10,1.3163
+3way,5,10,1.3824
+4way,1,10,1.5105
+4way,2,10,1.3987
+4way,3,10,1.3304
+4way,4,10,1.3913
+4way,5,10,1.3548

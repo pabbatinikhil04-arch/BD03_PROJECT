@@ -1,0 +1,22 @@
+field,source,role,included_in_model,reason
+log_input_rows,Package14 workload_features.csv,PRE_EXECUTION_PREDICTOR,True,Available from workload statistics before executing the candidate strategy.
+log_estimated_join_rows,Package14 workload_features.csv,PRE_EXECUTION_PREDICTOR,True,Available from workload statistics before executing the candidate strategy.
+join_arity,Package14 workload_features.csv,PRE_EXECUTION_PREDICTOR,True,Available from workload statistics before executing the candidate strategy.
+log_output_groups,Package14 workload_features.csv,PRE_EXECUTION_PREDICTOR,True,Available from workload statistics before executing the candidate strategy.
+log_max_to_mean_join_rows,Package14 workload_features.csv,PRE_EXECUTION_PREDICTOR,True,Available from workload statistics before executing the candidate strategy.
+is_info_type_group,Package14 workload_features.csv,PRE_EXECUTION_PREDICTOR,True,Available from workload statistics before executing the candidate strategy.
+is_keyword_group,Package14 workload_features.csv,PRE_EXECUTION_PREDICTOR,True,Available from workload statistics before executing the candidate strategy.
+median_runtime_seconds,Package14 multiway_benchmark_summary.csv,SUPERVISED_TARGET,False,"Observed runtime is the prediction target, never an input feature."
+median_executor_run_time_ms,Package14 strategy_cost_component_profiles.csv,POST_EXECUTION_DIAGNOSTIC,False,Measured after execution; excluded to prevent target leakage.
+median_executor_cpu_time_ms,Package14 strategy_cost_component_profiles.csv,POST_EXECUTION_DIAGNOSTIC,False,Measured after execution; excluded to prevent target leakage.
+median_jvm_gc_time_ms,Package14 strategy_cost_component_profiles.csv,POST_EXECUTION_DIAGNOSTIC,False,Measured after execution; excluded to prevent target leakage.
+median_shuffle_read_bytes,Package14 strategy_cost_component_profiles.csv,POST_EXECUTION_DIAGNOSTIC,False,Measured after execution; excluded to prevent target leakage.
+median_shuffle_write_bytes,Package14 strategy_cost_component_profiles.csv,POST_EXECUTION_DIAGNOSTIC,False,Measured after execution; excluded to prevent target leakage.
+median_memory_bytes_spilled,Package14 strategy_cost_component_profiles.csv,POST_EXECUTION_DIAGNOSTIC,False,Measured after execution; excluded to prevent target leakage.
+median_disk_bytes_spilled,Package14 strategy_cost_component_profiles.csv,POST_EXECUTION_DIAGNOSTIC,False,Measured after execution; excluded to prevent target leakage.
+median_input_bytes,Package14 strategy_cost_component_profiles.csv,POST_EXECUTION_DIAGNOSTIC,False,Measured after execution; excluded to prevent target leakage.
+median_output_bytes,Package14 strategy_cost_component_profiles.csv,POST_EXECUTION_DIAGNOSTIC,False,Measured after execution; excluded to prevent target leakage.
+median_peak_execution_memory_max_bytes,Package14 strategy_cost_component_profiles.csv,POST_EXECUTION_DIAGNOSTIC,False,Measured after execution; excluded to prevent target leakage.
+median_task_max_to_median_run_time_ratio,Package14 strategy_cost_component_profiles.csv,POST_EXECUTION_DIAGNOSTIC,False,Measured after execution; excluded to prevent target leakage.
+median_shuffle_fetch_wait_time_ms,Package14 strategy_cost_component_profiles.csv,POST_EXECUTION_DIAGNOSTIC,False,Measured after execution; excluded to prevent target leakage.
+median_shuffle_write_time_ms,Package14 strategy_cost_component_profiles.csv,POST_EXECUTION_DIAGNOSTIC,False,Measured after execution; excluded to prevent target leakage.

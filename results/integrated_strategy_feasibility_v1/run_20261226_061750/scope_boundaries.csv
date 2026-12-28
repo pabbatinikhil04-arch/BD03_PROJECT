@@ -1,0 +1,2 @@
+strategy,status,reason
+AQE_SQL_BASELINE,NOT_APPLICABLE_TO_THIS_RDD_HARNESS,Spark SQL AQE behavior requires DataFrame/SQL shuffle execution; Package 21 compares RDD-level logical work allocations.

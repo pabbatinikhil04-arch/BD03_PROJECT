@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "spark_version": "3.5.7",
+  "datasets": [
+    "zipf-0.5",
+    "zipf-1.0",
+    "zipf-1.5",
+    "zipf-2.0"
+  ],
+  "rows_per_dataset": 100000,
+  "key_domain_size_per_dataset": 2000,
+  "note_on_distinct_keys": "Zipf draws may not instantiate every key in the configured key domain; correctness is checked against all keys actually present in the exact input scan.",
+  "partitions": 36,
+  "sample_ratio": 0.15,
+  "top_fraction": 0.01,
+  "salt_buckets": 8,
+  "strategies": [
+    "SPARK_DEFAULT_REDUCEBYKEY",
+    "SAMPLED_HEAVY_KEY_SALT_8",
+    "ORACLE_HEAVY_KEY_SALT_8_DIAGNOSTIC"
+  ],
+  "measured_runs_per_strategy_per_dataset": 5,
+  "warmups_per_strategy_per_dataset": 1,
+  "correctness_validation_rows": 72,
+  "correctness_failures": 0,
+  "event_log_directory": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/logs/spark-events-local/skew_aware_aggregation_v1/run_20261224_144616",
+  "scope_note": "Two-stage aggregation-specific salting extension. It is not the original BPAG partitioner, not a JVM Partitioner patch, and not a Catalyst rule.",
+  "metric_note": "First-shuffle partition loads count map-side-combined key groups entering the first shuffle; they are not raw input-row task times.",
+  "oracle_note": "Oracle-selected heavy keys are diagnostic upper-bound information only; the sampled strategy uses sampled counts for its key selection."
+}

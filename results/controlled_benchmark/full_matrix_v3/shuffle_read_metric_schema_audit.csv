@@ -1,0 +1,10 @@
+metric_field,events_containing_field
+Fetch Wait Time,2950
+Local Blocks Fetched,2950
+Local Bytes Read,2950
+Push Based Shuffle,2950
+Remote Blocks Fetched,2950
+Remote Bytes Read,2950
+Remote Bytes Read To Disk,2950
+Remote Requests Duration,2950
+Total Records Read,2950

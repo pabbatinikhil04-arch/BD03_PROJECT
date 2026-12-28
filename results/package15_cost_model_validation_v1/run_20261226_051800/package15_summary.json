@@ -1,0 +1,52 @@
+{
+  "status": "PASS_PACKAGE15_LEAKAGE_SAFE_COST_MODEL_VALIDATION",
+  "input_package14_run": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_cost_telemetry_v1/run_20261226_050619",
+  "package14_status": "PASS_PACKAGE14_JOB_OPERATOR_COST_TELEMETRY",
+  "workload_count": 18,
+  "strategy_training_rows": 90,
+  "loco_prediction_rows": 90,
+  "loco_selector_workloads": 18,
+  "cohort_fold_count": 3,
+  "strategies": [
+    "AQE",
+    "BROADCAST",
+    "DEFAULT",
+    "REPARTITION",
+    "SALTED"
+  ],
+  "correctness_rows": 90,
+  "correctness_failures": 0,
+  "event_actions_mapped": 540,
+  "event_action_rows": 540,
+  "event_mapping_pct": 100.0,
+  "loco_selector_metrics": {
+    "workload_count": 18,
+    "exact_wins": 10,
+    "exact_winner_accuracy_pct": 55.55555555555556,
+    "within_10pct_count": 12,
+    "within_10pct_pct": 66.66666666666667,
+    "mean_regret_pct": 4.7961137445254876,
+    "max_regret_pct": 18.469228039508966
+  },
+  "loco_selected_strategy_counts": {
+    "AQE": 10,
+    "DEFAULT": 8
+  },
+  "preexecution_predictor_count": 7,
+  "postexecution_fields_excluded": 13,
+  "telemetry_quality_review_fields": [
+    "median_memory_bytes_spilled",
+    "median_disk_bytes_spilled",
+    "median_output_bytes",
+    "median_shuffle_fetch_wait_time_ms"
+  ],
+  "model_type": "per-strategy ridge regression on log runtime; standardization fitted within each training fold",
+  "validation_design": "leave-one-expansion-cohort-out; train on two cohorts, test on the third",
+  "interpretation_limit": "Only three cohort folds and 18 related workload templates. These are workload-level cost-model results, not per-key selector validation or broad generalization.",
+  "postexecution_telemetry_used_as_predictor": false,
+  "catalyst_jvm_integration": false,
+  "bpag_r_timing_coverage": false,
+  "multi_node_validation": false,
+  "output_directory": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/package15_cost_model_validation_v1/run_20261226_051800",
+  "generated_utc": "2026-12-26T05:18:00.990012+00:00"
+}

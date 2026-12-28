@@ -1,0 +1,20 @@
+PACKAGE 4 FIXED VERSION
+
+Root cause:
+- The previous launcher constructed spark.eventLog.dir by concatenating a file:// prefix with an absolute WSL path. In the user's WSL run, Spark/Hadoop resolved it as a malformed nested path: PROJECT/file:/mnt/...
+
+Fix applied:
+- Event-log directory creation moved into package4_pipeline.py.
+- The pipeline now creates a timestamped event-log directory under PROJECT/logs/spark-events-local/bpag_r_granularity_validation_v1/.
+- It converts the absolute path to a URI using pathlib.Path.resolve().as_uri(), the same approach used successfully by Package 2.
+- Removed the shell-level spark.eventLog.dir override to prevent conflicting configuration.
+
+No benchmark/algorithm semantics were changed.
+
+Validation performed in the package build environment:
+- bash -n run_package4.sh: PASS
+- 6 Python unit tests: PASS
+- Deterministic granularity recommendations for four 100k-row Zipf profiles were checked and all were within the configured 3x-4x-core bounds.
+- ZIP integrity: PASS.
+
+The full Spark benchmark must be rerun in the user's WSL/Spark 3.5.7 environment.

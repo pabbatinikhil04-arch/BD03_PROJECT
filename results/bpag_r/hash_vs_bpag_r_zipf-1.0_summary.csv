@@ -1,0 +1,3 @@
+dataset,strategy,key_frequency_mode,input_rows,distinct_keys,partitions,median_partition_seconds,partition_seconds_q1,partition_seconds_q3,median_max_to_average,minimum_max_to_average,maximum_max_to_average,warmup_runs,measured_runs
+zipf-1.0,HASH,EXACT_ORACLE,2750652,97380,10,1.3020389749872265,1.2445355839881813,1.3059302640031092,1.6274614164205432,1.6274614164205432,1.6274614164205432,1,5
+zipf-1.0,BPAG_R_ORACLE,EXACT_ORACLE,2750652,97380,10,0.9344629819970578,0.8825013550085714,0.9640384899976198,1.0000029084013535,1.0000029084013535,1.0000029084013535,1,5

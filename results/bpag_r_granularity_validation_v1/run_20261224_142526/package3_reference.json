@@ -1,0 +1,6 @@
+{
+  "package3_run": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/bpag_r_fidelity_audit_v1/run_20261224_141846",
+  "spark_rdd_status": "PASS_SPARK_RDD_LEVEL_PROTOTYPE",
+  "spark_rdd_scope": "PySpark RDD.partitionBy prototype; not JVM Partitioner patch; not Catalyst rule.",
+  "smoke_status": "PASS_SMOKE_TEST_NOT_FULL_PAPER_REPRODUCTION"
+}

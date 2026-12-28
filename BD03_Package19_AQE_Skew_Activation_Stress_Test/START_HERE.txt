@@ -1,0 +1,12 @@
+BD-03 PACKAGE 19
+AQE SKEW-JOIN ACTIVATION STRESS TEST
+
+1. Extract this folder into the BD03 project root.
+2. Open Ubuntu-22.04 WSL.
+3. Run:
+   cd "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT"
+   bash BD03_Package19_AQE_Skew_Activation_Stress_Test/run_package19.sh
+4. Inspect the new results/aqe_skew_activation_v1/run_* folder.
+
+The workload is controlled synthetic two-sided skew. Inspect the final plan flag;
+PASS means exact outputs matched, not necessarily that AQE skew splitting activated.

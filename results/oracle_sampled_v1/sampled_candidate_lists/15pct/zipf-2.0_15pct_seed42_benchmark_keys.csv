@@ -1,0 +1,8 @@
+dataset,key,exact_frequency,input_rows,frequency_share,estimated_frequency,sampled_count,sample_rate,sample_seed,frequency_source,exact_frequency_role
+zipf-2.0,1,1672409,2750652,0.6081200626857439,1672726.6666666667,250909,0.15,42,sampled_estimate,validation_only_not_selection
+zipf-2.0,2,418487,2750652,0.15155679453453216,416880.0,62532,0.15,42,sampled_estimate,validation_only_not_selection
+zipf-2.0,3,185762,2750652,0.06775363319920756,186366.6666666667,27955,0.15,42,sampled_estimate,validation_only_not_selection
+zipf-2.0,4,104422,2750652,0.03854358893818629,106020.0,15903,0.15,42,sampled_estimate,validation_only_not_selection
+zipf-2.0,5,66296,2750652,0.02414700223801484,66420.0,9963,0.15,42,sampled_estimate,validation_only_not_selection
+zipf-2.0,6,46629,2750652,0.016776628474509562,46146.66666666667,6922,0.15,42,sampled_estimate,validation_only_not_selection
+zipf-2.0,7,33895,2750652,0.012455228796663482,34260.0,5139,0.15,42,sampled_estimate,validation_only_not_selection

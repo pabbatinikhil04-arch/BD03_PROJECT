@@ -1,0 +1,61 @@
+{
+  "status": "PASS_PACKAGE17_SELECTIVE_HEAVY_KEY_JOIN_BENCHMARK",
+  "spark_version": "3.5.7",
+  "input_cohort_profile": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_cost_telemetry_v1/run_20261226_050619/cohort_profile.csv",
+  "job_parquet_root": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/job-imdb/parquet_named",
+  "cohorts": {
+    "LOW_EXPANSION": 8,
+    "MID_EXPANSION": 8,
+    "HIGH_EXPANSION": 8
+  },
+  "workload_count": 9,
+  "join_pairs": [
+    {
+      "name": "CAST_INFO_X_MOVIE_INFO",
+      "left": "cast_info",
+      "right": "movie_info"
+    },
+    {
+      "name": "CAST_INFO_X_MOVIE_KEYWORD",
+      "left": "cast_info",
+      "right": "movie_keyword"
+    },
+    {
+      "name": "CAST_INFO_X_MOVIE_COMPANIES",
+      "left": "cast_info",
+      "right": "movie_companies"
+    }
+  ],
+  "strategies": [
+    "DEFAULT",
+    "AQE",
+    "HOT_SALT_2",
+    "HOT_SALT_4",
+    "HOT_SALT_8"
+  ],
+  "hot_key_selection": "exact top 25% of nonzero left-side movie_id frequencies; diagnostic/oracle detector, not a pre-execution learned detector",
+  "salting_design": "Split left-side rows for selected hot movie_id keys across salt buckets using monotonically_increasing_id modulo bucket count; replicate matching right-side hot-key rows to all buckets; non-hot keys use salt zero and one right-side copy.",
+  "warmups_per_strategy": 1,
+  "measured_repetitions_per_strategy": 5,
+  "shuffle_partitions": 36,
+  "correctness_rows": 225,
+  "correctness_pass_rows": 225,
+  "correctness_fail_rows": 0,
+  "timing_rows": 225,
+  "fastest_strategy_counts": {
+    "DEFAULT": 0,
+    "AQE": 9,
+    "HOT_SALT_2": 0,
+    "HOT_SALT_4": 0,
+    "HOT_SALT_8": 0
+  },
+  "scope_limitations": [
+    "Pairwise JOB inner joins only; the earlier multiway workloads remain a separate benchmark.",
+    "Top-fraction hot-key detection uses exact left-side frequencies as an oracle diagnostic, not a deployable sampled detector.",
+    "The output compares exact per-movie aggregate join counts and SHA-256 signatures, not materialized full joined rows.",
+    "Single-node WSL Spark run; no Catalyst/JVM extension or multi-node execution.",
+    "Runtime values are descriptive for this bounded selected-key workload; statistical significance is not claimed."
+  ],
+  "output_directory": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_heavy_key_splitting_v1/run_20261226_105912",
+  "generated_utc": "2026-12-26T05:30:17.683994+00:00"
+}

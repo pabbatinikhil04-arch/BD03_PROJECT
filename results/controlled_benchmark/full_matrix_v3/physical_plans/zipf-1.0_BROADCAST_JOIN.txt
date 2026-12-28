@@ -1,0 +1,14 @@
+*(3) HashAggregate(keys=[customer_key#2182L], functions=[count(1)], output=[customer_key#2182L, sales_rows#2503L])
++- Exchange hashpartitioning(customer_key#2182L, 10), ENSURE_REQUIREMENTS, [plan_id=15428]
+   +- *(2) HashAggregate(keys=[customer_key#2182L], functions=[partial_count(1)], output=[customer_key#2182L, count#2507L])
+      +- *(2) Project [customer_key#2182L]
+         +- *(2) BroadcastHashJoin [customer_key#2182L], [customer_key#2221L], Inner, BuildRight, false
+            :- *(2) Project [ss_customer_sk#2139L AS customer_key#2182L]
+            :  +- *(2) Filter isnotnull(ss_customer_sk#2139L)
+            :     +- *(2) ColumnarToRow
+            :        +- FileScan parquet [ss_customer_sk#2139L] Batched: true, DataFilters: [isnotnull(ss_customer_sk#2139L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/zipf-1.0/stor..., PartitionFilters: [], PushedFilters: [IsNotNull(ss_customer_sk)], ReadSchema: struct<ss_customer_sk:bigint>
+            +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, bigint, true]),false), [plan_id=15422]
+               +- *(1) Project [c_customer_sk#2185L AS customer_key#2221L]
+                  +- *(1) Filter isnotnull(c_customer_sk#2185L)
+                     +- *(1) ColumnarToRow
+                        +- FileScan parquet [c_customer_sk#2185L] Batched: true, DataFilters: [isnotnull(c_customer_sk#2185L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/tpcds-sf1/cus..., PartitionFilters: [], PushedFilters: [IsNotNull(c_customer_sk)], ReadSchema: struct<c_customer_sk:bigint>

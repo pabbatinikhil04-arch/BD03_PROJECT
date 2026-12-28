@@ -1,0 +1,29 @@
+BD-03 PER-KEY-GROUP COST MODEL AND SELECTOR REPORT
+Generated UTC: 2026-12-22T04:42:53.528561+00:00
+Event extraction status: PASS
+Datasets represented: 3 (zipf-1.0, zipf-1.5, zipf-2.0)
+Oracle key groups: 26
+Strategy observations: 104
+Event measured runs per key-strategy: 5
+Evaluation: leave-one-dataset-out (entire dataset held out per fold)
+Target: median measured seconds for an isolated heavy-key join+aggregation microbenchmark
+Predictors: pre-execution key frequency/share and dataset skew statistics plus strategy indicators/interactions
+Observed event metrics: used for diagnostics/profile only, not predictor inputs (leakage prevention)
+
+LODO MAPE (%): 9.6894
+LODO Spearman: 0.8656
+Per-key-group selector accuracy (%): 57.69
+Mean regret (%): 2.58
+Groups within 10% regret (%): 100.00
+Exhaustive winner agreement with benchmark CSV: 26/26
+
+INTERPRETATION AND LIMITATIONS
+1. The 26 Oracle groups come from Zipf 1.0, 1.5 and 2.0 only; TPC-DS SF1 and Zipf 0.5 have no >1% Oracle groups.
+2. These results describe isolated-key microbenchmarks, not full-query performance or multiway-join generalization.
+3. Three held-out dataset folds are a small validation set; report this as preliminary generalization evidence.
+4. The 20 task events outside the mapped benchmark job groups were not assigned to key-strategy job groups; all 624 benchmark groups were mapped.
+5. Broadcast replication bytes are not directly measured in this event extraction. Do not claim replication-cost ablation is complete.
+6. Shuffle/CPU/imbalance values are observed outcomes, not valid pre-execution predictor inputs.
+7. Feature ablation table compares pre-execution feature sets; it is not a substitute for removing shuffle/replication/CPU/imbalance terms from a calibrated cost formula.
+8. EXACT_FREQ_SPLIT_AGG is an exact-frequency split aggregation implementation, not a claim of full BPAG-R paper reproduction.
+9. This Python prototype is not a Spark Catalyst rule. Catalyst integration remains a separate deliverable unless the guide approves this architecture.

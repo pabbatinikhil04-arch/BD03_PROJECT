@@ -1,0 +1,8 @@
+package,output_directory,reported_evidence
+14,results/job_cost_telemetry_v1/run_20261226_050619,18 workloads; 540 action records; 90 summaries; 90 correctness checks.
+17,results/job_heavy_key_splitting_v1/run_20261226_105912,9 pairwise JOB workloads; 225 timings; 225 correctness; AQE fastest all 9.
+18,results/aqe_execution_plan_diagnostic_v1/run_20261226_053953,9 JOB workloads; AQE skew reader not observed in tested plans.
+20,results/bpag_fidelity_reproduction_v1/run_20261226_060335,Four Zipf profiles; 16 correctness; zero conservation failures; fidelity gaps audited.
+21,results/integrated_strategy_feasibility_v1/run_20261226_061750,Four 2-sided Zipf pair-allocation workloads; 16 correctness; no runtime claims.
+22,results/package22_cost_model_selector_v1/run_20261226_062550_319660,"Cost model MAPE passed; LOCO selector exact 55.56%, within-10 regret 66.67%."
+23,results/package23_catalyst_statistics_v1/run_20261226_063413,Friedman/Wilcoxon/Nemenyi outputs; read-only Catalyst rule observed; 3 scale levels.

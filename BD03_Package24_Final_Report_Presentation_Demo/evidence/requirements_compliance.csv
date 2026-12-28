@@ -1,0 +1,10 @@
+requirement,status,evidence_or_gap
+Four mitigation families,PARTIAL,Prototypes and feasibility paths exist; not all are complete SQL runtime integrations.
+Cost formulas/calibration,PARTIAL,MAPE threshold passed; Spearman threshold not met.
+Per-key-group selector,NOT MET / NOT EVALUATED,LOCO workload selector misses accuracy/regret targets; true per-key assessment absent.
+Catalyst selector rule,PARTIAL,Read-only rule compiled/observed; no optimizer rewrite or custom shuffle partitioner.
+BPAG reproduction,PARTIAL,"Adapted implementation, not full paper reproduction."
+Cluster validation,NOT MET,Single-node local WSL Spark; no multi-node cluster runs.
+Multiway JOB workload evaluation,PARTIAL / BOUNDED,18 bounded workloads evaluated; more scale and query families needed.
+Correctness validation,PASS WITHIN TESTED CASES,Package-level correctness signatures passed for reported matrices.
+Statistical comparisons,PASS WITH QUALIFICATIONS,"Friedman, paired Wilcoxon-Holm and approximate Nemenyi screen on 18 matched workload blocks."

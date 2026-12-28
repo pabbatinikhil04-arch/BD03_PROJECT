@@ -1,0 +1,10 @@
+BD-03 Package 3 — BPAG-R Fidelity Audit
+
+run_package3.sh
+src/bpag_r_core.py
+tests/test_bpag_r_core.py
+scripts/run_bpag_r_smoke.py
+docs/PAPER_FIDELITY.md
+README.md
+
+No external dependencies are required for the local Python unit tests and synthetic smoke test.

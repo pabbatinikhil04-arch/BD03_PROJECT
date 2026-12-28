@@ -1,0 +1,4 @@
+held_out_cohort,training_workload_count,test_workload_count,training_policy_strategy,model_exact_wins,model_within_10pct,model_mean_regret_pct,policy_mean_regret_pct
+HIGH_EXPANSION,12,6,AQE,1,1,11.319533025599663,0.11935814669610245
+LOW_EXPANSION,12,6,AQE,5,5,1.8142861245449542,0.9914183547979905
+MID_EXPANSION,12,6,AQE,4,6,1.2545220834318453,1.2545220834318453

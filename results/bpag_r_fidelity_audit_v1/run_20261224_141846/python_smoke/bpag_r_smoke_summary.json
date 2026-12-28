@@ -1,0 +1,40 @@
+{
+  "status": "PASS_SMOKE_TEST_NOT_FULL_PAPER_REPRODUCTION",
+  "rows": 100000,
+  "distinct_keys": 2000,
+  "zipf_s": 1.0,
+  "source_partitions": 36,
+  "target_partitions": 36,
+  "sample_ratio": 0.15,
+  "sampled_rows": 15012,
+  "sampled_distinct_keys": 1247,
+  "equation_11": {
+    "pc": 15012,
+    "vmax": 3179,
+    "executor_cores": 36,
+    "ap": 417,
+    "gcd": 1,
+    "recommended_partitions": 15012,
+    "gcd_adjustment_required": 1
+  },
+  "equation_11_warning": "GCD is 1; paper describes a Vmax/Ap granularity adjustment before treating the raw Np as final.",
+  "baseline_metrics": {
+    "partitions": 36,
+    "total_rows": 100000,
+    "min_partition_rows": 1059,
+    "max_partition_rows": 14901,
+    "median_partition_rows": 1990.0,
+    "max_to_median_ratio": 7.487939698492462,
+    "coefficient_of_variation": 0.9296041949130824
+  },
+  "bpag_r_metrics": {
+    "partitions": 36,
+    "total_rows": 100000,
+    "min_partition_rows": 1483,
+    "max_partition_rows": 13499,
+    "median_partition_rows": 2169.5,
+    "max_to_median_ratio": 6.222171007144503,
+    "coefficient_of_variation": 0.7492491927256245
+  },
+  "accuracy_note": "Exact frequencies appear only in the output validation column; the partition plan is built from sampled frequencies."
+}

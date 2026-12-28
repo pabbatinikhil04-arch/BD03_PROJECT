@@ -1,0 +1,8 @@
+component,pearson_with_log_runtime,spearman_with_log_runtime,observations,interpretation
+median_total_shuffle_bytes,0.350261,0.657027,104,post-execution association; not causal and not a pre-execution feature
+median_executor_cpu_time_ns,0.889402,0.864142,104,post-execution association; not causal and not a pre-execution feature
+median_max_stage_max_median_ratio,0.751371,0.515364,104,post-execution association; not causal and not a pre-execution feature
+median_total_spill_bytes,,,104,post-execution association; not causal and not a pre-execution feature
+median_jvm_gc_time_ms,0.234498,0.273915,104,post-execution association; not causal and not a pre-execution feature
+median_max_peak_execution_memory_bytes,0.590842,0.730118,104,post-execution association; not causal and not a pre-execution feature
+broadcast_plan_flag,-0.337792,-0.397208,104,post-execution association; not causal and not a pre-execution feature

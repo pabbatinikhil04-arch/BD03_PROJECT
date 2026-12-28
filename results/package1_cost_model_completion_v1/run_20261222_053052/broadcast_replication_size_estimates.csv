@@ -1,0 +1,6 @@
+dataset,dimension,dimension_parquet_bytes,assumed_executor_copies,estimated_broadcast_replication_bytes,measurement_type,limitation
+tpcds-sf1,customer.parquet (TPC-DS SF1),5603454,1,5603454,PREEXECUTION_PARQUET_SIZE_ESTIMATE,Parquet bytes are a planning proxy; Spark serialized BroadcastExchange size may differ.
+zipf-0.5,customer.parquet (TPC-DS SF1),5603454,1,5603454,PREEXECUTION_PARQUET_SIZE_ESTIMATE,Parquet bytes are a planning proxy; Spark serialized BroadcastExchange size may differ.
+zipf-1.0,customer.parquet (TPC-DS SF1),5603454,1,5603454,PREEXECUTION_PARQUET_SIZE_ESTIMATE,Parquet bytes are a planning proxy; Spark serialized BroadcastExchange size may differ.
+zipf-1.5,customer.parquet (TPC-DS SF1),5603454,1,5603454,PREEXECUTION_PARQUET_SIZE_ESTIMATE,Parquet bytes are a planning proxy; Spark serialized BroadcastExchange size may differ.
+zipf-2.0,customer.parquet (TPC-DS SF1),5603454,1,5603454,PREEXECUTION_PARQUET_SIZE_ESTIMATE,Parquet bytes are a planning proxy; Spark serialized BroadcastExchange size may differ.

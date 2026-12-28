@@ -1,0 +1,1 @@
+The diagnostic reports incorrect choices and fold-level summaries. It is not a new model evaluation and does not improve metrics by itself. Use the diagnostic to decide what to investigate next. Never use held-out outcomes to tune features and then report those same folds as unbiased validation.

@@ -1,0 +1,27 @@
+PACKAGE 21 FIXED BUILDER VALIDATION
+
+Changes after the first WSL run:
+- Fixed the broadcast RDD record shape. RDD.partitionBy now receives exactly
+  (partition_id, (join_key, probe_count)) key/value pairs, not 3-tuples.
+- Broadcasts whichever input side is smaller by row count and probes the other.
+- Broadcast feasibility/replication estimates now refer to smaller-side
+  frequency-map entries, matching the object actually broadcast.
+- Salting replication estimates choose the smaller input count per hot key.
+- Broadcast variables are unpersisted in a finally block.
+
+Passed in the package-building environment:
+- 19/19 unit tests, including 2 mocked-RDD adapter integration tests that
+  validate partitionBy's pair shape, both build-side choices, per-key output,
+  total output-pair conservation, and broadcast cleanup.
+- Python compilation of all package scripts and tests.
+- Bash syntax validation for run_package21.sh.
+- Deterministic four-workload pure-Python allocation sanity check.
+
+Not executed in the package-building environment:
+- Full Spark 3.5.7 execution. PySpark/spark-submit is not installed here.
+- The actual Spark shuffle path must still be verified by rerunning this fixed
+  package in the user's WSL Spark 3.5.7 environment.
+
+The previous Package 21 run failed before producing summary/CSV outputs. Do not
+use that failed run as benchmark evidence. No successful user Spark run is
+claimed until the fixed package completes in WSL.

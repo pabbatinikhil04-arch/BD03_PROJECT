@@ -1,0 +1,28 @@
+*(3) HashAggregate(keys=[keyword_id#41], functions=[count(1)], output=[group_key#6258, joined_rows#6264L])
++- *(3) HashAggregate(keys=[keyword_id#41], functions=[partial_count(1)], output=[keyword_id#41, count#6358L])
+   +- *(3) Project [keyword_id#41]
+      +- *(3) SortMergeJoin [keyword_id#41], [keyword_id#6248], Inner
+         :- *(1) Sort [keyword_id#41 ASC NULLS FIRST], false, 0
+         :  +- *(1) Project [keyword_id#41]
+         :     +- *(1) Filter ((_rn#5833 <= 500) AND isnotnull(keyword_id#41))
+         :        +- InMemoryTableScan [_rn#5833, keyword_id#41], [(_rn#5833 <= 500), isnotnull(keyword_id#41)]
+         :              +- InMemoryRelation [movie_id#40, keyword_id#41, _rn#5833], StorageLevel(disk, memory, 1 replicas)
+         :                    +- *(2) Filter (_rn#5833 <= 1000)
+         :                       +- Window [row_number() windowspecdefinition(movie_id#40 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS _rn#5833], [movie_id#40 ASC NULLS FIRST]
+         :                          +- TakeOrderedAndProject(limit=1000, orderBy=[movie_id#40 ASC NULLS FIRST], output=[movie_id#40,keyword_id#36])
+         :                             +- *(1) Project [cast(movie_id#35 as string) AS movie_id#40, keyword_id#36]
+         :                                +- *(1) Filter (((isnotnull(movie_id#35) AND isnotnull(keyword_id#36)) AND isnotnull(cast(movie_id#35 as string))) AND (keyword_id#36 = 335))
+         :                                   +- *(1) ColumnarToRow
+         :                                      +- FileScan parquet [movie_id#35,keyword_id#36] Batched: true, DataFilters: [isnotnull(movie_id#35), isnotnull(keyword_id#36), isnotnull(cast(movie_id#35 as string)), (keywo..., Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/job-imdb/parq..., PartitionFilters: [], PushedFilters: [IsNotNull(movie_id), IsNotNull(keyword_id), EqualTo(keyword_id,335)], ReadSchema: struct<movie_id:int,keyword_id:int>
+         +- *(2) Sort [keyword_id#6248 ASC NULLS FIRST], false, 0
+            +- *(2) Project [keyword_id#6248]
+               +- *(2) Filter (((_rn#5833 > 500) AND (_rn#5833 <= 1000)) AND isnotnull(keyword_id#6248))
+                  +- InMemoryTableScan [_rn#5833, keyword_id#6248], [(_rn#5833 > 500), (_rn#5833 <= 1000), isnotnull(keyword_id#6248)]
+                        +- InMemoryRelation [movie_id#6247, keyword_id#6248, _rn#5833], StorageLevel(disk, memory, 1 replicas)
+                              +- *(2) Filter (_rn#5833 <= 1000)
+                                 +- Window [row_number() windowspecdefinition(movie_id#40 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS _rn#5833], [movie_id#40 ASC NULLS FIRST]
+                                    +- TakeOrderedAndProject(limit=1000, orderBy=[movie_id#40 ASC NULLS FIRST], output=[movie_id#40,keyword_id#36])
+                                       +- *(1) Project [cast(movie_id#35 as string) AS movie_id#40, keyword_id#36]
+                                          +- *(1) Filter (((isnotnull(movie_id#35) AND isnotnull(keyword_id#36)) AND isnotnull(cast(movie_id#35 as string))) AND (keyword_id#36 = 335))
+                                             +- *(1) ColumnarToRow
+                                                +- FileScan parquet [movie_id#35,keyword_id#36] Batched: true, DataFilters: [isnotnull(movie_id#35), isnotnull(keyword_id#36), isnotnull(cast(movie_id#35 as string)), (keywo..., Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/job-imdb/parq..., PartitionFilters: [], PushedFilters: [IsNotNull(movie_id), IsNotNull(keyword_id), EqualTo(keyword_id,335)], ReadSchema: struct<movie_id:int,keyword_id:int>

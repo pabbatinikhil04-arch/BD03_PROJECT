@@ -1,0 +1,9 @@
+BD-03 PACKAGE 16 — BPAG-R JOIN ROUTING FEASIBILITY AUDIT
+
+1. Extract this folder into the existing PROJECT directory.
+2. Open WSL Ubuntu.
+3. From PROJECT root run:
+   bash BD03_Package16_BPAGR_Join_Routing_Feasibility/run_package16.sh
+4. Inspect the newest results/bpag_r_join_routing_v1/run_*/package16_summary.json and CSV outputs.
+
+This package compares exact and sampled BPAG-R key-to-partition plans against MurmurHash3 routing on the exact Package 14 JOB cohorts. It is a partition-load diagnostic, NOT a SQL join runtime benchmark. It explicitly reports that each movie_id stays in one partition and cannot be split by this adapter.

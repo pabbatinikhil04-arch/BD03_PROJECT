@@ -1,0 +1,21 @@
+BD-03 PACKAGE 23 — START HERE
+
+1. Run this from WSL Ubuntu 22.04 after Packages 14 and 22 have completed:
+
+   cd "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT"
+   bash BD03_Package23_Catalyst_Statistics_Validation/run_package23.sh
+
+2. The script automatically finds the latest Package14 and Package22 result folders. It also supports BD03_PACKAGE23_PACKAGE14_INPUT and BD03_PACKAGE23_PACKAGE22_INPUT overrides.
+
+3. It runs local statistical tests, compiles a read-only Scala Catalyst optimizer extension using Spark's bundled Scala compiler, then launches a Spark SQL probe and bounded scale sweep.
+
+4. Results are written to a new results/package23_catalyst_statistics_v1/run_UTC_TIMESTAMP folder. Existing results are not overwritten.
+
+IMPORTANT:
+- Package22's LOCO selector did not meet the accuracy/regret evaluator gates. The training-only global policy was stronger on this 18-workload sample.
+- The Catalyst code only observes logical Join/Aggregate nodes and returns the plan unchanged. It is not a production selector or skew mitigation implementation.
+- This package's synthetic scale sweep is not a multi-node or JOB full-scale performance claim.
+
+Windows CMD extraction command (run once, adjust Downloads path only if needed):
+
+powershell -NoProfile -Command "Expand-Archive -LiteralPath '%USERPROFILE%\Downloads\BD03_Package23_Catalyst_Statistics_Validation.zip' -DestinationPath 'D:\SEM6\BIG DATA ANALYTICS\PROJECT' -Force"

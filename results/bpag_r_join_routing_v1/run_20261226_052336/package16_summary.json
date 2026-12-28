@@ -1,0 +1,48 @@
+{
+  "status": "PASS_PACKAGE16_BPAGR_JOIN_ROUTING_FEASIBILITY_AUDIT",
+  "spark_version": "3.5.7",
+  "input_package14_run": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_cost_telemetry_v1/run_20261226_050619",
+  "cohort_names": [
+    "LOW_EXPANSION",
+    "MID_EXPANSION",
+    "HIGH_EXPANSION"
+  ],
+  "cohort_sizes": {
+    "LOW_EXPANSION": 8,
+    "MID_EXPANSION": 8,
+    "HIGH_EXPANSION": 8
+  },
+  "workload_instances": 18,
+  "workload_templates": [
+    "3WAY_INFO_TYPE",
+    "3WAY_KEYWORD",
+    "3WAY_COMPANY",
+    "4WAY_INFO_TYPE",
+    "4WAY_KEYWORD",
+    "4WAY_COMPANY"
+  ],
+  "policies": [
+    "BPAGR_ORACLE_ESTIMATE",
+    "BPAGR_SAMPLED_03PCT",
+    "BPAGR_SAMPLED_03PCT_HASH_FALLBACK",
+    "BPAGR_SAMPLED_15PCT",
+    "MURMUR3_HASH_BASELINE"
+  ],
+  "partition_count_fixed_for_comparison": 36,
+  "sample_rates": [
+    0.03,
+    0.15
+  ],
+  "sampling_method": "BPAG-R Algorithm 1 step_size_sample over each JOB table RDD's observed Spark partitions; estimates combined by multiplying per-table estimated key counts.",
+  "bpag_core": "Copied BPAG-R implementation: MurmurHash3, weighted high/low key assignment, deterministic collision probing. Existing audited adapter; not asserted to be a complete paper reproduction.",
+  "correctness_scope": "Exact conservation of per-movie estimated join-work mass across routing partitions; not SQL result equivalence or end-to-end join execution.",
+  "heavy_key_limitation": "Each movie_id is assigned to exactly one partition. A single very heavy movie_id cannot be divided across partitions by this key-to-partition adapter; reported single-key lower bound quantifies this constraint.",
+  "eq11_scope": "Equation 11 partition-count recommendation is logged only; fixed 36 partitions are used across all policies for a controlled assignment comparison.",
+  "telemetry_or_runtime_claims": "No runtime speedup, executor telemetry, Catalyst/JVM integration, or multi-node claim is made by this audit.",
+  "workload_summary_rows": 72,
+  "key_assignment_rows": 576,
+  "partition_load_rows": 2592,
+  "load_conservation_failures": 0,
+  "generated_utc": "2026-12-26T05:24:15.933060+00:00",
+  "output_directory": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/bpag_r_join_routing_v1/run_20261226_052336"
+}

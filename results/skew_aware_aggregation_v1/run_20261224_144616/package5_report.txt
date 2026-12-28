@@ -1,0 +1,6 @@
+PACKAGE 5 RESULT SUMMARY
+Status: PASS
+Spark: 3.5.7
+Correctness failures: 0
+Review strategy_summary.csv for runtime and first-shuffle load balance.
+This tests a salted two-stage aggregation extension, not original BPAG reproduction.

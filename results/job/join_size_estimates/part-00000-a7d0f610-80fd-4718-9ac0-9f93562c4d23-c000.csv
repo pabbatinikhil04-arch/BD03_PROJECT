@@ -1,0 +1,8 @@
+join_tables,join_width,common_movie_ids,estimated_join_rows
+cast_info + movie_info,2,2296574,460456073
+cast_info + movie_keyword,2,464130,215765477
+cast_info + movie_companies,2,1040119,80274241
+cast_info + movie_info + movie_keyword,3,463492,25473402919
+cast_info + movie_info + movie_companies,3,1035865,5783682388
+cast_info + movie_keyword + movie_companies,3,369215,3101350543
+cast_info + movie_info + movie_keyword + movie_companies,4,369125,674076224290

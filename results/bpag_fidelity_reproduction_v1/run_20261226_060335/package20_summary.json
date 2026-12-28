@@ -1,0 +1,68 @@
+{
+  "status": "PASS_PACKAGE20_BPAGR_FIDELITY_REPRODUCTION_AUDIT",
+  "spark_version": "3.5.7",
+  "workloads": 4,
+  "rows_per_workload": 100000,
+  "key_domain": 2000,
+  "partition_count": 36,
+  "sample_rates": [
+    0.03,
+    0.15
+  ],
+  "policies": [
+    "MURMUR3_HASH_BASELINE",
+    "BPAGR_ORACLE_ESTIMATE",
+    "BPAGR_SAMPLED_03PCT",
+    "BPAGR_SAMPLED_15PCT"
+  ],
+  "correctness_rows": 16,
+  "correctness_failures": 0,
+  "load_conservation_failures": 0,
+  "paper_fidelity_status": "NOT_A_FULL_PAPER_REPRODUCTION",
+  "algorithm_fidelity_findings": [
+    {
+      "component": "Algorithm 1 - importance-based step sampling",
+      "paper_requirement": "Partition-local step-size sampling; accept/reject from sigma1+sigma2 >= 0.5; advance by step+1.",
+      "current_status": "ADAPTED_IMPLEMENTATION",
+      "evidence": "step_size_sample implements a seeded Python simulation over collected partition key sequences; it is not Spark map-side parallel sampling with shared Thash.",
+      "remaining_gap": "The driver-side collection/simulation is not the paper's executor-side sampling implementation."
+    },
+    {
+      "component": "Algorithm 2 - key distribution estimation",
+      "paper_requirement": "Aggregate sampled key frequencies across map partitions and divide by sampling ratio.",
+      "current_status": "FORMULA_IMPLEMENTED",
+      "evidence": "estimate_key_distribution scales observed sample counts by 1/sample_rate.",
+      "remaining_gap": "Sampling collection and per-partition aggregation are orchestrated by the Python adapter, not paper-native distributed map tasks."
+    },
+    {
+      "component": "Equations 9-11 - partition granularity",
+      "paper_requirement": "Ap=pc/Cluc; Bp=GCD(Vmax,Ap); Np=pc/Bp, with phi adjustment when GCD is too small.",
+      "current_status": "ADAPTED_IMPLEMENTATION",
+      "evidence": "calculate_partition_count uses rounded Ap, integer GCD and a simplified phi adjustment.",
+      "remaining_gap": "Rounding and phi adjustment are an engineering interpretation; match the paper's exact operand-adjustment procedure before claiming equation-level reproduction."
+    },
+    {
+      "component": "Algorithm 3 - high-weight key placement",
+      "paper_requirement": "Select an eligible split with greatest remaining weight; record key-to-split in R; reduce split weight by estimated frequency; mark split unavailable at threshold.",
+      "current_status": "ADAPTED_GREEDY_INTERPRETATION",
+      "evidence": "assign_high_weight_keys sorts keys by descending estimate and selects maximum remaining capacity.",
+      "remaining_gap": "The paper's prose/inequality around Wi and Wavg*tol is internally ambiguous; current code closes a split when remaining capacity falls below a reserve derived from 1-tolerance."
+    },
+    {
+      "component": "Algorithm 4 - low-weight key placement",
+      "paper_requirement": "Try MurmurHash destination; on overflow choose (t+Di) mod Np using pseudo-random D; record collision in Tc; reuse Tc for later occurrences.",
+      "current_status": "ADAPTED_IMPLEMENTATION",
+      "evidence": "assign_low_weight_keys uses MurmurHash3, a seeded shuffled offset list and a conflict table.",
+      "remaining_gap": "The current adapter restarts the offset scan for each key and uses a least-loaded fallback if no candidate fits; this is not a byte-for-byte reproduction of the paper's D_i sequence behavior."
+    },
+    {
+      "component": "Algorithm 5 - shuffle/getPartition integration",
+      "paper_requirement": "At shuffle, consult high-weight map R; otherwise consult Tc/MurmurHash and emit the chosen reduce partition.",
+      "current_status": "NOT_INTEGRATED_AS_SPARK_SHUFFLE_PARTITIONER",
+      "evidence": "The current package family builds driver-side key-to-partition plans and audits assignments; there is no custom Spark 3.5 JVM/Catalyst partitioner wired into SQL exchange planning.",
+      "remaining_gap": "Implement and validate a real Spark partitioner or approved Spark SQL extension, including SQL output equality."
+    }
+  ],
+  "output_directory": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/bpag_fidelity_reproduction_v1/run_20261226_060335",
+  "generated_utc": "2026-12-26T06:04:18.130411+00:00"
+}

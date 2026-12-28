@@ -1,0 +1,23 @@
+BD-03 SAMPLED HEAVY-KEY STRATEGY BENCHMARK
+Protocol: 15% sample, fixed seed 42
+Candidate groups: 26
+Measured runs: 520
+Correctness validation rows: 104
+Exhaustive winner rows: 26
+Selection used sampled estimated_frequency only.
+Exact frequencies were used only for post-selection input validation.
+Sampled estimate also controls SAMPLED_ESTIMATE_SPLIT_AGG split count.
+Timing excludes source scan, key filtering and cache materialization.
+This is an isolated-key microbenchmark, not a full multi-key or multiway query.
+
+ORACLE COVERAGE FOR THIS FIXED SAMPLE
+zipf-1.0: candidates=8, precision=1.0000, recall=1.0000, F1=1.0000
+zipf-1.5: candidates=11, precision=1.0000, recall=1.0000, F1=1.0000
+zipf-2.0: candidates=7, precision=1.0000, recall=1.0000, F1=1.0000
+
+Exhaustive winners by strategy:
+NO_CHANGE_SHUFFLE: 7
+BROADCAST_JOIN: 12
+SALTED_AGG_8: 4
+SAMPLED_ESTIMATE_SPLIT_AGG: 3
+FINAL STATUS: PASS

@@ -1,0 +1,10 @@
+BD-03 PACKAGE 18 — AQE EXECUTION-PLAN DIAGNOSTIC
+
+1) Extract this package folder into D:\SEM6\BIG DATA ANALYTICS\PROJECT
+2) Open WSL Ubuntu 22.04
+3) Run:
+   cd "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT"
+   bash BD03_Package18_AQE_Execution_Plan_Diagnostic/run_package18.sh
+4) Inspect results/aqe_execution_plan_diagnostic_v1/run_*/package18_summary.json
+
+No previous results are deleted or overwritten.

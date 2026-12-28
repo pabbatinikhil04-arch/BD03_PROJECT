@@ -1,0 +1,4 @@
+dataset,sample_rate,sample_seed,sampled_candidate_count,oracle_heavy_key_count,true_positives,false_positives,false_negatives,precision,recall,f1,selection_basis
+zipf-1.0,0.15,42,8,8,8,0,0,1.0,1.0,1.0,estimated_frequency only; exact frequency validation-only
+zipf-1.5,0.15,42,11,11,11,0,0,1.0,1.0,1.0,estimated_frequency only; exact frequency validation-only
+zipf-2.0,0.15,42,7,7,7,0,0,1.0,1.0,1.0,estimated_frequency only; exact frequency validation-only

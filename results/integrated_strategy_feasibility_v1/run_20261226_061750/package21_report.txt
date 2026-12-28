@@ -1,0 +1,11 @@
+BD-03 PACKAGE 21 - INTEGRATED FOUR-STRATEGY FEASIBILITY AUDIT
+Status: PASS_PACKAGE21_INTEGRATED_STRATEGY_FEASIBILITY_AUDIT
+Spark: 3.5.7
+Workloads: 4; rows per side: 30000; key domain: 1000; partitions: 36
+Correctness checks: 16/16 PASS
+The comparison uses exact per-key join-pair counts from two synthetic Zipf sides.
+It does not materialize the Cartesian join output and is not a SQL runtime benchmark.
+Broadcast runs only within explicit frequency-map entry/byte limits and uses a PySpark broadcast frequency map with idealized balanced probe chunks.
+Salting spreads top-1% logical hot-key pair work over salt lanes; replicated input rows are an estimate.
+BPAG-R is an adapted driver-side oracle planner; one key still maps to one partition.
+AQE is not applicable to this RDD harness; use earlier SQL/AQE packages for its measured behavior.

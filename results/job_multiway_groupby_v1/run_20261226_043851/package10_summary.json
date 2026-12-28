@@ -1,0 +1,46 @@
+{
+  "status": "PASS_JOB_MULTIWAY_JOIN_GROUPBY_BENCHMARK",
+  "spark_version": "3.5.7",
+  "selected_movie_ids": [
+    "1002429",
+    "1002442",
+    "1002469",
+    "1002586",
+    "1054597",
+    "1054598",
+    "110217",
+    "110249",
+    "110274",
+    "1197501"
+  ],
+  "selected_id_source": "PACKAGE2_SAFE_IDS",
+  "partitions": 36,
+  "salt_buckets": 8,
+  "workloads": [
+    "3WAY_INFO_TYPE",
+    "4WAY_KEYWORD",
+    "4WAY_COMPANY"
+  ],
+  "multiway_strategies": [
+    "DEFAULT",
+    "AQE",
+    "BROADCAST",
+    "REPARTITION",
+    "SALTED"
+  ],
+  "measured_runs_per_strategy_per_workload": 5,
+  "warmups_per_strategy_per_workload": 1,
+  "multiway_correctness_rows": 15,
+  "multiway_correctness_failures": 0,
+  "estimated_total_3way_join_rows": 31443,
+  "estimated_total_4way_join_rows": 62871,
+  "package9_pairwise_timer_recheck_status": "RERUN_USING_PERF_COUNTER_FROM:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_shared_heavy_key_join_v1/run_20261226_042918/pairwise_heavy_key_candidates.csv",
+  "package9_pairwise_recheck_rows": 72,
+  "timer_source": "time.perf_counter (monotonic high-resolution timer)",
+  "invalid_timer_rows": 0,
+  "joined_output_rows_collected": false,
+  "collected_output": "Only grouped aggregate rows are collected for exact equality/checksum validation.",
+  "scope_note": "Bounded real JOB 3-way and 4-way movie_id join chains followed by GROUP BY. RDD/PySpark prototype, not Catalyst/JVM integration or multi-node evidence.",
+  "event_log_directory": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/logs/spark-events-local/job_multiway_groupby_v1/run_20261226_043851",
+  "generated_utc": "2026-12-26T04:39:59.973316+00:00"
+}

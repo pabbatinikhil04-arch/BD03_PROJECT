@@ -1,0 +1,5 @@
+table,row_count,distinct_movie_ids,mean_frequency,median_frequency_approx,p95_frequency_approx,p99_frequency_approx,max_frequency,heavy_cutoff_p99_inclusive,heavy_movie_id_count
+cast_info,36244344,2331601,15.544831212544514,10.0,47.0,1741.0,1741,1741,1
+movie_info,14835720,2468825,6.009223010946503,4.0,15.0,2937.0,2937,2937,1
+movie_keyword,4523930,476794,9.488227620314014,3.0,36.0,540.0,540,540,1
+movie_companies,2609129,1087236,2.3997816481426297,2.0,5.0,94.0,94,94,1

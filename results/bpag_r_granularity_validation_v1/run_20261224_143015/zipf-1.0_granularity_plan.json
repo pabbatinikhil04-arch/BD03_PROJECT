@@ -1,0 +1,26 @@
+{
+  "sampled_rows_pc": 15000,
+  "sampled_max_key_frequency_vmax": 1809,
+  "executor_cores": 36,
+  "original_ap": 416,
+  "original_gcd": 1,
+  "raw_recommended_partitions": 15000,
+  "phi_min_gcd": 105,
+  "adjusted_vmax": 1750,
+  "adjusted_ap": 375,
+  "adjusted_gcd": 125,
+  "adjusted_recommended_partitions": 120,
+  "target_min_partitions": 108,
+  "target_max_partitions": 144,
+  "adjustment_policy": "BOUNDED_GCD_RECONSTRUCTION_3X_TO_4X_CORES",
+  "key_map_diagnostics": {
+    "high_weight_key_count": 168,
+    "low_weight_key_count": 1508,
+    "estimated_total_weight": 15000,
+    "estimated_capacity_per_partition": 118.75,
+    "max_estimated_partition_load": 1809.0,
+    "min_estimated_partition_load": 40.0,
+    "collision_or_overflow_fallbacks": 519
+  },
+  "note": "GCD adjustment is a deterministic reconstruction policy, not a verbatim reproduction of an unspecified search procedure in the paper."
+}

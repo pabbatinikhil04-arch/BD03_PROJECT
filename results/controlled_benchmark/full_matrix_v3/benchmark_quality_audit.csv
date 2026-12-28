@@ -1,0 +1,5 @@
+check,expected,observed,status
+run_records,150,150,PASS
+summary_rows,25,25,PASS
+dataset_strategy_groups,25,25,PASS
+zero_correctness_mismatches,25,25,PASS

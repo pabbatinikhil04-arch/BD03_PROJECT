@@ -1,0 +1,6 @@
+check,expected,actual,passed
+one_event_metric_row_per_benchmark_action,540,540,True
+unique_job_group_ids,540,540,True
+every_action_has_job_group_and_successful_tasks,540,540,True
+all_correctness_rows_pass,90,90,True
+no_malformed_event_lines,0,0,True

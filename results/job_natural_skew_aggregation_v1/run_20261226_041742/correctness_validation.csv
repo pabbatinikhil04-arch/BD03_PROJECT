@@ -1,0 +1,7 @@
+table,key_column,strategy,default_groups,candidate_groups,default_sum,candidate_sum,left_only_rows,right_only_rows,mismatched_rows,checksum_match,correctness
+movie_info,info_type_id,SAMPLED_HEAVY_KEY_SALT_8,71,71,14835720,14835720,0,0,0,True,PASS
+movie_info,info_type_id,ORACLE_HEAVY_KEY_SALT_8_DIAGNOSTIC,71,71,14835720,14835720,0,0,0,True,PASS
+movie_companies,company_id,SAMPLED_HEAVY_KEY_SALT_8,234997,234997,2609129,2609129,0,0,0,True,PASS
+movie_companies,company_id,ORACLE_HEAVY_KEY_SALT_8_DIAGNOSTIC,234997,234997,2609129,2609129,0,0,0,True,PASS
+movie_keyword,keyword_id,SAMPLED_HEAVY_KEY_SALT_8,134170,134170,4523930,4523930,0,0,0,True,PASS
+movie_keyword,keyword_id,ORACLE_HEAVY_KEY_SALT_8_DIAGNOSTIC,134170,134170,4523930,4523930,0,0,0,True,PASS

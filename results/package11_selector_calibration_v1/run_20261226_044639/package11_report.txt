@@ -1,0 +1,22 @@
+BD-03 PACKAGE 11 — MULTIWAY SELECTOR CALIBRATION AUDIT
+======================================================
+Input Package 10 run: /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_multiway_groupby_v1/run_20261226_043851
+Spark version: 3.5.7
+Workload classes: 3
+Strategy observations: 15
+Correctness: 15 PASS; 0 FAIL
+
+EMPIRICAL WINNERS (lowest measured median per workload)
+  3WAY_INFO_TYPE: AQE
+  4WAY_COMPANY: DEFAULT
+  4WAY_KEYWORD: DEFAULT
+
+FIXED-POLICY AUDIT
+  Always DEFAULT: exact winner 66.7%; within 10% 100.0%; mean regret 2.24%.
+  Always AQE:     exact winner 33.3%; within 10% 100.0%; mean regret 4.94%.
+
+INTERPRETATION
+These are retrospective fixed-policy comparisons on three bounded JOB workload classes.
+They are NOT a learned selector, held-out accuracy, nested cross-validation, or statistically generalizable result.
+No BPAG-R timing row is present in Package 10. Catalyst/JVM and multi-node validation are not covered.
+See selector_calibration_limitations.csv before using these results in the report.

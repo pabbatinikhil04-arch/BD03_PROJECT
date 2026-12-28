@@ -1,0 +1,13 @@
+{
+  "generated_utc": "2026-12-22T05:22:40.682276+00:00",
+  "project_root": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT",
+  "output_dir": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/cost_term_ablation_v1/run_20261222_052240",
+  "oracle_measured_runs": 520,
+  "oracle_event_rows": 624,
+  "oracle_profiles": 104,
+  "sampled_profiles": 104,
+  "ablation_models": 7,
+  "replication_bytes_available": false,
+  "status": "PASS_WITH_REMAINING_REQUIREMENTS",
+  "important_scope": "observed post-execution explanatory ablation; not pre-execution selector evaluation"
+}

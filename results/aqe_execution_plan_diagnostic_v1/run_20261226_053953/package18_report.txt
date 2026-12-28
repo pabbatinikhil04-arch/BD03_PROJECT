@@ -1,0 +1,9 @@
+BD-03 PACKAGE 18 — AQE EXECUTION-PLAN DIAGNOSTIC
+Status: PASS_PACKAGE18_AQE_PLAN_DIAGNOSTIC
+Spark: 3.5.7
+Workloads: 9; strategies: 6
+Measured timing rows: 270; correctness: 324/324 PASS
+Fastest strategy counts: {"AQE_BROADCAST_OFF": 1, "AQE_DEFAULT": 3, "AQE_SKEW_OFF": 2, "AQE_SORTMERGE_SKEW_SENSITIVE": 3}
+Final-plan feature counts: {"has_broadcast_hash_join": 21, "has_coalesced_shuffle_reader": 36, "has_skew_partition_reader": 0, "has_sort_merge_join": 45}
+Use strategy_summary.csv for medians and speedups; execution_plans.csv for the final physical plans.
+Do not interpret low-threshold skew-sensitive settings as production settings.

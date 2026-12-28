@@ -1,0 +1,20 @@
+{
+  "generated_utc": "2026-12-22T04:42:53.560299+00:00",
+  "input_event_manifest_status": "PASS",
+  "datasets": [
+    "zipf-1.0",
+    "zipf-1.5",
+    "zipf-2.0"
+  ],
+  "oracle_groups": 26,
+  "strategy_observations": 104,
+  "lodo_folds": 3,
+  "lodo_mape_percent": 9.689373823844297,
+  "lodo_spearman": 0.8655713218820017,
+  "selector_accuracy_percent": 57.69230769230769,
+  "mean_regret_percent": 2.575758483304483,
+  "groups_within_10pct_regret_percent": 100.0,
+  "exhaustive_winner_file_agreement": 26,
+  "output_status": "PASS",
+  "note": "PASS means pipeline and input consistency passed; evaluator quality targets are reported separately."
+}

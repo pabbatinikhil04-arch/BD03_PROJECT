@@ -1,0 +1,5 @@
+zipf_exponent,hot_key_pair_share,no_change_max_mean,salting_max_mean,bpagr_max_mean,broadcast_idealized_max_mean,scope
+0.5,0.1435908,5.7661,2.2277,5.1693,1.2818,Logical pair-allocation replay only
+1.0,0.6071812,21.9026,6.2698,21.8585,1.0237,Logical pair-allocation replay only
+1.5,0.8318647,29.9483,7.9883,29.9471,1.0048,Logical pair-allocation replay only
+2.0,0.9247159,33.2898,8.5822,33.2898,1.0011,Logical pair-allocation replay only

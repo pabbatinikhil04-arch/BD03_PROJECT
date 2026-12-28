@@ -1,0 +1,15 @@
+BD-03 PACKAGE 15 — START HERE
+
+1) Extract this ZIP into:
+   D:\SEM6\BIG DATA ANALYTICS\PROJECT
+
+2) Open WSL Ubuntu-22.04 and run:
+   cd "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT"
+   bash BD03_Package15_LeakageSafe_Cost_Model_Validation/run_package15.sh
+
+Package 15 automatically discovers the latest Package 14 run. It does not run Spark. It validates Package 14, creates a pre-execution-only cost model dataset, runs leave-one-cohort-out regression, and audits telemetry separately.
+
+Results:
+   results/package15_cost_model_validation_v1/run_<timestamp>/
+
+No existing result is deleted or overwritten.

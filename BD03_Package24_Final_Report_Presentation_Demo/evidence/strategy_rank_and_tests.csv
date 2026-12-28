@@ -1,0 +1,6 @@
+strategy,average_rank,rank_order,notes
+AQE,1.2777777778,1,Best average rank in 18-workload matrix
+DEFAULT,2.3333333333,2,Second best average rank
+BROADCAST,2.8333333333,3,Middle rank
+SALTED,3.5555555556,4,Replication/merge overhead in tested JOB SQL trials
+REPARTITION,5.0,5,Worst average rank

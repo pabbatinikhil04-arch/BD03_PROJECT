@@ -1,0 +1,9 @@
+BD-03 PACKAGE 19 — AQE SKEW-JOIN ACTIVATION STRESS TEST
+Status: PASS_PACKAGE19_AQE_SKEW_ACTIVATION_STRESS_TEST
+Spark: 3.5.7
+Input rows: left=37400; right=1310; keys=128
+Exact expected join pairs: 734000
+Correctness: 18/18 PASS
+AQE skew reader activated: False
+Compare strategy_summary.csv, input_partition_distribution.csv and execution_plans.csv.
+A passing correctness result does not imply AQE skew splitting activated; inspect its recorded plan flag.

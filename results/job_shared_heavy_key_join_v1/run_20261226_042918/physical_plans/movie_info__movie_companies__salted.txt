@@ -1,0 +1,28 @@
+*(3) BroadcastHashJoin [movie_id#202, salt#8264L], [movie_id#574, cast(salt#8269 as bigint)], Inner, BuildRight, false
+:- Exchange hashpartitioning(movie_id#202, salt#8264L, 36), REPARTITION_BY_NUM, [plan_id=5676]
+:  +- *(1) Project [movie_id#202, left_token#7988L, pmod(xxhash64(left_token#7988L, 42), 8) AS salt#8264L]
+:     +- *(1) Filter (isnotnull(movie_id#202) AND isnotnull(pmod(xxhash64(left_token#7988L, 42), 8)))
+:        +- InMemoryTableScan [left_token#7988L, movie_id#202], [isnotnull(movie_id#202), isnotnull(pmod(xxhash64(left_token#7988L, 42), 8))]
+:              +- InMemoryRelation [movie_id#202, left_token#7988L], StorageLevel(disk, memory, 1 replicas)
+:                    +- *(1) Project [movie_id#202, monotonically_increasing_id() AS left_token#7988L]
+:                       +- *(1) Filter (isnotnull(movie_id#202) AND (movie_id#202 = 2339030))
+:                          +- InMemoryTableScan [movie_id#202], [isnotnull(movie_id#202), (movie_id#202 = 2339030)]
+:                                +- InMemoryRelation [movie_id#202], StorageLevel(disk, memory, 1 replicas)
+:                                      +- *(1) Project [cast(movie_id#193 as string) AS movie_id#202]
+:                                         +- *(1) Filter (isnotnull(movie_id#193) AND isnotnull(cast(movie_id#193 as string)))
+:                                            +- *(1) ColumnarToRow
+:                                               +- FileScan parquet [movie_id#193] Batched: true, DataFilters: [isnotnull(movie_id#193), isnotnull(cast(movie_id#193 as string))], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/job-imdb/parq..., PartitionFilters: [], PushedFilters: [IsNotNull(movie_id)], ReadSchema: struct<movie_id:int>
++- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, true], cast(input[2, int, false] as bigint)),false), [plan_id=5683]
+   +- Exchange hashpartitioning(movie_id#574, salt#8269, 36), REPARTITION_BY_NUM, [plan_id=5682]
+      +- *(2) Generate explode(org.apache.spark.sql.catalyst.expressions.UnsafeArrayData@7a50b5f7), [movie_id#574, right_token#8018L], false, [salt#8269]
+         +- *(2) Filter isnotnull(movie_id#574)
+            +- InMemoryTableScan [movie_id#574, right_token#8018L], [isnotnull(movie_id#574)]
+                  +- InMemoryRelation [movie_id#574, right_token#8018L], StorageLevel(disk, memory, 1 replicas)
+                        +- *(1) Project [movie_id#574, monotonically_increasing_id() AS right_token#8018L]
+                           +- *(1) Filter (isnotnull(movie_id#574) AND (movie_id#574 = 2339030))
+                              +- InMemoryTableScan [movie_id#574], [isnotnull(movie_id#574), (movie_id#574 = 2339030)]
+                                    +- InMemoryRelation [movie_id#574], StorageLevel(disk, memory, 1 replicas)
+                                          +- *(1) Project [cast(movie_id#565 as string) AS movie_id#574]
+                                             +- *(1) Filter (isnotnull(movie_id#565) AND isnotnull(cast(movie_id#565 as string)))
+                                                +- *(1) ColumnarToRow
+                                                   +- FileScan parquet [movie_id#565] Batched: true, DataFilters: [isnotnull(movie_id#565), isnotnull(cast(movie_id#565 as string))], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/job-imdb/parq..., PartitionFilters: [], PushedFilters: [IsNotNull(movie_id)], ReadSchema: struct<movie_id:int>

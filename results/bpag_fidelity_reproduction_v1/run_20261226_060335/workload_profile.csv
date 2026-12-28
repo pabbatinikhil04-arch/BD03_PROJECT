@@ -1,0 +1,5 @@
+workload,rows,distinct_keys,max_key_frequency,max_key_fraction,hash_max_to_mean,oracle_max_to_mean
+zipf_0.5,100000,2000,1101,0.01101,1.64772,1.00332
+zipf_1.0,100000,2000,12201,0.12201,5.11452,4.39236
+zipf_1.5,100000,1413,38975,0.38975,14.25168,14.031
+zipf_2.0,100000,395,61126,0.61126,22.05216,22.00536

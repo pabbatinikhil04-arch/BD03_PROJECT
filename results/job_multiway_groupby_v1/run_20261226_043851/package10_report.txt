@@ -1,0 +1,12 @@
+BD-03 Package 10 — JOB Multiway Join + GROUP BY Benchmark
+Status: PASS_JOB_MULTIWAY_JOIN_GROUPBY_BENCHMARK
+Spark: 3.5.7
+Selected IDs: 10 (PACKAGE2_SAFE_IDS)
+Total estimated 3-way rows: 31443
+Total estimated 4-way rows: 62871
+Multiway workloads: 3WAY_INFO_TYPE, 4WAY_KEYWORD, 4WAY_COMPANY
+Correctness rows: 15; failures: 0
+Package 9 pairwise timer recheck: RERUN_USING_PERF_COUNTER_FROM:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_shared_heavy_key_join_v1/run_20261226_042918/pairwise_heavy_key_candidates.csv; rows=72
+Timer: time.perf_counter; nonpositive durations rejected.
+Only grouped output rows are collected; raw multiway join output is not collected.
+Not a Catalyst rule or multi-node evaluation.

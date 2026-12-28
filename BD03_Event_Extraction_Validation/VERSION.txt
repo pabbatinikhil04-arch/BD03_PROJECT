@@ -1,0 +1,5 @@
+BD03 Event Extraction and Validation Bundle
+Version: 1.0.0
+Python: 3.10+
+Dependencies: Python standard library only
+Created: 2026-12-22

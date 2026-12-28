@@ -1,0 +1,12 @@
+BD03_Event_Extraction_Validation/
+  README.md
+  VERSION.txt
+  requirements.txt
+  run_event_pipeline.sh
+  run_event_pipeline.cmd
+  scripts/
+    extract_event_metrics.py
+    validate_event_metrics.py
+    self_test.py
+  docs/
+    OUTPUT_SCHEMA.md

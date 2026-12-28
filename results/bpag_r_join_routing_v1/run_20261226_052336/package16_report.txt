@@ -1,0 +1,11 @@
+BD-03 PACKAGE 16 — BPAG-R JOIN-KEY ROUTING FEASIBILITY AUDIT
+Status: PASS_PACKAGE16_BPAGR_JOIN_ROUTING_FEASIBILITY_AUDIT
+Spark: 3.5.7
+Workload instances: 18; policy summaries: 72
+Policies: BPAGR_ORACLE_ESTIMATE, BPAGR_SAMPLED_03PCT, BPAGR_SAMPLED_03PCT_HASH_FALLBACK, BPAGR_SAMPLED_15PCT, MURMUR3_HASH_BASELINE
+Load conservation failures: 0
+This package evaluates partition-load distribution using exact join-work weights.
+It does NOT execute SQL joins or measure runtime speedups.
+The key-to-partition BPAG-R adapter assigns each movie_id to one partition; a single hot key is not split.
+Sampled plans use Algorithm 1 step-size samples from each input relation, then multiply estimated per-key frequencies.
+See hash_vs_bpag_comparison.csv and eq11_partition_count_audit.csv.

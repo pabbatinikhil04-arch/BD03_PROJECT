@@ -1,0 +1,2 @@
+movie_id,left_frequency,right_frequency,left_max_light_key_frequency,right_max_light_key_frequency,left_hot_to_light_ratio,right_hot_to_light_ratio,hot_key_present_on_both_sides
+0,12000,40,200,10,60.0,4.0,True

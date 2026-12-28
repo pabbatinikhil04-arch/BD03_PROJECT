@@ -1,0 +1,11 @@
+strategy_a,strategy_b,average_rank_a,average_rank_b,absolute_average_rank_difference,critical_difference,significant_at_approx_0_05,q_critical_reference,interpretation
+DEFAULT,AQE,2.3333333333333335,1.2777777777777777,1.0555555555555558,1.4377822428232234,False,2.728,Approximate Nemenyi critical-difference screen; not an exact adjusted p-value
+DEFAULT,BROADCAST,2.3333333333333335,2.8333333333333335,0.5,1.4377822428232234,False,2.728,Approximate Nemenyi critical-difference screen; not an exact adjusted p-value
+DEFAULT,REPARTITION,2.3333333333333335,5.0,2.6666666666666665,1.4377822428232234,True,2.728,Approximate Nemenyi critical-difference screen; not an exact adjusted p-value
+DEFAULT,SALTED,2.3333333333333335,3.5555555555555554,1.2222222222222219,1.4377822428232234,False,2.728,Approximate Nemenyi critical-difference screen; not an exact adjusted p-value
+AQE,BROADCAST,1.2777777777777777,2.8333333333333335,1.5555555555555558,1.4377822428232234,True,2.728,Approximate Nemenyi critical-difference screen; not an exact adjusted p-value
+AQE,REPARTITION,1.2777777777777777,5.0,3.7222222222222223,1.4377822428232234,True,2.728,Approximate Nemenyi critical-difference screen; not an exact adjusted p-value
+AQE,SALTED,1.2777777777777777,3.5555555555555554,2.2777777777777777,1.4377822428232234,True,2.728,Approximate Nemenyi critical-difference screen; not an exact adjusted p-value
+BROADCAST,REPARTITION,2.8333333333333335,5.0,2.1666666666666665,1.4377822428232234,True,2.728,Approximate Nemenyi critical-difference screen; not an exact adjusted p-value
+BROADCAST,SALTED,2.8333333333333335,3.5555555555555554,0.7222222222222219,1.4377822428232234,False,2.728,Approximate Nemenyi critical-difference screen; not an exact adjusted p-value
+REPARTITION,SALTED,5.0,3.5555555555555554,1.4444444444444446,1.4377822428232234,True,2.728,Approximate Nemenyi critical-difference screen; not an exact adjusted p-value

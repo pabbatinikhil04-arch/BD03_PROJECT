@@ -1,0 +1,6 @@
+dataset,selector_choice_lodo,exhaustive_best_strategy,choice_matches_exhaustive_best,chosen_strategy_actual_seconds,exhaustive_best_actual_seconds,regret_percent,aqe_median_seconds,selector_actual_speedup_vs_aqe,evaluation_level
+tpcds-sf1,BROADCAST,BROADCAST,True,0.522676,0.522676,0.0,0.869639,1.6638204164721548,dataset/query-level; not per-key-group
+zipf-0.5,BROADCAST,BROADCAST,True,0.575141,0.575141,0.0,0.829056,1.4414830450272194,dataset/query-level; not per-key-group
+zipf-1.0,BROADCAST,BROADCAST,True,0.546671,0.546671,0.0,0.716756,1.3111286312974346,dataset/query-level; not per-key-group
+zipf-1.5,BROADCAST,BROADCAST,True,0.345652,0.345652,0.0,0.699782,2.0245275595107217,dataset/query-level; not per-key-group
+zipf-2.0,BROADCAST,BROADCAST,True,0.287554,0.287554,0.0,0.714598,2.4850914958581694,dataset/query-level; not per-key-group

@@ -1,0 +1,4 @@
+cohort,selected_movie_ids,total_estimated_4way_rows,min_per_movie_4way_rows,median_per_movie_4way_rows,max_per_movie_4way_rows
+LOW_EXPANSION,8,1151,2,144,336
+MID_EXPANSION,8,9822,336,1092,2928
+HIGH_EXPANSION,8,1220245,2940,21280,988344

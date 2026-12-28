@@ -1,0 +1,26 @@
+{
+  "sample_rate": 0.15,
+  "sample_seed": "42",
+  "datasets": [
+    "zipf-1.0",
+    "zipf-1.5",
+    "zipf-2.0"
+  ],
+  "candidate_groups": 26,
+  "strategy_count": 4,
+  "warmup_runs_per_strategy": 1,
+  "measured_runs_per_strategy": 5,
+  "expected_measured_runs": 520,
+  "actual_measured_runs": 520,
+  "actual_total_run_rows": 624,
+  "strategy_validations": 104,
+  "exhaustive_winner_rows": 26,
+  "selection_basis": "sampled estimated_frequency only",
+  "exact_frequency_role": "post-selection input-count validation only",
+  "split_strategy": "sampled estimate sets split count; exact frequency is not used for planning",
+  "timing_scope": "join and aggregation on a materialized single-key subset; scan/filter/cache excluded",
+  "spark_version": "3.5.7",
+  "partitions": 10,
+  "salt_buckets": 8,
+  "status": "PASS"
+}

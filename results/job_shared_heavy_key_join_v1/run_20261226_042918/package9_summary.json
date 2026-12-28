@@ -1,0 +1,33 @@
+{
+  "status": "PASS_BOUNDED_JOIN_BENCHMARK",
+  "spark_version": "3.5.7",
+  "tables_profiled": [
+    "cast_info",
+    "movie_info",
+    "movie_keyword",
+    "movie_companies"
+  ],
+  "pairwise_comparisons": 6,
+  "rank_fractions_tested": [
+    0.01,
+    0.02,
+    0.05
+  ],
+  "row_cap_per_key": 1000000,
+  "candidate_pairs_with_safe_shared_rank_heavy_key": 6,
+  "benchmark_pairs_executed": 6,
+  "strategies": [
+    "SPARK_DEFAULT_JOIN",
+    "SALTED_HEAVY_KEY_JOIN_8"
+  ],
+  "measured_runs_per_strategy_per_pair": 5,
+  "warmups_per_strategy_per_pair": 1,
+  "correctness_validation_rows": 6,
+  "correctness_failures": 0,
+  "raw_join_materialized": false,
+  "join_execution_scope": "bounded single-movie_id equality join followed by aggregate metrics; no joined output rows collected",
+  "heavy_key_definition": "top rank fraction among distinct movie_id keys on both sides; sensitivity at 1%, 2%, and 5%; not the Package 8 p99-frequency threshold",
+  "oracle_note": "Exact per-key frequencies determine the bounded diagnostic candidate. This is not a sampled selector evaluation.",
+  "event_log_directory": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/logs/spark-events-local/job_shared_heavy_key_join_v1/run_20261226_042918",
+  "generated_utc": "2026-12-26T04:30:16.539682+00:00"
+}

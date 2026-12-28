@@ -1,0 +1,4 @@
+rows_per_side,measured_runs,median_runtime_seconds,min_runtime_seconds,max_runtime_seconds,median_output_pairs
+5000,5,0.32235156,0.27314961,0.3626528,87679
+10000,5,0.24701137,0.21013103,0.34713872,350634
+20000,5,0.30146425,0.23909852,0.32441063,1400140

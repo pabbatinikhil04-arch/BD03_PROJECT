@@ -1,0 +1,1 @@
+left_table,right_table,join_key,rank,movie_id,left_frequency,right_frequency,estimated_pair_join_rows,row_cap

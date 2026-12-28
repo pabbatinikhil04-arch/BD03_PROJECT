@@ -1,0 +1,59 @@
+BD-03 PACKAGE 1: PRE-EXECUTION COST MODEL COMPLETION
+Generated UTC: 2026-12-22T05:30:53.433922+00:00
+Project root: /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT
+
+INPUT AND INTEGRITY CHECKS
+Oracle strategy summary rows: 104 (expected 104)
+Sampled strategy summary rows: 104 (expected 104)
+Oracle validation rows passing: 104/104
+Sampled validation rows passing: 104/104
+Oracle measured event profiles: 104 (expected 104)
+Matched heavy-key groups: 26
+Sampled Oracle coverage rows: 3
+Pre-execution feature columns: log_replication_proxy, strategy_broadcast, strategy_split, frequency_share, log_cpu_proxy, log_shuffle_proxy, log_imbalance_proxy, log_hhi, log_frequency, log_dataset_rows, dataset_top1_share, strategy_salting
+Post-execution predictor leakage check: PASS
+
+PRE-EXECUTION COST MODEL LODO RESULTS
+ORACLE: MAPE=8.640524%; Spearman=0.866115; selector_accuracy=57.692308%; mean_regret=2.720570%; groups_within_10pct=100.000000%
+SAMPLED_15PCT_SEED42: MAPE=19.132351%; Spearman=0.190814; selector_accuracy=46.153846%; mean_regret=11.250526%; groups_within_10pct=65.384615%
+
+PRE-EXECUTION COST-TERM ABLATIONS (LODO)
+ORACLE
+  FULL_PREEXECUTION_COMPONENTS: MAPE=8.640524%; Spearman=0.866115; accuracy=57.692308%; mean_regret=2.720570%
+  WITHOUT_SHUFFLE_TERM: MAPE=8.637349%; Spearman=0.864323; accuracy=57.692308%; mean_regret=2.720570%
+  WITHOUT_CPU_TERM: MAPE=8.610586%; Spearman=0.865667; accuracy=57.692308%; mean_regret=2.720570%
+  WITHOUT_REPLICATION_TERM: MAPE=8.633602%; Spearman=0.865689; accuracy=57.692308%; mean_regret=2.720570%
+  WITHOUT_IMBALANCE_TERM: MAPE=9.170497%; Spearman=0.854870; accuracy=57.692308%; mean_regret=2.720570%
+SAMPLED_15PCT_SEED42
+  FULL_PREEXECUTION_COMPONENTS: MAPE=19.132351%; Spearman=0.190814; accuracy=46.153846%; mean_regret=11.250526%
+  WITHOUT_SHUFFLE_TERM: MAPE=19.118272%; Spearman=0.190995; accuracy=46.153846%; mean_regret=11.250526%
+  WITHOUT_CPU_TERM: MAPE=19.106827%; Spearman=0.191806; accuracy=46.153846%; mean_regret=11.250526%
+  WITHOUT_REPLICATION_TERM: MAPE=19.130165%; Spearman=0.190537; accuracy=46.153846%; mean_regret=11.250526%
+  WITHOUT_IMBALANCE_TERM: MAPE=19.204829%; Spearman=0.213165; accuracy=46.153846%; mean_regret=11.250526%
+
+BROADCAST REPLICATION ESTIMATE
+Assumed executor copies: 1
+Dimension bytes are based on Parquet file size; serialized BroadcastExchange size is not measured.
+This is a documented pre-execution estimate, not observed replicated network bytes.
+
+IMPORTANT LIMITATIONS
+1. Only three synthetic Zipf datasets and 26 isolated heavy-key groups are available for LODO evaluation.
+2. The analytical cost terms are pre-execution proxies with declared plan multipliers; coefficients are calibrated on training folds.
+3. The local benchmark's single execution environment limits generalization and replication-factor evidence.
+4. Split methods differ: Oracle exact-frequency split and sampled-estimate split are not the same implementation.
+5. The results do not replace JOB multiway workloads, BPAG-R paper validation, Catalyst integration, or SF5-SF10/multi-node evidence.
+6. Do not claim evaluator targets pass unless the corresponding reported metric actually meets the target.
+
+EVALUATOR TARGET CHECKS (ORACLE LODO)
+MAPE <=25%: PASS (8.640524%)
+Spearman >=0.80: PASS (0.866115)
+Selector accuracy >=80%: NOT_MET (57.692308%)
+At least 90% groups regret <=10%: PASS (100.000000%)
+SAMPLED CAMPAIGN TARGET CHECKS
+MAPE <=25%: PASS (19.132351%)
+Spearman >=0.80: NOT_MET (0.190814)
+Selector accuracy >=80%: NOT_MET (46.153846%)
+At least 90% groups regret <=10%: NOT_MET (65.384615%)
+
+FINAL STATUS: INPUTS_VALIDATED_AND_PREEXECUTION_MODEL_EVALUATED
+This status means the package ran and generated evaluated results; it is not a blanket evaluator-completion claim.

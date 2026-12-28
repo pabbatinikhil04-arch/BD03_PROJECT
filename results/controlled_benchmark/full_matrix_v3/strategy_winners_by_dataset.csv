@@ -1,0 +1,6 @@
+dataset,fastest_strategy,fastest_median_seconds,speedup_vs_no_change,improvement_percent_vs_no_change
+tpcds-sf1,BROADCAST_JOIN,0.522676,1.5178,34.12
+zipf-0.5,BROADCAST_JOIN,0.575141,1.2907,22.53
+zipf-1.0,BROADCAST_JOIN,0.546671,1.3022,23.21
+zipf-1.5,BROADCAST_JOIN,0.345652,1.7292,42.17
+zipf-2.0,BROADCAST_JOIN,0.287554,2.1365,53.19

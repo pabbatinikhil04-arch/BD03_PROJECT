@@ -1,0 +1,16 @@
+BD-03 PACKAGE 17
+Selective Heavy-Key Join Splitting Benchmark
+
+1) Extract this folder into:
+   D:\SEM6\BIG DATA ANALYTICS\PROJECT
+
+2) Open WSL Ubuntu 22.04 and run from the PROJECT root:
+   bash BD03_Package17_Selective_Heavy_Key_Splitting_Benchmark/run_package17.sh
+
+3) Inspect the newest run under:
+   results/job_heavy_key_splitting_v1/run_*/
+
+4) Send package17_summary.json, package17_report.txt, comparison.csv,
+   strategy_summary.csv, correctness.csv, and hot_keys.csv for review.
+
+This package does not modify or delete prior runs.

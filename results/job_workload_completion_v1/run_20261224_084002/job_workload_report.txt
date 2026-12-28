@@ -1,0 +1,34 @@
+BD-03 JOB/IMDB BOUNDED MULTIWAY JOIN + GROUP BY REPORT
+Generated UTC: 2026-12-24T08:40:52.120825+00:00
+Spark version: 3.5.7
+Dataset directory: /mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/job-imdb/parquet_named
+Selected common movie IDs: 10
+Selected IDs: 1002429, 1002442, 1002469, 1002586, 1054597, 1054598, 110217, 110249, 110274, 1197501
+Estimated 3-way intermediate rows: 31443
+Estimated 4-way intermediate rows: 62871
+Top shared keyword_id: 335 (full-table frequency=72496)
+Bounded shared-heavy-key join rows: 250000 (500 rows on each side; no unbounded self-join executed)
+Natural-skew profiles completed: 3 full-table group-by profiles
+Per-ID 4-way estimate guard: 1000000
+Total 4-way estimate guard: 3000000
+
+WORKLOAD RESULTS
+3WAY_INFO_TYPE: median=0.213868s; IQR=[0.175116, 0.215231]; runs=5; correctness=PASS
+4WAY_KEYWORD: median=0.211135s; IQR=[0.206145, 0.226307]; runs=5; correctness=PASS
+4WAY_COMPANY: median=0.161366s; IQR=[0.151624, 0.186602]; runs=5; correctness=PASS
+SHARED_HEAVY_KEY_KEYWORD_SELF_JOIN: median=0.074108s; IQR=[0.071648, 0.075479]; runs=5; correctness=PASS
+
+LIMITATIONS
+1. These are bounded JOB/IMDB join-plus-aggregation workloads, not full JOB benchmark coverage.
+2. The join key movie_id is known from prior profiling to be relatively weakly skewed; do not claim it is a strongly skewed natural join key.
+3. Full-table natural aggregation skew is profiled through info_type_id, keyword_id and company_id.
+4. A separate bounded movie_keyword self-join places the same top keyword_id on both sides; 500 rows per side are used to avoid an unbounded join.
+5. The selected common movie_id values occur in all four input tables; the script reports their per-table frequencies.
+5. Timing excludes source scans, candidate discovery and cache materialization.
+6. This package does not replace the separate per-key selector benchmark or BPAG-R paper reproduction.
+7. Single-machine WSL results do not establish multi-node scalability.
+
+CORRECTNESS
+Workloads validated: 4
+Validation failures: 0
+FINAL STATUS: PASS

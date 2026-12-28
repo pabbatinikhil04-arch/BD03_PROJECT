@@ -1,0 +1,61 @@
+== Parsed Logical Plan ==
+'Aggregate ['customer_key], ['customer_key, count(1) AS sales_rows#399L]
++- Project [customer_key#46L]
+   +- Join Inner, (customer_key#46L = customer_key#85L)
+      :- Filter isnotnull(customer_key#46L)
+      :  +- Project [ss_customer_sk#3L AS customer_key#46L]
+      :     +- Relation [ss_sold_date_sk#0L,ss_sold_time_sk#1L,ss_item_sk#2L,ss_customer_sk#3L,ss_cdemo_sk#4L,ss_hdemo_sk#5L,ss_addr_sk#6L,ss_store_sk#7L,ss_promo_sk#8L,ss_ticket_number#9L,ss_quantity#10L,ss_wholesale_cost#11,ss_list_price#12,ss_sales_price#13,ss_ext_discount_amt#14,ss_ext_sales_price#15,ss_ext_wholesale_cost#16,ss_ext_list_price#17,ss_ext_tax#18,ss_coupon_amt#19,ss_net_paid#20,ss_net_paid_inc_tax#21,ss_net_profit#22] parquet
+      +- Filter isnotnull(customer_key#85L)
+         +- Project [c_customer_sk#49L AS customer_key#85L]
+            +- Relation [c_customer_sk#49L,c_customer_id#50,c_current_cdemo_sk#51L,c_current_hdemo_sk#52L,c_current_addr_sk#53L,c_first_shipto_date_sk#54L,c_first_sales_date_sk#55L,c_salutation#56,c_first_name#57,c_last_name#58,c_preferred_cust_flag#59,c_birth_day#60L,c_birth_month#61L,c_birth_year#62L,c_birth_country#63,c_login#64,c_email_address#65,c_last_review_date_sk#66] parquet
+
+== Analyzed Logical Plan ==
+customer_key: bigint, sales_rows: bigint
+Aggregate [customer_key#46L], [customer_key#46L, count(1) AS sales_rows#399L]
++- Project [customer_key#46L]
+   +- Join Inner, (customer_key#46L = customer_key#85L)
+      :- Filter isnotnull(customer_key#46L)
+      :  +- Project [ss_customer_sk#3L AS customer_key#46L]
+      :     +- Relation [ss_sold_date_sk#0L,ss_sold_time_sk#1L,ss_item_sk#2L,ss_customer_sk#3L,ss_cdemo_sk#4L,ss_hdemo_sk#5L,ss_addr_sk#6L,ss_store_sk#7L,ss_promo_sk#8L,ss_ticket_number#9L,ss_quantity#10L,ss_wholesale_cost#11,ss_list_price#12,ss_sales_price#13,ss_ext_discount_amt#14,ss_ext_sales_price#15,ss_ext_wholesale_cost#16,ss_ext_list_price#17,ss_ext_tax#18,ss_coupon_amt#19,ss_net_paid#20,ss_net_paid_inc_tax#21,ss_net_profit#22] parquet
+      +- Filter isnotnull(customer_key#85L)
+         +- Project [c_customer_sk#49L AS customer_key#85L]
+            +- Relation [c_customer_sk#49L,c_customer_id#50,c_current_cdemo_sk#51L,c_current_hdemo_sk#52L,c_current_addr_sk#53L,c_first_shipto_date_sk#54L,c_first_sales_date_sk#55L,c_salutation#56,c_first_name#57,c_last_name#58,c_preferred_cust_flag#59,c_birth_day#60L,c_birth_month#61L,c_birth_year#62L,c_birth_country#63,c_login#64,c_email_address#65,c_last_review_date_sk#66] parquet
+
+== Optimized Logical Plan ==
+InMemoryRelation [customer_key#46L, sales_rows#399L], StorageLevel(disk, memory, 1 replicas)
+   +- *(5) HashAggregate(keys=[customer_key#46L], functions=[count(1)], output=[customer_key#46L, sales_rows#111L])
+      +- *(5) HashAggregate(keys=[customer_key#46L], functions=[partial_count(1)], output=[customer_key#46L, count#115L])
+         +- *(5) Project [customer_key#46L]
+            +- *(5) SortMergeJoin [customer_key#46L], [customer_key#85L], Inner
+               :- *(2) Sort [customer_key#46L ASC NULLS FIRST], false, 0
+               :  +- Exchange hashpartitioning(customer_key#46L, 10), ENSURE_REQUIREMENTS, [plan_id=200]
+               :     +- *(1) Project [ss_customer_sk#3L AS customer_key#46L]
+               :        +- *(1) Filter isnotnull(ss_customer_sk#3L)
+               :           +- *(1) ColumnarToRow
+               :              +- FileScan parquet [ss_customer_sk#3L] Batched: true, DataFilters: [isnotnull(ss_customer_sk#3L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/zipf-1.0/stor..., PartitionFilters: [], PushedFilters: [IsNotNull(ss_customer_sk)], ReadSchema: struct<ss_customer_sk:bigint>
+               +- *(4) Sort [customer_key#85L ASC NULLS FIRST], false, 0
+                  +- Exchange hashpartitioning(customer_key#85L, 10), ENSURE_REQUIREMENTS, [plan_id=210]
+                     +- *(3) Project [c_customer_sk#49L AS customer_key#85L]
+                        +- *(3) Filter isnotnull(c_customer_sk#49L)
+                           +- *(3) ColumnarToRow
+                              +- FileScan parquet [c_customer_sk#49L] Batched: true, DataFilters: [isnotnull(c_customer_sk#49L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/tpcds-sf1/cus..., PartitionFilters: [], PushedFilters: [IsNotNull(c_customer_sk)], ReadSchema: struct<c_customer_sk:bigint>
+
+== Physical Plan ==
+InMemoryTableScan [customer_key#46L, sales_rows#399L]
+   +- InMemoryRelation [customer_key#46L, sales_rows#399L], StorageLevel(disk, memory, 1 replicas)
+         +- *(5) HashAggregate(keys=[customer_key#46L], functions=[count(1)], output=[customer_key#46L, sales_rows#111L])
+            +- *(5) HashAggregate(keys=[customer_key#46L], functions=[partial_count(1)], output=[customer_key#46L, count#115L])
+               +- *(5) Project [customer_key#46L]
+                  +- *(5) SortMergeJoin [customer_key#46L], [customer_key#85L], Inner
+                     :- *(2) Sort [customer_key#46L ASC NULLS FIRST], false, 0
+                     :  +- Exchange hashpartitioning(customer_key#46L, 10), ENSURE_REQUIREMENTS, [plan_id=200]
+                     :     +- *(1) Project [ss_customer_sk#3L AS customer_key#46L]
+                     :        +- *(1) Filter isnotnull(ss_customer_sk#3L)
+                     :           +- *(1) ColumnarToRow
+                     :              +- FileScan parquet [ss_customer_sk#3L] Batched: true, DataFilters: [isnotnull(ss_customer_sk#3L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/zipf-1.0/stor..., PartitionFilters: [], PushedFilters: [IsNotNull(ss_customer_sk)], ReadSchema: struct<ss_customer_sk:bigint>
+                     +- *(4) Sort [customer_key#85L ASC NULLS FIRST], false, 0
+                        +- Exchange hashpartitioning(customer_key#85L, 10), ENSURE_REQUIREMENTS, [plan_id=210]
+                           +- *(3) Project [c_customer_sk#49L AS customer_key#85L]
+                              +- *(3) Filter isnotnull(c_customer_sk#49L)
+                                 +- *(3) ColumnarToRow
+                                    +- FileScan parquet [c_customer_sk#49L] Batched: true, DataFilters: [isnotnull(c_customer_sk#49L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/tpcds-sf1/cus..., PartitionFilters: [], PushedFilters: [IsNotNull(c_customer_sk)], ReadSchema: struct<c_customer_sk:bigint>

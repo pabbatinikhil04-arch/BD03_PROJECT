@@ -1,0 +1,7 @@
+area,finding,implication
+Sample size,Only 3 bounded JOB workload classes are present.,Insufficient for a defensible learned selector or generalization claim.
+Features,"This package has workload labels, join arity, grouping key, output group count and measured strategy medians.","Operator-level shuffle bytes, executor CPU, peak memory and broadcast payload measurements are not supplied by Package 10 summary."
+Evaluation,Fixed policies are evaluated retrospectively against per-workload empirical winners.,Do not present this as held-out model accuracy or nested cross-validation.
+Integration,Package 10 is a bounded single-node PySpark prototype.,Catalyst/JVM rule and multi-node validation remain outstanding.
+Strategy coverage,"Package 10 compares DEFAULT, AQE, BROADCAST, REPARTITION and SALTED.",This dataset does not contain a faithful BPAG-R strategy timing row.
+Scale,The benchmark uses 10 selected safe movie IDs with bounded 3-way/4-way row estimates.,Not representative of full JOB-scale multiway performance.

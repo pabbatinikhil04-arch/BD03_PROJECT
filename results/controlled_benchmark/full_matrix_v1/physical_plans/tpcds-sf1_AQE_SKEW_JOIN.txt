@@ -1,0 +1,19 @@
+AdaptiveSparkPlan isFinalPlan=false
++- InMemoryTableScan [customer_key#46L, sales_rows#1229L]
+      +- InMemoryRelation [customer_key#46L, sales_rows#1229L], StorageLevel(disk, memory, 1 replicas)
+            +- *(5) HashAggregate(keys=[customer_key#46L], functions=[count(1)], output=[customer_key#46L, sales_rows#111L])
+               +- *(5) HashAggregate(keys=[customer_key#46L], functions=[partial_count(1)], output=[customer_key#46L, count#115L])
+                  +- *(5) Project [customer_key#46L]
+                     +- *(5) SortMergeJoin [customer_key#46L], [customer_key#85L], Inner
+                        :- *(2) Sort [customer_key#46L ASC NULLS FIRST], false, 0
+                        :  +- Exchange hashpartitioning(customer_key#46L, 10), ENSURE_REQUIREMENTS, [plan_id=200]
+                        :     +- *(1) Project [ss_customer_sk#3L AS customer_key#46L]
+                        :        +- *(1) Filter isnotnull(ss_customer_sk#3L)
+                        :           +- *(1) ColumnarToRow
+                        :              +- FileScan parquet [ss_customer_sk#3L] Batched: true, DataFilters: [isnotnull(ss_customer_sk#3L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/tpcds-sf1/sto..., PartitionFilters: [], PushedFilters: [IsNotNull(ss_customer_sk)], ReadSchema: struct<ss_customer_sk:bigint>
+                        +- *(4) Sort [customer_key#85L ASC NULLS FIRST], false, 0
+                           +- Exchange hashpartitioning(customer_key#85L, 10), ENSURE_REQUIREMENTS, [plan_id=210]
+                              +- *(3) Project [c_customer_sk#49L AS customer_key#85L]
+                                 +- *(3) Filter isnotnull(c_customer_sk#49L)
+                                    +- *(3) ColumnarToRow
+                                       +- FileScan parquet [c_customer_sk#49L] Batched: true, DataFilters: [isnotnull(c_customer_sk#49L)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/tpcds-sf1/cus..., PartitionFilters: [], PushedFilters: [IsNotNull(c_customer_sk)], ReadSchema: struct<c_customer_sk:bigint>

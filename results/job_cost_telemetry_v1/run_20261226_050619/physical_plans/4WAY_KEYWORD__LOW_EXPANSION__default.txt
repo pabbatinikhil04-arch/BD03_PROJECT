@@ -1,0 +1,40 @@
+*(5) HashAggregate(keys=[keyword_id#303], functions=[count(1)], output=[keyword_id#303, joined_rows#24231L])
++- Exchange hashpartitioning(keyword_id#303, 36), ENSURE_REQUIREMENTS, [plan_id=20857]
+   +- *(4) HashAggregate(keys=[keyword_id#303], functions=[partial_count(1)], output=[keyword_id#303, count#24355L])
+      +- *(4) Project [keyword_id#303]
+         +- *(4) BroadcastHashJoin [movie_id#142], [movie_id#384], Inner, BuildRight, false
+            :- *(4) Project [movie_id#142, keyword_id#303]
+            :  +- *(4) BroadcastHashJoin [movie_id#142], [movie_id#302], Inner, BuildRight, false
+            :     :- *(4) Project [movie_id#142]
+            :     :  +- *(4) BroadcastHashJoin [movie_id#142], [movie_id#224], Inner, BuildRight, false
+            :     :     :- *(4) Filter (movie_id#142 IN (1002526,2251385,1781587,2473525,1373084,1833111,2337816,2382035) AND isnotnull(movie_id#142))
+            :     :     :  +- InMemoryTableScan [movie_id#142], [movie_id#142 IN (1002526,2251385,1781587,2473525,1373084,1833111,2337816,2382035), isnotnull(movie_id#142)]
+            :     :     :        +- InMemoryRelation [movie_id#142, person_id#143], StorageLevel(disk, memory, 1 replicas)
+            :     :     :              +- *(1) Project [cast(movie_id#130 as string) AS movie_id#142, person_id#129]
+            :     :     :                 +- *(1) Filter ((isnotnull(movie_id#130) AND cast(movie_id#130 as string) INSET 1002526, 1046675, 1373084, 1643553, 1667281, 1738601, 1761756, 1781587, 1833111, 183339, 1871138, 2103106, 2185066, 2228155, 2251385, 2267439, 2337816, 2382035, 2390552, 2415263, 2473525, 2508945, 792050, 883240) AND isnotnull(cast(movie_id#130 as string)))
+            :     :     :                    +- *(1) ColumnarToRow
+            :     :     :                       +- FileScan parquet [person_id#129,movie_id#130] Batched: true, DataFilters: [isnotnull(movie_id#130), cast(movie_id#130 as string) INSET 1002526, 1046675, 1373084, 1643553, ..., Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/job-imdb/parq..., PartitionFilters: [], PushedFilters: [IsNotNull(movie_id)], ReadSchema: struct<person_id:int,movie_id:int>
+            :     :     +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=20837]
+            :     :        +- *(1) Filter (movie_id#224 IN (1002526,2251385,1781587,2473525,1373084,1833111,2337816,2382035) AND isnotnull(movie_id#224))
+            :     :           +- InMemoryTableScan [movie_id#224], [movie_id#224 IN (1002526,2251385,1781587,2473525,1373084,1833111,2337816,2382035), isnotnull(movie_id#224)]
+            :     :                 +- InMemoryRelation [movie_id#224, info_type_id#225], StorageLevel(disk, memory, 1 replicas)
+            :     :                       +- *(1) Project [cast(movie_id#215 as string) AS movie_id#224, info_type_id#216]
+            :     :                          +- *(1) Filter ((isnotnull(movie_id#215) AND cast(movie_id#215 as string) INSET 1002526, 1046675, 1373084, 1643553, 1667281, 1738601, 1761756, 1781587, 1833111, 183339, 1871138, 2103106, 2185066, 2228155, 2251385, 2267439, 2337816, 2382035, 2390552, 2415263, 2473525, 2508945, 792050, 883240) AND isnotnull(cast(movie_id#215 as string)))
+            :     :                             +- *(1) ColumnarToRow
+            :     :                                +- FileScan parquet [movie_id#215,info_type_id#216] Batched: true, DataFilters: [isnotnull(movie_id#215), cast(movie_id#215 as string) INSET 1002526, 1046675, 1373084, 1643553, ..., Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/job-imdb/parq..., PartitionFilters: [], PushedFilters: [IsNotNull(movie_id)], ReadSchema: struct<movie_id:int,info_type_id:int>
+            :     +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=20844]
+            :        +- *(2) Filter (movie_id#302 IN (1002526,2251385,1781587,2473525,1373084,1833111,2337816,2382035) AND isnotnull(movie_id#302))
+            :           +- InMemoryTableScan [movie_id#302, keyword_id#303], [movie_id#302 IN (1002526,2251385,1781587,2473525,1373084,1833111,2337816,2382035), isnotnull(movie_id#302)]
+            :                 +- InMemoryRelation [movie_id#302, keyword_id#303], StorageLevel(disk, memory, 1 replicas)
+            :                       +- *(1) Project [cast(movie_id#297 as string) AS movie_id#302, keyword_id#298]
+            :                          +- *(1) Filter ((isnotnull(movie_id#297) AND cast(movie_id#297 as string) INSET 1002526, 1046675, 1373084, 1643553, 1667281, 1738601, 1761756, 1781587, 1833111, 183339, 1871138, 2103106, 2185066, 2228155, 2251385, 2267439, 2337816, 2382035, 2390552, 2415263, 2473525, 2508945, 792050, 883240) AND isnotnull(cast(movie_id#297 as string)))
+            :                             +- *(1) ColumnarToRow
+            :                                +- FileScan parquet [movie_id#297,keyword_id#298] Batched: true, DataFilters: [isnotnull(movie_id#297), cast(movie_id#297 as string) INSET 1002526, 1046675, 1373084, 1643553, ..., Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/job-imdb/parq..., PartitionFilters: [], PushedFilters: [IsNotNull(movie_id)], ReadSchema: struct<movie_id:int,keyword_id:int>
+            +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=20851]
+               +- *(3) Filter (movie_id#384 IN (1002526,2251385,1781587,2473525,1373084,1833111,2337816,2382035) AND isnotnull(movie_id#384))
+                  +- InMemoryTableScan [movie_id#384], [movie_id#384 IN (1002526,2251385,1781587,2473525,1373084,1833111,2337816,2382035), isnotnull(movie_id#384)]
+                        +- InMemoryRelation [movie_id#384, company_id#385], StorageLevel(disk, memory, 1 replicas)
+                              +- *(1) Project [cast(movie_id#375 as string) AS movie_id#384, company_id#376]
+                                 +- *(1) Filter ((isnotnull(movie_id#375) AND cast(movie_id#375 as string) INSET 1002526, 1046675, 1373084, 1643553, 1667281, 1738601, 1761756, 1781587, 1833111, 183339, 1871138, 2103106, 2185066, 2228155, 2251385, 2267439, 2337816, 2382035, 2390552, 2415263, 2473525, 2508945, 792050, 883240) AND isnotnull(cast(movie_id#375 as string)))
+                                    +- *(1) ColumnarToRow
+                                       +- FileScan parquet [movie_id#375,company_id#376] Batched: true, DataFilters: [isnotnull(movie_id#375), cast(movie_id#375 as string) INSET 1002526, 1046675, 1373084, 1643553, ..., Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/data/dataset/job-imdb/parq..., PartitionFilters: [], PushedFilters: [IsNotNull(movie_id)], ReadSchema: struct<movie_id:int,company_id:int>

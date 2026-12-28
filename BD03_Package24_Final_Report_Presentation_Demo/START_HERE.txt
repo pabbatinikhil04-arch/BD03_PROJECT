@@ -1,0 +1,8 @@
+BD-03 PACKAGE 24 — FINAL REPORT / PRESENTATION / DEMO
+
+1. Open report/BD03_Final_Research_Report.docx
+2. Open presentation/BD03_15_Minute_Presentation.pptx
+3. Read demo/LIVE_DEMO_GUIDE.md and demo/SPEAKER_NOTES.md
+4. Run run_final_demo.sh from the PROJECT root in WSL.
+
+Important: the report discloses that selector accuracy/regret gates are unmet and the Catalyst rule is read-only. Do not claim a deployable cost-based selector or full BPAG reproduction.

@@ -1,0 +1,6 @@
+strategy,workloads,median_of_workload_medians_seconds,q1_workload_medians_seconds,q3_workload_medians_seconds,interpretation
+AQE,18,0.15828098900965415,0.14983655076503055,0.17253209649061318,Between-workload dispersion; not within-run timing noise
+BROADCAST,18,0.17896987200947478,0.1708408577615046,0.1908770967638702,Between-workload dispersion; not within-run timing noise
+DEFAULT,18,0.17740429598779883,0.15761036075855372,0.18677649126038887,Between-workload dispersion; not within-run timing noise
+REPARTITION,18,0.28084916999796405,0.24265824800386326,0.3007938194932649,Between-workload dispersion; not within-run timing noise
+SALTED,18,0.18576332899101544,0.1721757940176758,0.19617913498950657,Between-workload dispersion; not within-run timing noise

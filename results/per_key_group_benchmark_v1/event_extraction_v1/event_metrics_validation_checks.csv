@@ -1,0 +1,40 @@
+check,status,detail
+Run row count,PASS,found 624; expected 624
+Measured run count,PASS,found 520; expected 520
+Warm-up run count,PASS,found 104; expected 104
+Correctness validation count,PASS,found 104; expected 104
+Strategy summary count,PASS,found 104; expected 104
+Exhaustive winner count,PASS,found 26; expected 26
+Physical plan count,PASS,found 104; expected 104
+Four strategy set,PASS,"found strategies: ['BROADCAST_JOIN', 'EXACT_FREQ_SPLIT_AGG', 'NO_CHANGE_SHUFFLE', 'SALTED_AGG_8']"
+Unique job group IDs,PASS,unique IDs 624 / 624
+Strategy result correctness,PASS,failed validation rows: 0
+Run-level correctness,PASS,failed run rows: 0
+Four strategies per key,PASS,key groups=26; combinations=104
+Five measured runs per strategy,PASS,bad summary rows: 0
+Physical-plan audit,PASS,failed plan rows: 0
+Broadcast plan evidence,PASS,BroadcastHashJoin rows: 26 / 26
+Event metric rows,PASS,found 624; expected 624
+Unique event job group IDs,PASS,unique IDs 624 / 624
+Run/event job group alignment,PASS,missing event IDs=0; extra IDs=0
+Mapped task metrics for every group,PASS,groups without mapped task metrics: 0
+Extractor group mapping audit,PASS,groups without metrics=0; ambiguous tasks=0
+Invalid event JSON lines,PASS,invalid lines=0
+Completed event log,PASS,in-progress files=0
+Event metric schema,PASS,missing columns: []
+Non-negative executor_run_time_ms,PASS,negative/invalid rows=0
+Non-negative executor_cpu_time_ns,PASS,negative/invalid rows=0
+Non-negative shuffle_read_bytes,PASS,negative/invalid rows=0
+Non-negative shuffle_write_bytes,PASS,negative/invalid rows=0
+Non-negative shuffle_records_read,PASS,negative/invalid rows=0
+Non-negative shuffle_records_written,PASS,negative/invalid rows=0
+Non-negative memory_bytes_spilled,PASS,negative/invalid rows=0
+Non-negative disk_bytes_spilled,PASS,negative/invalid rows=0
+Non-negative max_peak_execution_memory_bytes,PASS,negative/invalid rows=0
+Non-negative input_bytes,PASS,negative/invalid rows=0
+Non-negative output_bytes,PASS,negative/invalid rows=0
+Non-negative max_stage_max_median_ratio,PASS,negative/invalid rows=0
+Metric populated: shuffle_read_bytes,PASS,total=253243378.000
+Metric populated: shuffle_write_bytes,PASS,total=253243378.000
+Metric populated: executor_run_time_ms,PASS,total=164295.000
+Metric populated: executor_cpu_time_ns,PASS,total=65731859291.000

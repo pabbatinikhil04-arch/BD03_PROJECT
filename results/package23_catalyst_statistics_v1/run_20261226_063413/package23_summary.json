@@ -1,0 +1,79 @@
+{
+  "status": "PASS_PACKAGE23_STATISTICAL_AND_CATALYST_DIAGNOSTIC_INPUTS",
+  "package14_input": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/job_cost_telemetry_v1/run_20261226_050619",
+  "package22_input": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/package22_cost_model_selector_v1/run_20261226_062550_319660",
+  "workloads": 18,
+  "strategies": 5,
+  "measured_run_rows": 450,
+  "strategy_median_rows": 90,
+  "correctness_rows": 90,
+  "friedman": {
+    "test": "Friedman rank test",
+    "statistic": 55.77777777777777,
+    "degrees_freedom": 4,
+    "p_value": 2.232236924209201e-11,
+    "alpha": 0.05,
+    "significant": true,
+    "blocks": 18,
+    "strategies": 5,
+    "tie_correction": 1.0,
+    "p_value_method": "chi-square approximation"
+  },
+  "average_strategy_ranks": {
+    "DEFAULT": 2.3333333333333335,
+    "AQE": 1.2777777777777777,
+    "BROADCAST": 2.8333333333333335,
+    "REPARTITION": 5.0,
+    "SALTED": 3.5555555555555554
+  },
+  "paired_wilcoxon_comparisons": 10,
+  "holm_adjustment": true,
+  "nemenyi_critical_difference": 1.4377822428232234,
+  "package22_loco_selector": {
+    "workload_count": 18,
+    "exact_winner_count": 10,
+    "exact_winner_accuracy_pct": 55.55555555555556,
+    "within_10pct_count": 12,
+    "within_10pct_pct": 66.66666666666667,
+    "mean_regret_pct": 4.7961137445254876,
+    "max_regret_pct": 18.469228039508966
+  },
+  "package22_training_only_global_policy": {
+    "workload_count": 18,
+    "exact_winner_count": 14,
+    "exact_winner_accuracy_pct": 77.77777777777777,
+    "within_10pct_count": 18,
+    "within_10pct_pct": 100.0,
+    "mean_regret_pct": 0.7884328616419793,
+    "max_regret_pct": 6.273606108009622
+  },
+  "package22_evaluator_target_gates": {
+    "Per-strategy cost-model MAPE <= 25%": "PASS",
+    "Per-strategy runtime Spearman >= 0.80": "NOT_MET",
+    "Workload selector exact winner >= 80%": "NOT_MET",
+    "Workloads within 10% regret >= 90%": "NOT_MET",
+    "True per-key/key-group selector evaluation": "NOT_EVALUATED",
+    "BPAG-R model label coverage": "NOT_EVALUATED"
+  },
+  "post_execution_telemetry_used_as_predictor": false,
+  "statistical_interpretation": "Paired per-workload strategy medians; exact conditional Wilcoxon signed-rank p-values with Holm correction; Friedman chi-square approximation; Nemenyi critical-difference screen uses tabulated q=2.728 approximation.",
+  "catalyst_status": "PASS_READ_ONLY_HOOK_OBSERVED",
+  "scale_status": "PASS_3_SCALES_X_5_MEASURED_RUNS",
+  "output_directory": "/mnt/d/SEM6/BIG DATA ANALYTICS/PROJECT/results/package23_catalyst_statistics_v1/run_20261226_063413",
+  "generated_utc": "2026-12-26T06:34:13.765598+00:00",
+  "spark_version": "3.5.7",
+  "catalyst_extension_rule": "BD03PlanAuditRule",
+  "catalyst_rule_observed": true,
+  "catalyst_optimizer_max_join_nodes": 1,
+  "catalyst_optimizer_max_aggregate_nodes": 1,
+  "catalyst_rule_invocation_count": 108,
+  "spark_application_id": "local-1798266860662",
+  "catalyst_extension_mode": "READ_ONLY_OPTIMIZER_RULE; ORIGINAL_LOGICAL_PLAN_RETURNED_UNCHANGED",
+  "scale_rows_per_side": [
+    5000,
+    10000,
+    20000
+  ],
+  "scale_measured_runs_per_level": 5,
+  "no_sql_strategy_rewrite_or_custom_shuffle_partitioner": true
+}

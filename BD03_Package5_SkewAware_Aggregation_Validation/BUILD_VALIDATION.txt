@@ -1,0 +1,5 @@
+Build-side validation performed in the package-generation environment:
+- 7/7 Python unit tests passed.
+- Python bytecode compilation passed for all package scripts.
+- Bash syntax validation passed for run_package5.sh.
+- PySpark is not installed in the package-generation environment, so the Spark integration benchmark was not run here. Run it in the user's WSL Spark 3.5.7 environment.

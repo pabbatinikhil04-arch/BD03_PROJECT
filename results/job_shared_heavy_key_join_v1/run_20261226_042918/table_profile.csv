@@ -1,0 +1,5 @@
+table,row_count,distinct_movie_ids,top_5pct_keys_loaded,max_frequency
+cast_info,36244344,2331601,116581,1741
+movie_info,14835720,2468825,123442,2937
+movie_keyword,4523930,476794,23840,540
+movie_companies,2609129,1087236,54362,94

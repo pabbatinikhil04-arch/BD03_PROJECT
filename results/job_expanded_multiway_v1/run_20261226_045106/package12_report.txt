@@ -1,0 +1,9 @@
+BD-03 PACKAGE 12 — EXPANDED JOB WORKLOAD MATRIX
+Status: PASS_PACKAGE12_EXPANDED_JOB_WORKLOAD_MATRIX
+Spark: 3.5.7
+Cohort sizes: {'LOW_EXPANSION': 8, 'MID_EXPANSION': 8, 'HIGH_EXPANSION': 8}
+Workload templates: 6; instances: 18
+Strategy summaries: 90; correctness validations: 90; failures: 0
+Each strategy/workload instance: 1 warmup + 5 measured runs.
+Only grouped aggregates were collected for correctness; joined raw rows were not collected.
+This is bounded, single-node JOB evidence; not Catalyst/JVM, BPAG-R, or multi-node validation.

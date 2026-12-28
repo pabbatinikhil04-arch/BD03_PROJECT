@@ -1,0 +1,10 @@
+BD-03 PACKAGE 20 - BPAG-R FIDELITY AND REPRODUCTION AUDIT
+Status: PASS_PACKAGE20_BPAGR_FIDELITY_REPRODUCTION_AUDIT
+Spark: 3.5.7
+Workloads: 4; rows per workload: 100000; key domain: 2000; partitions: 36
+Correctness: 16/16 PASS
+Load conservation failures: 0
+Paper fidelity: NOT A FULL PAPER REPRODUCTION. See algorithm_fidelity_audit.csv.
+The benchmark compares partition assignment/load balance, not SQL runtime speedup.
+The BPAG core assigns one destination per key; it does not split one hot key across partitions.
+The sampled runs use collected Spark RDD partition sequences and a driver-side planner.

@@ -1,0 +1,5 @@
+test,result_groups,joined_rows,broadcast_hash_join,sort_merge_join,aqe_shuffle_read
+no_change,97380,2750652,False,True,False
+broadcast_function_hint,97380,2750652,True,False,False
+broadcast_dataframe_hint,97380,2750652,True,False,False
+aqe_default,97380,2750652,False,True,True

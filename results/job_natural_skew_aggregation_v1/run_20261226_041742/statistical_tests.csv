@@ -1,0 +1,7 @@
+table,key_column,comparison,n_nonzero,w_plus,w_minus,p_value,holm_adjusted_p_value,significant_holm_0_05
+movie_info,info_type_id,SAMPLED_HEAVY_KEY_SALT_8 vs SPARK_DEFAULT_GROUPBY,5,15.0,0.0,0.0625,0.375,False
+movie_info,info_type_id,ORACLE_HEAVY_KEY_SALT_8_DIAGNOSTIC vs SPARK_DEFAULT_GROUPBY,5,15.0,0.0,0.0625,0.375,False
+movie_companies,company_id,SAMPLED_HEAVY_KEY_SALT_8 vs SPARK_DEFAULT_GROUPBY,5,15.0,0.0,0.0625,0.375,False
+movie_companies,company_id,ORACLE_HEAVY_KEY_SALT_8_DIAGNOSTIC vs SPARK_DEFAULT_GROUPBY,5,15.0,0.0,0.0625,0.375,False
+movie_keyword,keyword_id,SAMPLED_HEAVY_KEY_SALT_8 vs SPARK_DEFAULT_GROUPBY,5,15.0,0.0,0.0625,0.375,False
+movie_keyword,keyword_id,ORACLE_HEAVY_KEY_SALT_8_DIAGNOSTIC vs SPARK_DEFAULT_GROUPBY,5,15.0,0.0,0.0625,0.375,False

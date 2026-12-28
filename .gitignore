@@ -28,3 +28,29 @@ Thumbs.db
 # Hadoop/Spark generated metadata
 _SUCCESS
 *.crc
+
+# Raw datasets
+/data/
+/dataset/
+/datasets/
+
+# Temporary files
+/logs/
+/backups/
+**/__pycache__/
+**/.pytest_cache/
+**/spark-events/
+**/*.inprogress
+
+# Build outputs
+**/target/
+**/build/
+*.zip
+*.jar
+*.class
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key

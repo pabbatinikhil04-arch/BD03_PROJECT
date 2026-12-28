@@ -1,0 +1,7 @@
+dataset,sample_rate,seed_files,mean_seed_precision_from_counts,mean_seed_recall_from_counts,mean_seed_f1_from_counts,interpretation
+zipf-1.0,0.15,5,1.0,1.0,1.0,pooled counts across seeds; not mean of per-seed metrics
+zipf-1.0,0.03,5,1.0,0.925,0.961038961038961,pooled counts across seeds; not mean of per-seed metrics
+zipf-1.5,0.15,5,1.0,1.0,1.0,pooled counts across seeds; not mean of per-seed metrics
+zipf-1.5,0.03,5,1.0,1.0,1.0,pooled counts across seeds; not mean of per-seed metrics
+zipf-2.0,0.15,5,1.0,1.0,1.0,pooled counts across seeds; not mean of per-seed metrics
+zipf-2.0,0.03,5,1.0,1.0,1.0,pooled counts across seeds; not mean of per-seed metrics
